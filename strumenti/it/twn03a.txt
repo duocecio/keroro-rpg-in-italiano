@@ -1,0 +1,378 @@
+#Field/Script/Twn_03/Idx_00/Event.dat
+654|Zietto, dicono che la reliquia sia custodita nel santuario del villaggio.
+900|Potrebbe essere proprio un equipaggiamento leggendario!
+1072|Ci sei stata di grande aiuto, Moano!
+1306|È un onore esservi stata utile, zietto.
+1566|Ora però il lavoro mi chiama. Vi saluto.
+1706|...cioè, tipo, affari d'oro?
+1896|So che non è Moa, eppure un po' mi dispiace salutarla...
+2146|Finalmente quella è sparita! Ora il sergente è tutto mio!
+2508|Però, Tamama, si dice che ognuno abbia tre sosia al mondo...
+2704|Magari incontreremo anche le altre due.
+2952|Allora andiamo a cercare l'equipaggiamento leggendario!
+3051|Ah, zietto!
+3229|Oh, Moano! Hai dimenticato qualcosa?
+3437|È la prima volta che venite in questo villaggio, vero?
+3601|Allora vi faccio da guida!
+3702|...cioè, tipo, gita turistica?
+4090|Ma no, non serve. Anche tu stai lavorando...
+4210|...e non vorrei disturbarti.
+4295|Zietto... Lo fai per me...
+4386|Grazie mille! Allora io vado, zietto!
+4610|Ooh! Che gentile! Accetto più che volentieri!
+4796|Grrr! Quellaaa... Quanto ancora vuole stare appiccicata al MIO sergente?!
+4940|Allora, zietto, cominciamo dal Negozio Punti!
+5245|È quello con l'insegna con la G!
+5671|È questo il santuario che custodisce la reliquia, eh?
+5881|Ah! Ma quella è Koyuki! Ehilà, Koyukiii!
+6071|Uh? Un kappa?
+6173|Non un kappa: sono Dororo, Koyuki!
+6469|Koyuki? Mi scambiate per un'altra. Io mi chiamo Oyuki.
+6659|Oyuki, dite...? Vogliate perdonarmi.
+6869|Però siete identica a Koyuki. Persino io vi ho confuse.
+7046|E rieccoci con un'altra sosia!
+7348|Domani alla festa diventerò la sposa del Dio della Montagna...
+7546|...e sono venuta a pregare al santuario.
+7696|Oh, la sposa del Dio.
+7970|Sì. È lui che protegge la reliquia del villaggio.
+8342|Una volta sposata, però, non potrò mai più tornare al villaggio.
+8678|Mai più...? Questo non posso lasciarlo correre.
+8880|Ignoro chi sia questo Dio, ma ciò ha tutta l'aria di un sacrificio.
+9078|È vero... Ma io ho già preso la mia decisione.
+9288|Senza una sposa perderemmo la protezione del Dio...
+9552|...e chi vuole la reliquia assalirebbe il villaggio...
+9720|No, però... Capitano, non possiamo chiudere un occhio!
+9920|Gero... Ma forse c'è sotto qualcosa di più complicato...
+10242|La festa di domani è il vanto del nostro villaggio.
+10508|Fermatevi alla locanda e venite a vederla!
+10808|No... Aspettate, vi prego!
+11116|Dororo, ti capisco. Ma perché non ci pensi con un po' più di calma?
+11356|Giusto! Per oggi fermiamoci alla locanda.
+11508|Oyuki...
+11859|Oh? Ma voi siete...
+12009|Oyuki! Siamo venuti a salvarvi!
+12167|A salvarmi? E da cosa?
+12457|Se sposate il Dio della Montagna non potrete tornare mai più!
+12713|Il plotone Keroro non può restare a guardare!
+12927|Scappi con noi!
+12990|...Che impiccioni...
+13027|Gero? Hai detto qualcosa?
+13147|N-No! Il pensiero mi fa piacere, ma...
+13451|Come figlia di questo villaggio sposerò il Dio della Montagna.
+13683|Vi prego di non ostacolarmi. Vado da lui.
+14078|Ma quella ragazza vuole davvero essere salvata?
+14305|Avrà un gran senso del dovere. Che si fa?
+14547|La seguiamo, è ovvio! Voglio almeno sentire le sue ragioni.
+14741|Sapevo che l'avresti detto.
+15018|Il Sentiero del Non Ritorno, dove sta il Dio, è a nord-ovest di qui.
+15172|Partiamo subito!
+15443|La porta è ben chiusa.
+15701|Gero gero gero... Oggi basta così, andiamo a dormire alla locanda.
+15961|Sono stanco morto... Riposiamoci alla locanda!
+16171|Per oggi è meglio riposare alla locanda.
+16324|Ku... Ecciù! Meglio andare a dormire alla locanda, va'...
+16548|Per oggi riposiamo alla locanda.
+16872|Ah, che guaio...
+17046|Oyuki, che succede? Qualcosa vi preoccupa?
+17236|Che faccia triste! Hai fame?
+17392|Dororo! E ci siete tutti! Che ci fate qui?
+17642|Lasciate stare noi. Piuttosto, avete qualche problema?
+17730|Sì...
+17988|Stiamo ricostruendo il villaggio, ma mancano dei materiali...
+18312|Andrei a prenderli, ma non posso lasciare il mio posto...
+18544|La ricostruzione è finita, ma...
+18641|...certi punti vanno ancora rinforzati.
+18883|Però, proprio adesso, sono rimasta senza materiali...
+19057|Andrei volentieri a prenderli...
+19157|...ma da qui non mi posso muovere.
+19307|Allora lasciate fare a noi.
+19487|M-Ma...! Dororo, chi ti ha detto di decidere per tutti?!
+19655|Eh? Ma non avete fretta anche voi?
+19853|Un poco di tempo lo troviamo.
+19912|Dunque, cosa dobbiamo portarvi?
+20072|Ecco: 10 di <1>/e 6 di <2>.
+20222|9 di <1>/e 3 di <2>.
+20500|Però, è un bel po' di roba. Ci vorrà del tempo, eh?
+20762|Ma è un buon addestramento. Ne approfitterò per allenarmi.
+20996|Anch'io ho voglia di menare le mani!
+21147|Uff... Vedo che siete tutti carichi... E allora pazienza!
+21297|Ci sto anch'io, signorsì!
+21519|Allora, Oyuki, noi andiamo.
+21810|È tanta roba, sarà faticoso... Conto su di voi!
+22135|Uaaah...! Li avete trovati! Grazie!
+22299|10 <1>/6 <2>
+22429|9 <1>/3 <2>
+22569|Consegnati gli oggetti a Oyuki!
+22630|Con questi ce la faremo di sicuro!
+22728|Ne sono lieto. Allora noi togliamo il disturbo.
+22846|Ah! Aspettate!
+23015|Ecco... Non è molto, ma vorrei che lo accettaste.
+23187|Ma questo... Oyuki, non posso accettarlo.
+23343|Non li ho raccolti per avere qualcosa in cambio.
+23519|Però tutti volevano ringraziarvi, Dororo...
+23735|...e hanno messo insieme un po' per uno. Non lo vuoi proprio?
+23959|Capisco. Ma il pensiero mi basta e avanza.
+24165|Usate quel denaro per il bene del villaggio.
+24329|Riferite così a tutti.
+24432|Dororo... Va bene, lo dirò a tutti.
+24616|Allora noi andiamo. State bene, Oyuki.
+24684|Sì! Anche tu, Dororo!
+25424|Oh? Una faccia nuova. Come hai fatto a entrare nel villaggio...?
+25652|Non mi pare che tu sia amico di qualcuno...
+25850|Come? Sei venuto con Moano?
+25999|Ah, ecco come hai fatto a entrare.
+26062|Vuoi sapere perché?
+26271|Eh eh, questo villaggio è sotto la protezione del Dio della Montagna.
+26617|E per via della protezione, chi non ha questo talismano non può entrare.
+26991|Ma basta entrare una volta con qualcuno che lo possiede...
+27159|...e poi si va e si viene liberamente.
+27392|Per questo mi sono stupita: qui non viene mai nessuno da fuori!
+27574|Ma come mai Moano ha portato qui degli ospiti?
+27754|Eh? Ma allora siete i salvatori di Moano!
+27918|Uffa, potevate dirlo subito!
+28114|Benvenuti al Villaggio Biancaneve!
+28262|E grazie per aver aiutato Moano.
+28422|Tenete, prendete questo.
+28653|A me non serve. È per ringraziarvi di averla aiutata.
+28990|Benvenuti al Villaggio Biancaneve! Fate come a casa vostra!!
+29196|Benvenuti!
+29325|È tutto sottosopra, ma... fate come a casa vostra.
+29457|...Uh? Oyuki...? Che ci fai qui...?
+29571|Ah... Ecco... Io...
+29672|Quante storie! Che importanza ha?
+29724|E tu chi sei?
+29929|Ecco... lui è... il Dio della Montagna che proteggeva il villaggio.
+30119|Eh...? Il Dio della Montagna...? Quindi è colpa sua se...
+30301|Ah... No, vedi! C'è un motivo preciso...
+30509|...Muoviamoci. Non avevamo fretta?
+30744|Perché il Dio ci ha tolto la protezione...? E pure Oyuki...
+31062|Il villaggio è a soqquadro, ma fate come a casa vostra.
+31231|Benvenuti!
+31410|Adesso è ridotto così, ma ce la metteremo tutta per ricostruirlo!
+31654|Benvenuti! Fate come a casa vostra!!
+32072|Chi sei, signore? Il santuario? È qui avanti!
+32199|Dov'è andata la mia sorellona Oyuki?
+32354|Perché il villaggio è tutto rotto? È successo qualcosa...?
+32537|Il Dio della Montagna ci dà una mano!
+32774|Non sembra per niente un dio, e invece lo è! Che forte!
+33192|Guarda, guarda! Il villaggio è tornato bello! Ho aiutato anch'io!
+33711|Mai viste le vostre facce.
+33846|Oh... Venite da fuori?
+34025|Avete salvato Moano...? Allora si spiega tutto.
+34269|Ma salvatori o no, guai a voi se disturbate la festa!
+34552|Salvatori o no, guai a voi se disturbate la festa!
+34823|Sarà per la protezione, ma mandare via una ragazza così giovane...
+34936|Non pensavo che si arrivasse a tanto...
+35093|Il Dio della Montagna ci aiuta... Che benedizione!
+35421|Ho temuto il peggio, ma per fortuna è tutto ricostruito.
+35856|Siete venuti! Ah, ecco! Prendete questo, se vi va!
+36124|Vi sarà utile nel viaggio!
+36498|Consegnare gli oggetti?
+36665|Avete scordato cosa vi serve?
+37184|Sono un bel po', ma conto su di voi! E... niente follie, eh?
+37434|Lavorando insieme lo rimetteremo in piedi. Poi tornate a trovarci!
+37659|Io resterò qui ancora un po' a dare una mano.
+37779|Quindi, se avete tempo, venite a trovarmi!
+38142|Siete venuti tutti!
+38327|Guardate! Ce l'abbiamo fatta, è tutto ricostruito!
+38595|Splendido! È il frutto della fatica di tutti.
+38847|Ciò che uno solo non può, tutti insieme lo possono...
+39041|Sì, è proprio così.
+39278|E ora, Oyuki, farete ritorno al vostro villaggio?
+39444|No, non ancora.
+39715|Vorrei rendermi utile qui ancora per un po'.
+39841|Ho capito. Avete tutto il mio sostegno.
+39951|Grazie! In bocca al lupo anche a voi!
+40191|Ah, a proposito dei materiali che vi avevo chiesto...
+40393|...mi servono ancora!
+40580|La ricostruzione è finita, ma ci sono tante cose da riparare.
+40720|Perciò, mi raccomando!
+41109|Grazie a Moano, io e mia moglie ci siamo salvati.
+41431|Finalmente il villaggio si è calmato.
+41757|Coniglietto sperso sui monti in fior/A destra e in su, sol neve attor
+41963|Coniglietto sperso sui monti in fior/A manca e in su, che batticuor
+42065|La mamma sua dove sarà?
+42200|A destra e in giù, di qua e di là/cerca la tana e pace non ha
+42516|Guarda a destra, piange, ma da laggiù/mamma chiama: corre e non piange più
+42673|Coccodè!
+42705|Cocò! Coccodèèè!
+43214|Ah, quanto da fare! Preparare la festa non è mica uno scherzo!
+43442|...Uh? E voi? Mai viste le vostre facce. Da dove arrivate?
+43572|E come siete entrati nel villaggio...?
+43763|Ah, siete venuti con la piccola Moano!
+44091|Stiamo preparando la festa, quindi c'è un po' di trambusto...
+44183|...ma restate!
+44300|Beh, io ho da fare. Vi saluto!
+44762|(Coraggio, piccola Oyuki...)
+44842|Bau bau!
+45231|Mh? Voi non siete di queste parti.
+45379|Eh? Vi ha portati Moano? Però... Questa sì che è una novità.
+45549|No, il santuario è più avanti. Vi saluto.
+45796|Il santuario è più avanti. Brrr... Che freddo, che freddo...!!
+46017|Si vede che non siete pratici del posto.
+46302|Non andate mai sul Sentiero del Non Ritorno, a nord-ovest!
+46484|Vi perdereste di sicuro.
+46763|Mh? E tu chi sei? Non sei di queste parti...
+46939|...Non sarai uno di quelli che ci hanno assalito?
+47220|Ma tu guarda... Non solo non mi conosci, ma mi insulti pure...
+47492|...Che noia dover spiegare. Ehi, tu, quello verde! Pensaci tu.
+47662|Gero? E perché io...?
+47885|Sergente, obbedisca. Così facciamo prima, no?
+47997|E va bene...
+48128|In ginocchio! In ginocchiooo! Ma lo sapete chi avete davanti?!
+48402|Costui è il venerabile Dio della Montagna, protettore del villaggio!
+48578|Giù la testa! In ginocchiooo!
+48677|I-Il Dio della Montagna...!? Perdonooo!!
+48961|...Figuriamoci se ci credo! Ma se è un ragazzino!
+49249|Il villaggio è in ginocchio e voi fate gli spiritosi... Che gente!
+49552|Scherzare in un momento simile! Non avete rispetto... Che gente!
+49659|Chi l'avrebbe detto che finiva così...
+49858|Fiuu... È dura, ma se ci diamo tutti da fare è un attimo.
+50040|E poi ci aiuta anche il Dio della Montagna! Su, al lavoro!
+50278|Brrr... Che freddo anche oggi...!!
+51921|Chi vuoi usare, mettilo in cima a sinistra.
+52541|Ehi, lo sai che con 0 PV si finisce KO?
+52655|Lo sapevi?
+52948|Beh, un viaggiatore lo saprà già, ma te lo dico lo stesso.
+53112|Quando i PV arrivano a 0 vai KO...
+53172|...e non puoi più fare nulla.
+53316|Però passa a fine scontro, o con magie e oggetti.
+53500|Perciò, in battaglia, occhi aperti!
+53724|Senti, senti, signore!
+53981|Se premi B insieme alla croce direzionale... si cammina!
+54141|Lo sapevi? Forte, eh?
+54479|Salve! Giro il mondo a raccogliere e studiare cose rare.
+54643|Ehilà, che combinazione!
+54734|Come, chi sono? Io! Io! Sono io!
+55034|Quello che gira il mondo a studiare cose rare...
+55120|Esatto! Proprio io!
+55287|Sa, vestito come prima qui darei nell'occhio.
+55407|Io so adeguarmi all'ambiente!
+55517|Ma lasciamo perdere...
+55728|Ehilà, siete tornati!
+55923|Con 6 di <1>/vi do 400 Gold!
+56110|Ma quello...! My sweetheart!! Me lo cedete, vi prego!?
+56300|Dare 6 di <1>?
+56420|Grazie! Ecco quanto promesso.
+56572|Ottenuti 400 Gold!
+56814|Oooh...! Che enorme peccato... Pazienza, sarà per un'altra volta...
+#Field/Script/Twn_03/Idx_01/Event.dat
+201|Sono 5 Gold a preghiera. Volete pregare?
+338|Tlin tlin
+510|La fortuna sembra cambiata...
+669|Gero!? Ho sbagliato e ho messo 50 Gold!
+745|E adesso che faccio?!
+842|Kuuu ku ku~ Rassegnati, capo.
+1450|Non hai abbastanza Gold.
+1836|Mh, vi vedo in salute. Alla ricostruzione pensiamo noi.
+2273|Oh, eccovi finalmente. Vi stavo aspettando.
+2449|Gero? Ha bisogno di noi?
+2739|L'avrete già notato: il villaggio è ricostruito.
+2833|In effetti è tutto più bello!
+3097|Quindi è merito del tuo potere? Un dio non va preso alla leggera...
+3237|Non fraintendete.
+3404|Non ho fatto tutto da solo. Se il villaggio è in piedi...
+3476|...è di tutti.
+3623|È vero. Soprattutto Oyuki ce l'ha messa tutta.
+3971|Sì, quella ragazza ha lavorato sodo. Tutto il villaggio gliene è grato.
+4225|...All'inizio Oyuki temeva che l'avrebbero odiata.
+4449|Lo temevo anch'io, e un poco la tenevo d'occhio...
+4639|E invece, paure inutili?
+4686|Proprio così.
+4849|E adesso che è tutto finito, tu che farai?
+4925|Mah...
+4950|Penso che resterò qui ancora un po'.
+5140|Voglio vedere come va.
+5215|Ma ora basta. Già che ci siete, riposatevi un po' anche voi.
+5357|Già che ci siete, riposatevi pure.
+5659|Ho girato tanto, ma bene come qui non sto da nessuna parte.
+5837|Credo che mi fermerò di nuovo per un po'.
+#Field/Script/Twn_03/Idx_02/Event.dat
+140|Benvenuta! ...Ah, sei tu, Moano.
+384|Che ti serve oggi? Mh? E quelli dietro? Mai visti...
+534|Vedi, è andata così e cosà...
+583|Ah, ecco.
+650|...E così sto facendo da guida allo zietto e ai suoi!
+729|Zietto, il Negozio Punti...
+955|...è dove si scambiano i Punti Grado raccolti.
+1203|Sono punti che valutano come vi comportate in battaglia.
+1533|Per esempio mettendo a segno molti colpi di fila o vincendo in fretta...
+1683|Chi combatte bene ne riceve tanti!
+1785|Con quei punti, qui...
+1909|...si ottengono vari oggetti.
+1994|E anche le ricette dei curry...
+2102|...che aumentano le statistiche!
+2335|Vi avevo detto che non si può cucinare di continuo...
+2507|...ma questi curry si possono mangiare uno dopo l'altro!
+2677|Quindi mangiane tanti e diventa forte, zietto!
+2805|...cioè, tipo, supernutriente?
+2852|Allora, zietto? È tutto chiaro?
+3037|Certo, volentieri!
+3160|Bene, zietto. Ora andiamo al Negozio di Guardian!
+3396|Benvenuti! Guardate pure con calma.
+#Field/Script/Twn_03/Idx_03/Event.dat
+272|Zietto, il negozio con quest'insegna è il Negozio di Guardian.
+379|GERO!? E quelli che ci fanno qui?!
+481|"Quelli" cosa, sergente?
+664|Soldato Tamama, guardi bene l'insegna!
+741|Tamà! Ma... Ma quelli sono...!
+918|Se n'è accorto, finalmente! I miei adorati Gunpla!
+1108|Trovarli proprio qui! Sono l'uomo più fortunato del mondo!
+1236|È strano.
+1263|Già...
+1331|Che cosa c'è di strano?
+1506|Noi siamo stati catapultati in un altro mondo...
+1624|...quindi che ci fa qui un giocattolo terrestre?
+1736|Tsk... Ho un brutto presentimento... Kuuu ku ku ku
+1905|Ehi, ehi! Che ci fate lì impalati?!
+2169|Sbrighiamoci, o i Gunpla finiranno!
+2249|Gunpla? Zietto, per caso...
+2347|...stai parlando di questi Guardian?
+2427|Sì, perché...?
+2502|Zietto, questi non sono Gunpla. Si chiamano Guardian.
+2686|A quanto pare, in questo mondo i Gunpla si chiamano Guardian.
+2824|Però sono identici ai Gunpla...
+2980|...E a cosa servono di preciso questi Guardian?
+3124|Si equipaggiano!
+3217|Stai attento, zietto: equipaggiando un Guardian...
+3303|...aumentano le statistiche...
+3405|...oppure si ottengono abilità speciali.
+3459|Si chiamano Abilità Guardian...
+3605|...e danno tanti effetti diversi.
+3681|E poi...
+3748|...ogni Guardian può avere fino a tre abilità.
+3828|Prima di comprare, controllate bene...
+3986|...quali abilità ha ciascun Guardian!
+4088|...cioè, tipo, supersconti?
+4141|Allora, zietto? Hai capito tutto sui Guardian?
+4350|Va bene!
+4509|Zietto, direi che ti ho mostrato più o meno tutto...
+4721|...quindi torno al lavoro!
+4818|Grazie di tutto, Moano!
+5369|Mmh... Quale compro? Sono indeciso...
+5656|Però, se prima non vendo la roba che ho preso ai mostri...
+5842|...i soldi non mi bastano.
+6100|Tu lo sai cosa sono le abilità?
+6201|Sono quelle che si imparano salendo di livello.
+6377|Se ne imparano fino a tre...
+6570|...e quasi tutte hanno effetti diversi dalle Abilità Guardian.
+6745|Benvenuti! Venghino, signori, venghino!
+6968|Benvenuto, zietto! Guarda pure tutto!
+7098|Uh? Zietto, e quel signore chi è?
+7206|Eh?! Il Dio della Montagna?!
+7337|Hai degli amici davvero importanti, zietto!
+7501|Prego, guardi anche lei, signor Dio!
+7605|...cioè, tipo, tappeto rosso?
+7750|Benvenuti, zietto e signor Dio! Guardate pure tutto!
+7936|Zietto, capiti a proposito! ...cioè, tipo, incontro del destino?
+8248|L'altro giorno un viaggiatore, mentre lavoravo...
+8384|...mi ha insegnato una cosa!
+8467|Sono gli Ikinari Dango! Li ho provati e sono buonissimi!
+8585|Perciò lo insegno anche a te!
+8640|Ecco, zietto! Questa è la ricetta.
+8878|Ma la ricetta da sola non basta, quindi prendi anche questi!
+9176|Ora anche tu puoi fare gli Ikinari Dango!
+9332|Allora, zietto, che cosa vuoi vedere oggi?
+9626|Benvenuti! Guardate con calma.
+9750|Fare pratica con le KeroCa?
+9878|Non hai Carte Personaggio.

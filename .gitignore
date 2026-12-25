@@ -1,0 +1,5 @@
+*.nds
+*.dst
+*.dsv
+__pycache__/
+L.txt

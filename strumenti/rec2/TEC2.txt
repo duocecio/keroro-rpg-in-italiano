@@ -1,0 +1,25 @@
+0|Flare Impact|Lancia due bombe a mano.
+1|Rapid Shoot|Tre spari in diagonale verso l'alto.
+2|Blast Flare|Spara una granata che esplode.
+3|Muzzle Rush|Raffica di spari ad alta velocità.
+4|Snipe End|Prende la mira e spara un laser che trapassa tutto.
+5|Shock Sphere|Proiettile speciale che paralizza.
+6|Splid Line|Spara un laser che si allarga.
+7|Venom Sphere|Proiettile speciale che avvelena.
+8|Blast Rain|Lancia missili che ricadono davanti a sé.
+9|Burst Limit|Lancia una bomba telecomandata e la fa esplodere.
+10|Burn Blaze|Lancia fiamme davanti a sé.
+11|Dragoon Phantom|Chiama i funnel e concentra il fuoco sul nemico.
+12|Fiamma Ardente|L'esplosione scaraventa via il nemico. [Samurai]
+13|Cannone Loto|Cannonata che fa molti danni. [Samurai]
+14|Fuoco a Pioggia|Col segnale di fumo ordina un bombardamento. [Samurai]
+15|I-Threat|Otto spari rapidissimi a passo di danza. [Pirata]
+16|R-Rush|Spara dal basso e lancia in aria il nemico. [Pirata]
+17|B-Storm|Investe il nemico con mille proiettili. [Pirata]
+18|Blaze Lance|Si avvicina, colpisce e sparisce. [Cavaliere]
+19|Soul Fafnir|Lancia in diagonale un'aura a forma di drago. [Cavaliere]
+20|A-Requiem|Fa vibrare tutto col potere di Lorelei.
+21|Flare Bullet|Magia: lancia una palla di fuoco.
+22|Flame Cross|Magia: croce di fuoco sul nemico.
+23|Resurrect|Magia: rianima un compagno a terra. [Cavaliere]
+24|D-Full Burst|Super mossa: su Dendro Giroro falcia tutto intorno.

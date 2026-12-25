@@ -1,0 +1,75 @@
+0|Mappa Keparou|Indica dove sono i tesori: per alcuni serve la chiave. Si usa anche con START sulla mappa.
+1|Album KeroCa|Raccoglitore delle KeroCa ottenute. Contiene al massimo 7 copie di ogni carta.
+2|Bestiario|Raccoglie i mostri incontrati. Completalo e diventa un Kero-monking!
+3|Guida|Tutte le spiegazioni sentite finora. I consigli della gente si aggiungono da soli.
+4|Mappa del Mondo|La mappa in basso. Sulla mappa del mondo tocca città e dungeon per esaminarli.
+5|Flauto Guida|Serve a chiamare l'Uccello Sacro. Sulla mappa del mondo si usa con Y.
+6|Cosplay Samurai|Avuto da Moano. Cinque costumi per usare le tecniche samurai.
+7|Cosplay Pirata|Avuto da Moana. Cinque costumi per usare le tecniche pirata.
+8|Cosplay Cavalier|Avuto da Moanne. Cinque costumi per usare le tecniche da cavaliere.
+9|Hercules|Una delle armi leggendarie che sigillarono il Re Demone. Solo gli eletti la possono usare.
+10|Ragnarok|Una delle armi leggendarie che sigillarono il Re Demone. Solo gli eletti la possono usare.
+11|Excalibur|Una delle armi leggendarie che sigillarono il Re Demone. Solo gli eletti la possono usare.
+12|Amanomurakumo|Una delle armi leggendarie che sigillarono il Re Demone. Solo gli eletti la possono usare.
+13|Aegis|Una delle armi leggendarie che sigillarono il Re Demone. Solo gli eletti la possono usare.
+14|Libro di Eibon|Il grimorio leggendario che sigillò il Re Demone. Contiene ogni sapere.
+15|Chiave Blu|Chiave speciale per i tesori più rari di Keparou.
+16|Chiave Rossa|Chiave speciale per i tesori rarissimi di Keparou.
+17|Chiave Segreta|Apre la porta chiusa della Città della Gioia: vi attende il miglior duellante di KeroCa.
+18|Maschera Bronzo|Maschera della copia di Gemumu. Prova di averla battuta a "Normale".
+19|Maschera Argento|Maschera della copia di Gemumu. Prova di averla battuta a "Difficile".
+20|Maschera d'Oro|Maschera della copia di Gemumu. Prova di averla battuta a "Mania".
+21|Maschera Platino|Maschera della copia di Gemumu. Prova di averla battuta a "Unknown".
+22|Pacco di Moana|Pacco affidato da Moana. Va portato al barista della Città della Gioia.
+23|Ricevuta|Ricevuta del pacco, data dal barista. Va portata a Moana.
+24|Lettera Rosa|Affidata da una bella ragazza. Va portata a un cavaliere di Royal City.
+25|Lettera Blu|Affidata da un cavaliere. Va portata alla bella ragazza di Vacance City.
+26|Tesoro Sepolto|Il tesoro di cui parlava la guardia. Era sepolto sotto il pino del valico.
+27|Candela Ninja|Candela che non si spegne facilmente: comodissima. Ma fa poca luce.
+28|Relitto di Nave|Resti della nave regalata dal sindaco dei pescatori. Magari servono...
+29|Bracciale Alea|Perso da Alea. È di hihiirokane, un metallo speciale, e non ha un graffio.
+30|Bracc. di Momoel|Prestato da Momoel. Tesoro delle sirene: serve per entrare nell'Isola Mistica.
+31|Erba Sirena|Pianta dell'Isola Mistica. Indispensabile per l'Amuleto Marino.
+32|Amuleto Marino|Amuleto delle sirene: protegge chi lo porta dai pericoli del mare.
+33|Pezzo di Stele|Quattro pezzi aprono la via per le Rovine degli Dèi. Le scritte sono illeggibili.
+34|Torcia|Grossa torcia avvolta in un panno che brucia bene. È la chiave delle Rovine degli Dèi.
+35|Sfera di Fuoco|Strana sfera col potere del fuoco. Va posata nel luogo giusto.
+36|Sfera di Vento|Strana sfera col potere del vento. Va posata nel luogo giusto.
+37|Sfera di Terra|Strana sfera col potere della terra. Va posata nel luogo giusto.
+38|Sfera d'Acqua|Strana sfera col potere dell'acqua. Va posata nel luogo giusto.
+39|Talismano|Avuto da Oyuki. Sarebbe un'arma potente, ma lo sanno usare solo gli onmyoji.
+40|Cannocchiale|Avuto dal Capitano. Vecchio dono di un pirata che si prese cura di lui.
+41|Stella Capelli|Fermaglio a stella avuto da Momoel. La magia delle sirene protegge chi lo porta.
+42|Mantello Reale|Avuto da Summer. Lo stemma reale infonde coraggio.
+43|Anello del Patto|Anello viola avuto da Rain. Guida chi lo porta sulla retta via.
+44|Amuleto di Moa|Fatto a mano da Moa, pregando che Keroro e gli altri tornino sani e salvi.
+45|Rosario del Dio|Rosario di cristallo del Dio della Montagna. Emana un'aura sacra.
+46|Dado Misterioso|Avuto da Sannojo. È truccato: esce sempre lo stesso numero.
+47|Bussola Spettri|Avuta da Vinter. È maledetta? Indica sempre una direzione che non è il nord.
+48|Orbe di Alea|Orbe magico, bianco e splendente, pieno della fiducia di Alea.
+49|Frusta di Ilinx|La frusta preferita di Ilinx. Comanda i mostri, ma è difficile da usare.
+50|Nastro Mimicry|Il nastro preferito di Mimicry. Dicono che protegga una volta sola.
+51|Trivella|L'arma dell'eroe che sconfisse i mostri del sottosuolo. *Da "Dig Dug"
+52|Super Sword|L'arma del giovane che uccise i draghi per la principessa. *Da "Dragon Buster"
+53|Tridente|L'arma leggendaria del servo della valchiria. *Da "Legend of Valkyrie"
+54|Vecchi Occhiali|Occhiali del pilota che difese Birdland. *Da "Sky Kid"
+55|Giacca Nera|Giacca di pelle di un abile agente della VSSE. *Da "Time Crisis"
+56|Spada di Cromo|Arma sacra dell'eroe che sfidò la torre di 60 piani. *Da "The Tower of Druaga"
+57|Bastone BC|Lo scettro che sigillò il demone della torre. *Da "The Tower of Druaga"
+58|Casco Rosso|Casco della protagonista dello spettacolo "Wonder Momo". *Da "Wonder Momo"
+59|Sciarpa Rossa|Sciarpa dell'eroe che difese il quartiere di Nitta. *Da "Bravoman"
+60|Kusanagi|Spada dello spirito Heike che sfidò un esercito di demoni. *Da "Genpei Toma Den"
+61|Calzoncini|Calzoncini bianchi di un monello birichino. *Da "Yokai Dochuki"
+62|Anello Vento|Anello del ragazzo che viaggia nei sogni e comanda il vento. *Da "Klonoa"
+63|Manganello|Lo impugnava il poliziotto che combatteva i ladri. *Da "Mappy"
+64|Trapano|Il trapano del ragazzo che salvò il mondo scavando. *Da "Mr. Driller"
+65|Waganizer|Potenziamento dell'eroe che sfidò il Dr. Devil. *Da "Wagan Land"
+66|Skateboard|Lo skateboard del corridore che superò mille ostacoli. *Da "Metro-Cross"
+67|Power Pellet|Oggetto speciale dell'eroe giallo che sembra una pizza. *Da "Pac-Man"
+68|Spada Lucente|Spada della figlia del dio che salvò Marvel Land. *Da "Legend of Valkyrie"
+69|Epitaffio|Programma speciale di un guerriero di un altro mondo. *Da ".hack//G.U."
+70|Piccola Palla|Una pallina che non è riuscita a diventare una stella. *Da "Katamari Damacy"
+71|Grande Corona|Una corona d'oro semplice ed enorme. *Da "Katamari Damacy"
+72|Chiave Airbike|Chiave della moto del cacciatore detto Dio Dorato della Morte. *Da "Klonoa Heroes"
+73|Bacchette Taiko|Per battere un tamburo (?) dalla faccia enorme. *Da "Taiko no Tatsujin"
+74|Bio Computer|Computer costruito per governare Xevious. *Da "Xevious"

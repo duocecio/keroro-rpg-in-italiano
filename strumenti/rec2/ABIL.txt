@@ -1,0 +1,126 @@
+0|Fuga|Fuggi prima dagli scontri
+1|Orgoglio|BR sale piano in attesa
+2|Coraggio|Più BR hai, più Attacco
+3|Assorbire|Piatti più forti (no curry)
+4|Gelosia|Danni di fila: BR sale
+5|Vendetta|Meno PV hai, più Attacco
+6|Estensione|Bonus stato più lunghi
+7|Spirito|PV salgono piano in attesa
+8|Temerario|PV sotto 20%: Att. e Dif. su
+9|Sinistro|Più critici sui punti deboli
+10|Analisi|Lente Analisi più efficace
+11|Riduzione|Magie più rapide del 30%
+12|Invisibile|I nemici ti mirano meno
+13|Resistenza|Meno stati anomali
+14|Rapidità|I CC tornano prima
+15|Colpo|Attacco fisico +5%
+16|Colpo II|Attacco fisico +10%
+17|Colpo III|Attacco fisico +15%
+18|Magia|Attacco magico +5%
+19|Magia II|Attacco magico +10%
+20|Magia III|Attacco magico +15%
+21|Incanto|Magie più rapide del 5%
+22|Incanto II|Magie più rapide del 10%
+23|Incanto III|Magie più rapide del 15%
+24|Limite Rotto|CC x2, tecniche più forti
+25|Risparmio|Tecniche: costo CC -1
+26|Contrattacco|Più danni a chi attacca
+27|Ascesa|Super mossa più forte
+28|Danno 1/2|Danni ai nemici: 1/2
+29|Danno 1/4|Danni ai nemici: 1/4
+30|Danno 1|Danni ai nemici: sempre 1
+31|Crisi|PV sotto 50%: Attacco su
+32|Crisi II|PV sotto 20%: Attacco su
+33|Difendere|Difesa +5%
+34|Difendere II|Difesa +10%
+35|Difendere III|Difesa +15%
+36|Guardia|In guardia: meno danni
+37|Guardia II|In guardia: molti meno danni
+38|Anti-Veleno|Immune al veleno
+39|Anti-Paralisi|Immune alla paralisi
+40|Anti-Paura|Immune alla paura
+41|Anti-Pietra|Immune alla pietra
+42|Anti-Stordim.|Immune allo stordimento
+43|Anti-Tutto|Immune agli stati anomali
+44|Scudo Fuoco|Meno danni di fuoco
+45|Scudo Acqua|Meno danni di acqua
+46|Scudo Vento|Meno danni di vento
+47|Scudo Terra|Meno danni di terra
+48|In Piedi|Barcolli per meno tempo
+49|Saldo|A volte non barcolli
+50|Saldo II|Non barcolli mai
+51|Sopravvivi|In guardia non vai a 0 PV
+52|Agile|Velocità +5%
+53|Agile II|Velocità +10%
+54|Agile III|Velocità +15%
+55|BR Lungo|BR dura il 20% in più
+56|BR Rapido|BR cresce prima
+57|Rinascita|A volte ti rialzi dal KO
+58|Rinascita II|Ti rialzi dal KO una volta
+59|Provocatore|Provocando sale il BR
+60|Cura Su|Oggetti e tecniche: più PV
+61|Cura Finale|Un po' di PV dopo gli scontri
+62|Rigenera|PV salgono piano in lotta
+63|Dinamo|BT sale piano in lotta
+64|Effetto Su|Bonus stato più forti
+65|Effetto Lungo|Bonus stato più lunghi
+66|Studio|EXP di tutti x1.2
+67|Studio II|EXP di tutti x1.5
+68|Felicità|Gold in battaglia x1.2
+69|Voto Alto|Punti Grado x1.2
+70|Esibizione|I nemici ti mirano di più
+71|Furtivo|I nemici ti mirano meno
+72|Colpevole|Stato -30%, sfortuna
+73|Punizione|Stato 1/2, gran sfortuna
+74|Borseggio|Rubi più spesso
+75|Raccolta|Più oggetti dai nemici
+76|PV +200|PV massimi +200
+77|PV +400|PV massimi +400
+78|PV +600|PV massimi +800
+79|CC +2|CC massimi +2
+80|CC +3|CC massimi +3
+81|CC +4|CC massimi +4
+82|Attacco +20|Attacco massimo +20
+83|Attacco +40|Attacco massimo +40
+84|Attacco +60|Attacco massimo +60
+85|Difesa +20|Difesa massima +20
+86|Difesa +40|Difesa massima +40
+87|Difesa +60|Difesa massima +60
+88|Velocità +20|Velocità massima +20
+89|Velocità +40|Velocità massima +40
+90|Velocità +60|Velocità massima +60
+91|Fortuna +1|Fortuna +1
+92|Fortuna +2|Fortuna +2
+93|Fortuna +3|Fortuna +3
+94|Fortunone|Fortuna al massimo
+95|Att. Magico 1|Attacco magico +4%
+96|Att. Magico 2|Attacco magico +8%
+97|Att. Magico 3|Attacco magico +12%
+98|Difesa Su 1|Difesa +4
+99|Difesa Su 2|Difesa +8
+100|Difesa Su 3|Difesa +12
+101|Difesa Giù 1|Difesa -4
+102|Difesa Giù 2|Difesa -8
+103|Difesa Giù 3|Difesa -12
+104|Meno Veleno|50%: eviti il veleno
+105|Meno Paralisi|50%: eviti la paralisi
+106|Meno Paura|50%: eviti la paura
+107|Meno Pietra|50%: eviti la pietra
+108|Meno Stordim.|Ti stordisci meno
+109|Meno Fuoco|Danni di fuoco -25%
+110|Meno Acqua|Danni di acqua -25%
+111|Meno Vento|Danni di vento -25%
+112|Meno Terra|Danni di terra -25%
+113|Velocità Su 1|Velocità +4
+114|Velocità Su 2|Velocità +8
+115|Velocità Su 3|Velocità +12
+116|Velocità Giù 1|Velocità -4
+117|Velocità Giù 2|Velocità -8
+118|Velocità Giù 3|Velocità -12
+119|PV +120|PV massimi +120
+120|PV +240|PV massimi +240
+121|PV +360|PV massimi +360
+122|Fortuna +1|Fortuna +1
+123|Fortuna +2|Fortuna +2
+124|Fortuna -1|Fortuna -1
+125|Fortuna -2|Fortuna -2

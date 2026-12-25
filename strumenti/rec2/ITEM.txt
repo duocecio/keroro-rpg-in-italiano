@@ -1,0 +1,65 @@
+0|Erba medica|Erba un po' amara. Ridà il 30% dei PV massimi a un alleato.
+1|Erba medica+|Erba molto amara. Ridà il 50% dei PV massimi a un alleato.
+2|Erba medica++|Erba terribilmente amara. Ridà il 75% dei PV massimi a un alleato.
+3|Elisir antico|Misterioso farmaco creato con tecniche antiche. Ridà tutti i PV a un alleato.
+4|Pietra saggia|Pietra magica rossa, frutto dell'alchimia. Ridà il 50% dei PV massimi a tutti.
+5|Batteria S|Piccola batteria per ricaricare i macchinari. Ridà il 30% dei BT massimi.
+6|Batteria M|Grossa batteria per ricaricare i macchinari. Ridà il 60% dei BT massimi.
+7|Batteria L|Batteria enorme per ricaricare i macchinari. Ridà tutti i BT.
+8|Lente d'analisi|Lente magica che vede tutto. Usata su un nemico, ne rivela le statistiche.
+9|Antidoto|Polverina davvero disgustosa. Cura il veleno a un alleato.
+10|Antiparalisi|Polverina davvero aspra. Cura la paralisi a un alleato.
+11|Coraggina|Polverina davvero piccante. Ridà coraggio a un alleato impaurito.
+12|Depietrificante|Polverina davvero dolce. Cura la pietrificazione a un alleato.
+13|Panacea|Polverina davvero gustosa. Cura tutti gli stati alterati a un alleato.
+14|Cordyceps|Polverina davvero puzzolente. Annulla tutte le variazioni di statistiche a un alleato.
+15|Sacro Calice|Coppa consacrata. Annulla stati alterati e variazioni di statistiche a un alleato.
+16|Sfera vitale|Strana sfera color ambra. Rianima un alleato e gli ridà il 40% dei PV massimi.
+17|Sfera miracolo|Grossa sfera color ambra. Rianima un alleato e gli ridà tutti i PV.
+18|Sfera vittoria|Mistica sfera con una stella. Rianima tutti gli alleati e ridà loro tutti i PV.
+19|Bacca attacco|Bacca rossa e matura. Aumenta l'attacco di un alleato per un po'.
+20|Bacca difesa|Bacca blu e dura. Aumenta la difesa di un alleato per un po'.
+21|Bacca velocità|Bacca gialla e sottile. Aumenta la velocità di un alleato per un po'.
+22|Cristallo cuore|Potere del Cuore cristallizzato. Riempie al massimo la barra BR di un alleato.
+23|Collirio ladro|Collirio magico col potere dei ladri. Per un po' rivela dove sono tutti i forzieri.
+24|Campana angelica|Campana dal suono celestiale. Per un po' s'incontrano meno nemici.
+25|Campana Oscura|Campana dal suono malvagio. Per un po' s'incontrano più nemici.
+26|Scheggia d'orbe|Frammento di un orbe azzurro. Raccoglierne quattro non aumenta la vita massima.
+27|Ammasso d'orbe|Palla di schegge raccolte facendole rotolare dal piccolo principe di una certa stella.
+28|Pietra spirito|Pietra bianca e opaca. Molto usata per fabbricare batterie.
+29|Pietra Amida|Studi recenti ne stanno svelando i misteri. A cosa serva, però, non è ancora chiaro.
+30|Bacchetta magica|Indispensabile a ogni maghetta. È per sole ragazze: il plotone non può equipaggiarla.
+31|Tesoro fatato|Strano tesoro delle fate. Può toccarlo solo chi ha il cuore puro.
+32|Passap. demone|Per viaggiare tra il mondo dei demoni e quello umano. Sta per scadere.
+33|Quaderno nero|Dove un demone annota i suoi rancori. Le pagine sono fitte di nomi di persone.
+34|Vanga da campo|Vecchia vanga molto amata dai contadini. Sta bene in mano a chiunque.
+35|Vanga d'autore|Vanga di un vero maestro. Si nota la cura maniacale per forma e materiali.
+36|Pelliccia mostro|Pelliccia piuttosto ruvida. Pizzica, quindi non è un granché da usare.
+37|Pelliccia Rara|Pelliccia di qualità, soffice al tatto. Piace molto anche alle signore.
+38|Mantello mago|Ampio mantello per maghi. Va fortissimo tra gli anziani.
+39|Superlega|Robustissima ed estremamente duttile: è il miglior materiale dopo il mithril.
+40|Spada Ruggine|Spada trascurata e piena di ruggine. Tolta quella, funziona ancora.
+41|Guanti di pelle|Eleganti guanti di pelle resistente. Il plotone non può equipaggiarli.
+42|Maschera|Edizione limitata non in vendita. Ne hanno fatte tante, perciò vale poco.
+43|Tenuta da ninja|Completo che i ninja indossano per non farsi notare nel buio.
+44|Ascia Ruggine|Ascia trascurata e piena di ruggine. Tolta quella, funziona ancora.
+45|Ascia maledetta|Potente ascia d'acciaio. È maledetta, quindi non si può equipaggiare.
+46|Lancia Ruggine|Lancia trascurata e piena di ruggine. Tolta quella, funziona ancora.
+47|Lancia maledetta|Potente lancia d'acciaio. È maledetta, quindi non si può equipaggiare.
+48|Bandana sporca|Bandana che puzza di sudore. Mai lavata come si deve: è un paradiso per i batteri.
+49|Stivali di pelle|Bellissimi stivali di pelle resistente. Il plotone non può equipaggiarli.
+50|Mutande da lotta|Mutande infuocate e grintose. Indossandole viene voglia di contare: uno, due, tre!
+51|Mutande Fortuna|Le mutande per i momenti decisivi. L'ideale è indossarle nuove di zecca.
+52|Cristallo bianco|Rarissimo cristallo bianco. I negozi lo pagano bene.
+53|Cristallo blu|Rarissimo cristallo blu. I negozi lo pagano bene.
+54|Cristallo verde|Rarissimo cristallo verde. I negozi lo pagano molto bene.
+55|Crist. cremisi|Rarissimo cristallo cremisi. I negozi lo pagano molto bene.
+56|Cristallo nero|Rarissimo cristallo nero. I negozi lo pagano molto bene.
+57|Crist. di rame|Rarissimo cristallo di rame. I negozi lo pagano molto bene.
+58|Crist. argento|Rarissimo cristallo d'argento. I negozi lo pagano molto bene.
+59|Cristallo d'oro|Rarissimo cristallo d'oro. I negozi lo pagano a peso d'oro.
+60|Diamante grezzo|Grosso diamante grezzo. I negozi lo pagano a peso d'oro.
+61|Smeraldo grezzo|Grosso smeraldo grezzo. I negozi lo pagano a peso d'oro.
+62|Rubino grezzo|Grosso rubino grezzo. I negozi lo pagano a peso d'oro.
+63|Zaffiro grezzo|Grosso zaffiro grezzo. I negozi lo pagano a peso d'oro.
+64|Giada grezza|Grossa giada grezza. I negozi la pagano a peso d'oro.

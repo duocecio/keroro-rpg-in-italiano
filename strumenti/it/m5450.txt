@@ -1,0 +1,510 @@
+5450|Ecco, ora è pulito.
+5451|Bambini bravi, buttate anche voi la spazzatura nel cestino, eh!
+5452|Bambini bravi, la spazzatura si butta sempre nel cestino, eh!
+5453|Ah, scusate, non vi avevo visti.
+5454|Quando mi concentro sulla ricerca, non vedo più nulla.
+5455|C'è un po' di disordine, ma non fateci caso.
+5456|Mio figlio fa il ricercatore, ma su che cosa...
+5457|...me l'ha spiegato e non ci ho capito nulla!
+5458|Mh? Siete amici di mio figlio? È in camera sua.
+5459|Da grande farò il ricercatore come il mio fratellone!
+5460|Sì? Perché faccio ricerca qui?
+5461|Perché se la faccio a casa, il mio fratellino è contento.
+5462|Quando lo vedo sorridere, la ricerca mi viene meglio!
+5463|Ehi, tu... Ti va una bibita losca che fa diventare forti?
+5464|Eh eh eh eh eh... Lo sapevo, la vuoi! Allora prendi questa!
+5465|E prendi pure questi!
+5466|Bevila subito e senti che effetto fa! Eh eh eh eh eh...
+5467|Eh eh eh eh eh... Che effetto fa il Succo Rosso...?
+5468|Se Kururu avesse detto prima che c'erano quelle tre...
+5469|Che c'è? Vuoi dare la colpa a me?
+5470|Altro che dare la colpa! È un dato di fatto!
+5471|Su, su... Ora siete di nuovo in cinque, cercate di andare d'accordo!
+5472|Tu! Non ti fai nemmeno vedere in faccia, quindi sta' zitto!
+5473|EH!? Oh... S-Scusate...
+5474|Uffa! Basta litigare! Su, muoviamoci!
+5475|Uffaaa! Il sergente e Giroro non mi si devono avvicinare!
+5476|Proprio così. Verde e rosso affiancati mi fanno male agli occhi.
+5477|COSA?!
+5478|Piantatela! Ma che vi prende?! Litigate per ogni sciocchezza...
+5479|Gero... In effetti c'è qualcosa di strano...
+5480|Già... Pare che non riusciamo a controllarci.
+5481|In che senso, Kururu?
+5482|Eeeh!? Se vuoi saperlo, scoprilo da solo.
+5483|Ho detto basta! Su, andiamo avanti!
+5484|Ragazzi... Perdonatemi...! Io, il vostro capitano...
+5485|...vi ho guardati cadere uno dopo l'altro senza far nulla...
+5486|Non merito di essere capitano!
+5487|Avevo perso di vista quello che conta davvero...!
+5488|Il plotone Keroro è tale solo se siamo in cinque! E invece...
+5489|No... Siamo noi che ci siamo montati la testa...
+5490|Sergente, mi perdoni... Anch'io sono stato troppo egoista!
+5491|Keroro... Ragazzi...! Anch'io ero fuori di me!
+5492|Sì, eravate fuori di voi... Vi arrabbiavate subito tutti...
+5493|Le emozioni... Ho capito. È di nuovo opera di quelle tre.
+5494|Allora le nostre liti sono colpa loro?!
+5495|Già... A quanto pare ci hanno mandato in tilt le emozioni.
+5496|...Allora dobbiamo ricambiare il favore. Andiamo tutti!
+5497|I cinque del plotone Keroro hanno ritrovato la fiducia reciproca!
+5498|Il plotone Keroro ottiene il nome in codice <1>!
+5499|Plotone Keroro, di nuovo in azione!
+5500|Ehi! Quelle là stanno combinando qualcosa!
+5501|Sapevo che sareste venuti, ma non così presto...
+5502|Non ci ostacolerete! Andiamo, Mimicry!
+5503|Ricevuto, sorella!
+5504|Mostrate a tutti quanto vale la forza di noi tre insieme!
+5505|Per queste basto e avanzo io! Voi non mettetevi in mezzo!
+5506|Kuuu ku ku! Fatti da parte, vecchio inutile!
+5507|Il merito è mio! Se le batto, il capitano divento ioo!!
+5508|Che vergogna... Posso fidarmi solo delle mie forze!
+5509|G-GERO!! RAGAZZIII!!
+5510|OH OH OH OH! Vinciamo! Stavolta vinciamo!
+5511|Non riescono neanche a reagire!
+5512|GIRORO! KURURU! TAMAMA! DORORO! RIALZATEVIII!!
+5513|Uuuh! Io che dovevo tenerli uniti, preso da emozioni sciocche...
+5514|...ho fatto annientare i miei uomini! Che disonore!
+5515|Sì... Fidarsi e sostenersi a vicenda: ecco che cosa vuol dire essere sorelle.
+5516|E chiunque si metta contro di noi sarà eliminato!
+5517|I-Il plotone Keroro... Per colpa mia...
+5518|Scappiamo!
+5519|G-Gero!
+5520|Tsk! Siete già di ritorno?!
+5521|Allora avrei dovuto finirvi prima...
+5522|Non c'è dubbio... È con quello che ci amplificavano le emozioni.
+5523|Eh eh! Ci avete scoperte! Ma tanto non cambia niente!
+5524|No! I nostri cuori sono uno solo! Non ci ingannate più!
+5525|Non è possibile... Il potere del grimorio è svanito!?
+5526|Fantastico! Il vostro Potere del Cuore ha vinto la loro magia!
+5527|NON CI CREDO!? MA PERCHE?! A-Ancora una volta...!
+5528|Ch-Che succede!?
+5529|Ora Keroro e gli altri possono indossare le armi leggendarie!
+5530|Kururu: <1>!/Dororo: <2>!
+5531|Tamama: <1>!/Giroro: <2>!
+5532|Keroro: <1>!
+5533|No... Le armi leggendarie hanno liberato il loro potere!?
+5534|Mi sento la forza scorrere in tutto il corpo!
+5535|Bene...! Così posso combattere con tutte le forze!
+5536|È come se udissi la voce dell'arma!
+5537|Ku ku ku~ Questa mi sa che è parecchio utile.
+5538|Non andrà come prima!
+5539|E va bene... Vedrete quanto è forte il legame di noi sorelle!
+5540|No... Noi tre sorelle, tutte unite, e non basta...
+5541|Perché volete rompere il sigillo del Re Demone...?
+5542|Per voi il nostro mondo può pure sparire, vero?!
+5543|Noi vogliamo salvare il nostro, di mondo!
+5544|Non è che vogliamo distruggere il vostro.
+5545|Al nostro mondo ci teniamo anche noi, come voi!
+5546|E allora perché...
+5547|C'è un altro modo di salvare il mondo, oltre al sigillo?!
+5548|C'è di sicuro!
+5549|Grazie all'aiuto di tanta gente di questo mondo...
+5550|...in qualche modo siamo riusciti ad arrivare fin qui.
+5551|E abbiamo appena capito quanto conti unire le forze tutti e cinque!
+5552|E se unissimo le forze tutti, amici e nemici?
+5553|Di sicuro il mondo si salverebbe!
+5554|Tutti, amici e nemici...
+5555|Tutti per il mondo...
+5556|Unire le forze?
+5557|Sì! Se uniamo le forze, in qualche modo ce la faremo!
+5558|È per questo che le armi vi hanno scelti... Ho capito.
+5559|Scommetterò sulle vostre parole!
+5560|Alea vi dà/<1>!
+5561|Ilinx vi dà/<1>!
+5562|Mimicry vi dà/<1>!
+5563|Aggiunti i supporti di Alea, Ilinx e Mimicry!
+5564|Noi andiamo avanti, verso il castello del Re Demone.
+5565|Se ci tradite, ve la faccio pagare!
+5566|È una promessa, eh!
+5567|Bene, le armi leggendarie ci sono! Intanto usciamo di qui!
+5568|"Quando gli sguardi dei tre s'incontreranno, la via nascosta si aprirà."
+5569|...Ho acceso il fuoco, ma non succede niente.
+5570|Di sicuro ce ne sono altri come questo.
+5571|Cerchiamoli!
+5572|C'è un candelabro spento.
+5573|Gero? Perché c'è un candelabro in un posto simile?
+5574|Non sarà che bisogna accenderlo?
+5575|E così magari si apre una porta segreta!
+5576|Ah, ecco! Un classico dei giochi di ruolo!
+5577|Allora proviamo subito ad accenderlo con/<1>!
+5578|Uh? Ma non si accende!
+5579|Forse ci vuole un fuoco più grande?
+5580|Allora andiamo a cercarlo!
+5581|Vedrai che l'oggetto giusto è in queste rovine.
+5582|Gero? E come fai a saperlo?
+5583|È il mio intuito di principessa!
+5584|G-Gero...
+5585|Oltre la distorsione dello spazio si vede un deserto.
+5586|Saltare nella distorsione dello spazio?
+5587|Oltre la distorsione dello spazio si vede un monte innevato.
+5588|Oltre la distorsione dello spazio si vede un vulcano.
+5589|È sigillato da un potere misterioso. Non ci si può avvicinare.
+5590|Ehi, mi sa che tra poco tocca a Gemumu. Siete pronti?
+5591|Certo! Per proteggere Fuyuki, Natsumi... e il nostro mondo!
+5592|Per Momocchi, Summer, il Capitano, Sannojo e tutta la gente di qui!
+5593|E per essere degni di quelle tre che ci hanno affidato le loro armi...
+5594|...dobbiamo battere a ogni costo Gemumu... anzi, il Re Demone!
+5595|Allora, tutti insieme, si va!
+5596|Scontro boss.
+5597|Muah ah ah ah! Non avete imparato la lezione? Eccovi di nuovo, eroi!
+5598|Davanti ai vostri occhi celebrerò il rito della fusione dei mondi!
+5599|Imprimetevi bene negli occhi la nascita di un mondo nuovo!
+5600|NO!
+5601|Il nostro mondo e anche questo...
+5602|...li proteggeremo entrambi!
+5603|Nessuno metterà le mani sulla Terra tranne il plotone Keroro!
+5604|E sia! Allora provate a fermare me, il Grande Re Demone Gemumu!
+5605|Ce l'abbiamo fatta?!
+5606|Ugh... Eh eh...! Muah ah ah ah! Grazie, eroi! Grazie!
+5607|Gero... Grazie...? E di che cosa?
+5608|Degni eroi che siete giunti al mio castello! Vi ringrazio di cuore!
+5609|Sono commosso da morire! Per fortuna non ho distrutto questo mondo!
+5610|Così posso battermi con gli eroi come Re Demone, proprio come volevo!
+5611|Muah ah ah ah! E ora ve lo mostro!
+5612|Il mio vero aspetto, ora che ogni sigillo è spezzato!
+5613|G-Gero... Ma quello è...
+5614|Su! Provate sulla vostra pelle la mia vera forza!
+5615|Ugh... Anche la mia forza finisce qui...
+5616|Eroi! Su, datemi il colpo di grazia...
+5617|FRATELLO!
+5618|Restare a guardare e basta... Noi non ce la facciamo!
+5619|Se dovete farlo, cominciate da noi!
+5620|V-Voi...
+5621|Gero... Noi non ne abbiamo nessuna intenzione.
+5622|A-Allora perché siete venuti qui...?
+5623|Noi vogliamo solo risolvere la faccenda e tornare nel nostro mondo.
+5624|Ma non c'è modo di...
+5625|No, forse un modo ci sarebbe.
+5626|Però a una condizione: Gemumu deve restare in questo mondo.
+5627|Con questo sistema, Gemumu non potrà mai più tornare di là.
+5628|Kururu, e perché Gemumu non può tornare?
+5629|Se dovessimo solo tornare noi, basterebbe il teletrasporto.
+5630|Ma per far sparire i mostri dalla Terra bisogna spegnerlo...
+5631|...e tagliare il legame tra i mondi. Da entrambi i lati, insieme.
+5632|Spegnere insieme i due apparecchi e Gemumu che resta qui...
+5633|Che cosa c'entrano l'uno con l'altro?
+5634|Questo mondo l'ha creato lui, no? Se lui non c'è, sparisce.
+5635|Se volete che questo mondo esista ancora, deve restare qui.
+5636|M-Ma no...
+5637|O questo mondo sparisce... o nostro fratello resta qui...
+5638|Come si fa a scegliere...?
+5639|Fratellone, tu vuoi tornare nel tuo mondo, vero...?
+5640|No... Va bene così... Vivrò qui per tutta la vita.
+5641|Ho voi, le mie care sorelline. Mi basta questo.
+5642|Fratello...
+5643|Le va bene davvero così... signor Gemumu...?
+5644|Tranquilli! In questo mondo sono un Re Demone eterno e invincibile!
+5645|Mi godrò fino in fondo il gioco chiamato "questo mondo"! Muah ah ah ah!
+5646|Su, è deciso. Voi tornate nel vostro mondo.
+5647|Il teletrasporto è già pronto.
+5648|Allora, a casa Hinata, sulla Terra! Teletrasporto: ACCESO!
+5649|Clic!
+5650|Vai nel deserto.
+5651|Vai sul monte.
+5652|Vai al vulcano.
+5653|Sigillato da un potere.
+5654|~Miniere Mohiya~
+5655|Vietato l'accesso senza permesso della Gilda dei Mercanti.
+5656|C'è una leva. Vuoi azionarla?
+5657|Un rumore, in lontananza.
+5658|Ehi, tu! Senza permesso non si entra!
+5659|Su, fuori, fuori!
+5660|Il permesso della Gilda ce l'abbiamo!
+5661|La Gilda ci ha dato il permesso!
+5662|Abbiamo il permesso della Gilda.
+5663|Il permesso della Gilda ce l'abbiamo. Ku ku ku~
+5664|Abbiamo il permesso della Gilda.
+5665|Ah, chiedo scusa! Prego, passate pure!
+5666|Qualche anno fa hanno scoperto delle rovine dei nani.
+5667|L'entrata è al nono piano sotterraneo.
+5668|Nel corridoio a destra c'è la scala per il terzo sotterraneo.
+5669|SU SU GIÙ GIÙ SINISTRA DESTRA SINISTRA DESTRA
+5670|La leva è tutta arrugginita: non si muove.
+5671|C'è una leva arrugginita. Vuoi azionarla con la forza?
+5672|A quanto pare la leva si è rotta.
+5673|La leva è rotta.
+5674|Mi sa che questi due interruttori vanno premuti insieme.
+5675|Mi premi quello di fronte, per favore?
+5676|Grazie! Volevo a tutti i costi questo forziere!
+5677|Per ringraziarti, ti insegno il mio colpo segreto!
+5678|Allora ciaooo!
+5679|Era vuoto.
+5680|Se lo brami, allontanati.
+5681|C'è un candelabro. Vuoi accenderlo?
+5682|Il candelabro è acceso.
+5683|È umido: non prende fuoco.
+5684|Vicolo cieco
+5685|A nord dimori la forza rossa, a ovest quella azzurra.
+5686|Fuoco e terra, acqua e vento: dimorino l'uno opposto all'altro.
+5687|Saggio avventuriero, ecco il tuo premio.
+5688|Addio...
+5689|<1> è posato qui.
+5690|Un piedistallo.
+5691|Posato <1>.
+5692|<1> brilla.
+5693|Saggio avventuriero, t'attendo dov'è scritto l'indizio.
+5694|<1>: rotto!
+5695|Un guerriero tanto forte da arrivare fin quaggiù...
+5696|La strada è ancora lunga! Ti insegno una tecnica per difenderti!
+5697|È una tecnica fighissima, no? Usala a più non posso!
+5698|"A chi controllerà ogni punto chiave si aprirà la via."
+5699|Cerchio magico d'emergenza
+5700|Gero...? Che cos'è?
+5701|KYAAAAAH!!
+5702|GRUAAAAAHH!!
+5703|Aggiunta la difficoltà Unknown.
+5704|Mi sono spaventato davvero...
+5705|Forse era il signore di queste miniere.
+5706|Batterci con uno così e vincere... Siamo diventati davvero forti.
+5707|Ormai non ci batte più nessuno!
+5708|Kuuu ku ku ku~ E chi lo sa?
+5709|Gero...? Kururu, hai detto qualcosa?
+5710|No, niente. Su, capo, usciamo di qui.
+5711|...DOVE C'È LUCE C'È TENEBRA... FINCHÉ VOI ESISTETE...
+5712|...IO RINASCERÒ OGNI VOLTA...
+5713|IO SONO IL RE DEMONE... ONNISCIENTE E ONNIPOTENTE...
+5714|C-Che ci fa qui il Re Demone...?
+5715|Un momento, ma questo...
+5716|Mi sa che è una copia fatta dal Re Demone.
+5717|UNA COPIA!?
+5718|E che cosa ci fa uno così in un posto simile?!
+5719|L'avrà potenziato troppo...
+5720|...ne avrà perso il controllo e l'avrà sigillato qui.
+5721|Un esperimento fallito...
+5722|Non possiamo lasciare a piede libero un tipo simile.
+5723|VOI...
+5724|V-VI UCSIDO
+5725|S'È IMPAPPINATO!? Gero... Ma è davvero pericoloso...?
+5726|Mi è passata tutta la tensione di colpo.
+5727|Kuuu ku ku~ Non sottovalutarlo, capo. È forte sul serio, garantisco io.
+5728|Arriva! State in guardia!!
+5729|DI NUOVO QUI... EROI...
+5730|STAVOLTA... VI RESPINGERÒ...
+5731|IO SONO IL RE DEMONE... ONNISCIENTE... E... ONNI...
+5732|RE... DE... MO... NE...
+5733|Ottenuta la prova della vittoria sulla copia: <1>!
+5734|Hai visto?! Questa è la vera forza del plotone Keroro!
+5735|Avanti così, battiamo anche il Re Demone vero!
+5736|Secondo i miei calcoli, chi batte questo, quello vero lo batte a occhi chiusi.
+5737|Non abbassiamo la guardia.
+5738|Comunque, basta deviazioni! Andiamo a battere quello vero!
+5739|...Se siamo qui, vuol dire che una volta l'abbiamo già battuto...
+5740|Ha detto qualcosa, maresciallo Kururu?
+5741|No, niente, capo. Kuuu ku ku~
+5742|PERCHÉ... PER... CHÉ...
+5743|Puoi rinascere quante volte vuoi...
+5744|...noi ti batteremo sempre!!
+5745|Avventurieri capaci di giungere fin quaggiù... Chi l'avrebbe detto...
+5746|Già che siete qui, vi insegnerò una mia potente magia!
+5747|Allora, come vi trovate con la mia magia?
+5748|Io sono colui che in questo luogo custodisce in eterno il tesoro.
+5749|Volete dunque battermi e avere il tesoro?
+5750|Chi non ha brame si allontani da qui.
+5751|Vi concederò il tesoro che ho custodito...
+5752|La vostra forza è ben lontana dalla mia. Andatevene subito da qui.
+5753|Dammi la campana...
+5754|Allora vi affronteranno costoro...
+5755|...Così pensavo, ma vedo che non l'hai...
+5756|Procurati entrambe le campane e poi torna...
+5757|E tu quale preferisci...?
+5758|Quale di queste cose ritieni non necessaria?
+5759|Scopri quanto è necessaria!
+5760|Per battere il nemico, quale serve?
+5761|E tu, che re sarai...?
+5762|Vuoi dormire?
+5763|Pernotto
+5764|Evento negozio nullo
+5765|Fine evento
+5766|2o giro
+5767|Prendi tutti i tesori
+5768|Fai tutti i piatti
+5769|Completa il bestiario
+5770|Completa le carte
+5771|Ottenuto <1>/Ottenuta la parola <2>
+5772|La mappa è il castello del Re Demone./Prova colori
+5773|Sblocca slot supporto
+5774|<1> e/<2>: ottenuti!
+5775|E poi <1>: ottenuto!
+5776|<1> e <2>
+5777|Sergente! I suoi PV sono tornati su!
+5778|Gero? Ma la nebbia in mare fa così paura? Non si vede un tubo! Brrr!
+5779|Gero? La nebbia si è alzata di colpo! Che fortuna!
+5780|Fortuna mica tanto. È da un po' che il timone non risponde...
+5781|Grrr....../.........
+5782|Gero....../.........
+5783|Proprio adesso ti metti a fare lo scemo! Te l'avevo detto!
+5784|Stiamo tutti bene, e allora che t'importa?!
+5785|Su, su, calmatevi tutti e due...
+5786|Non si litiga prima della battaglia finale!
+5787|Ku ku ku... Scusate l'attesa. Ho capito dove siamo di preciso.
+5788|Ma il castello del Re Demone è ancora lontanissimo!
+5789|Ragione di più per smettere di litigare e andarci subito.
+5790|Ha ragione Dororo! Al castello del Re Demone!
+5791|Alt!
+5792|È questa l'entrata della Foresta degli Elfi!
+5793|Usiamo subito la parola d'ordine! "ELFOR AI TNAVA"!
+5794|Keroro e gli altri uniscono/<1> davanti alla porta!
+5795|Su, andiamo tutti!
+5796|Uh... Non si apre...
+5797|C'è un meccanismo. Cerchiamo notizie alla Città degli Studi!
+5798|Voi avete da fare, vero?
+5799|Anch'io dovrei tornare a casa, prima o poi. Come faccio...?
+5800|Restare qui da sola è un problema...
+5801|B-Beh, se si tratta solo di riaccompagnare la principessa, io...
+5802|PRINCIPESSA!!
+5803|Oh? Ma è Rain! Che c'è?
+5804|Hanno scoperto tutto! Sua Maestà! Torni subito al castello!
+5805|Ah, sì? Capiti a proposito! Mi serviva giusto una guardia del corpo!
+5806|Gero... Brava Summer, sempre coi suoi colpi di scena...
+5807|Allora in bocca al lupo a tutti! Farò il tifo per voi da lontano!
+5808|Ricevuto! Stammi bene anche tu, Summer!
+5809|Allora, plotone Keroro, avantiii!
+5810|La tempesta di sabbia è troppo forte...
+5811|Incontrare Moano, identica alla piccola Moa...
+5812|A questo mondo non si sa mai che cosa può succedere!
+5813|Piuttosto, sergente...
+5814|...perché non accetta l'invito di Moano e va a casa sua?
+5815|È a ovest del posto di blocco: capita proprio a proposito!
+5816|Perché non accetta l'invito di Moano e va a casa sua?
+5817|Abbiamo già una pista! Si comincia bene!
+5818|Allora, per prima cosa, andiamo al passaggio segreto a ovest.
+5819|Per prima cosa andiamo al passaggio segreto a ovest.
+5820|Ma come, sergente, non ha ascoltato quello che ha detto Moano?
+5821|Bisogna andare dove guarda il Jizo col cappello di paglia!
+5822|Allora forza, ce la metta tutta!
+5823|E va bene... Ancora una volta, allora...
+5824|Vedo che ha superato il passaggio segreto sano e salvo!
+5825|E adesso andiamo ancora più a ovest!
+5826|Dal passaggio segreto, andiamo ancora più a ovest!
+5827|Aaah, che panorama! Che panorama!
+5828|Il Villaggio Biancaneve è proprio una meraviglia!
+5829|Guardare questo panorama immersi in una fonte termale... Che sogno!
+5830|Ops! Sto divagando...
+5831|Vada al santuario a vedere se la reliquia è un'arma leggendaria.
+5832|Il santuario è in fondo al Villaggio Biancaneve.
+5833|......Oops! Mi scusi! Mi ero incantato davanti al panorama...
+5834|Con tutta questa neve si sarà infreddolito: vada alla locanda...
+5835|...e si riposi per bene. Magari le viene una buona idea!
+5836|Per oggi vada alla locanda e si riposi per bene.
+5837|Arrivi al santuario senza farsi vedere...
+5838|...e faccia molta attenzione!
+5839|Per muoversi di nascosto, aspetti che le voltino le spalle!
+5840|Sì, sì, tocca a me! Non aspettavo altro, sergente!!
+5841|Pare che Oyuki sia andata dal Villaggio Biancaneve...
+5842|...verso nord-ovest. Su, su, la insegua subito!
+5843|Il Sentiero del Non Ritorno è tutto uguale...
+5844|...ci si perde facilmente.
+5845|Sergente, ha sentito la canzone della bambina di Biancaneve?
+5846|Pare che dica qualcosa di molto importante!
+5847|Dunque... Se non erro...
+5848|Coniglietto sperso sui monti in fior,/a destra e in su sol neve attor...
+5849|Coniglietto sperso sui monti in fior,/a manca e in su...
+5850|...la mamma sua dove sarà...
+5851|A destra e in giù, di qua e di là,/cerca la tana e pace non ha...
+5852|...e poi tralalà, tralalà... la mamma chiama e corre...
+5853|Uh? Non sono d'aiuto? Che cattiveria, sergente!
+5854|Capita anche a me, ogni tanto, di dimenticare le cose!
+5855|Allora ce la metta tutta! E si sbrighi, o congelerà!
+5856|Allora ce la metta tutta! E si sbrighi, o congelera!
+5857|Al Villaggio Biancaneve sta succedendo il finimondo!
+5858|Niente deviazioni, torni subito!
+5859|Niente deviazioni, torni subito al Villaggio Biancaneve!
+5860|Le cose si stanno mettendo male, pare...
+5861|Il villaggio ninja sta oltre la Valle della Notte Eterna...
+5862|...perciò, da Biancaneve, vada a sud verso la valle.
+5863|Sergente! Sergenteee! ...Ah, eccola qui!
+5864|Con questo buio non riuscivo a trovarla.
+5865|È facile perdersi al buio: stia molto attento!
+5866|Allora io tolgo il disturbo...
+5867|......Uh? E adesso dove sono finito?
+5868|Finalmente è fuori dalla Valle della Notte Eterna.
+5869|Il villaggio dei ninja si trova a sud della valle.
+5870|Entrare nel villaggio dei ninja! Sergente, che invidia!
+5871|Anch'io da piccolo sognavo di diventare un ninja...
+5872|Dunque, la villa del capo è vicinissima all'entrata del villaggio.
+5873|Su, allora ce la metta tutta!
+5874|La villa del capo è vicinissima all'entrata del villaggio dei ninja.
+5875|La villa delle trappole è piena di passaggi segreti...
+5876|...e di marchingegni!
+5877|Aaah! Ma è un posto divertentissimo!
+5878|Eh? E io?
+5879|No, no, non potrei mai rubarle il divertimento, sergente!
+5880|Dunque: se vede oggetti o posti strani, li esamini.
+5881|Vicino ai punti sospetti appare un'icona in alto a destra...
+5882|...quindi, al minimo sospetto, si avvicini!
+5883|Vuole che le spieghi di nuovo la villa delle trappole?
+5884|Volentieri! Fa parte del mio lavoro!
+5885|...e di marchingegni!
+5886|Per attraversare il mare serve una nave! E quindi, sergente...
+5887|...vada al paese sulla costa a sud-est del villaggio ninja...
+5888|...e forse qualcosa si trova.
+5889|È un pochiiino lontano, ma per andare avanti ce la metta tutta!
+5890|Dunque, nel paese dei pescatori cerchi qualcuno che l'ascolti.
+5891|Ha trovato il modo di avere una nave! Meno male!
+5892|Allora vada al Covo dei Banditi, a nord-est del paese...
+5893|...e gliele suoni di santa ragione!
+5894|Vada al Covo dei Banditi, a nord-est del paese dei pescatori...
+5895|Vedo che è dura, sergente. Ma in questi casi si va dritti al capo...
+5896|...è un classico! Quindi cerchiamolo.
+5897|Sarà da qualche parte nel covo.
+5898|Per prima cosa cerchiamo il capo. Sarà da qualche parte nel covo.
+5899|Ha sconfitto i banditi! Sono proprio contento!
+5900|Allora torni al paese dei pescatori a prendersi la nave!
+5901|Torni al paese dei pescatori a prendersi la nave!
+5902|È questo il passaggio segreto?
+5903|Accidenti, è proprio difficile da trovare...
+5904|Eh? Se no che segreto sarebbe? Touché, sergente!
+5905|Su, su, sergente, avanti a passo svelto!
+5906|Oh? Sergente, ha dimenticato qualcosa? O si è perso?
+5907|E va bene...
+5908|Vada al passaggio segreto, a ovest della casa di Moano.
+5909|Poi se ne riparla!
+5910|Vada al santuario di Biancaneve a vedere se la reliquia...
+5911|...è un'arma leggendaria.
+5912|Vada alla villa delle trappole a trovare il capo dei ninja!
+5913|Per trovare il capo, nel villaggio dei ninja...
+5914|...vada alla villa delle trappole.
+5915|Per avere la nave deve prima sconfiggere i banditi.
+5916|Cerchi il loro capo: sarà da qualche parte nel covo.
+5917|Il Covo dei Banditi sta a nord-est del paese dei pescatori.
+5918|Allora ce la metta tutta!
+5919|Vada dal sindaco a dirgli che i banditi sono sconfitti!
+5920|Un altro passo verso l'equipaggiamento leggendario!
+5921|Su, sergente, andiamo dal sindaco!
+5922|Il sindaco sta dalla parte del mare.
+5923|Ma come, non va a parlare col sindaco dei pescatori?
+5924|Le sta preparando la nave: vada a trovarlo!
+5925|Il sindaco dei pescatori le sta preparando la nave: vada a trovarlo!
+5926|La Città della Gioia! Dal nome dev'essere un posto allegro!
+5927|Ci vorrei andare anch'io...
+5928|Pare che Capitan Frog sia alla taverna...
+5929|...perché non va a divertirsi un po' insieme a lui?
+5930|Pare che Capitan Frog sia alla taverna...
+5931|Certo che Capitan Frog ne aveva, di debiti!
+5932|Piuttosto, sergente, se ne rende conto? Così...
+5933|...può dire addio alle armi leggendarie!
+5934|Presto, insegua Moana!
+5935|Di questo passo può dire addio...
+5936|...alle armi leggendarie!
+5937|Per riavere la nave, aiuti Moana con il suo lavoro!
+5938|La trova al porto della Città della Gioia.
+5939|Quando la vede, le parli!
+5940|Che Capitale dell'Acqua! Che bellezza! Ci vorrei andare anch'io!
+5941|Dunque, Moana è andata sull'altura...
+5942|...in fondo alla città.
+5943|Faccia un giro in città e poi la raggiunga!
+5944|Moana è sull'altura in fondo alla Capitale dell'Acqua.
+5945|In quattro e quattr'otto siamo nei canali! Che svolta!
+5946|Dunque, questi canali sotterranei portano al porto.
+5947|Per sorprendere i pirati, punti all'uscita del porto!
+5948|Però nei canali ci sono quattro chiuse: senza chiudere le valvole...
+5949|...al porto non ci si arriva.
+5950|E le valvole vanno chiuse nell'ordine giusto: stia attento!
+5951|Lavoro finito e caso chiuso, sergente!
+5952|Però non dimentichi di avvisare Capitan Frog, eh?
+5953|Su, vada subito da lui, alla taverna della Città della Gioia!
+5954|Vada alla taverna della Città della Gioia...
+5955|...ad avvisare Capitan Frog. Sarà di sicuro felice!
+5956|E così si va davvero a caccia di pirati!
+5957|Dunque, il loro covo, partendo dalla Città della Gioia...
+5958|...si trova a sud-est.
+5959|In mare ne capitano di tutti i colori: unite le forze e resistete!

@@ -1,0 +1,136 @@
+#Field/Script/Evt_00/Idx_11/Event.dat
+9790|<1>:/aggiunta una nuova voce!
+#Field/Script/Twn_01/Idx_00/Event.dat
+6375|<1>: sbattuto/in faccia alla guardia!
+7173|<1>: ottenuto!
+#Field/Script/Twn_02/Idx_00/Event.dat
+339|Eccoci, è casa mia. Prego, prego, non fate complimenti!
+706|Zietto, non è un granché, ma accettate questi, per favore.
+893|<1> e/<2>: ottenuti!
+1042|<1> e/<2>: ottenuti!
+1229|Keroro ottiene il nome in codice/<1>!
+1401|Tamama ottiene il nome in codice/<1>!
+1573|Giroro ottiene il nome in codice/<1>!
+1745|Kururu ottiene il nome in codice/<1>!
+1917|Dororo ottiene il nome in codice/<1>!
+2052|Keroro impara <1>!
+2390|Tamama impara <1>!
+2728|Giroro impara <1>!
+3066|Kururu impara <1>!
+3404|Dororo impara <1>!
+3835|Con un cosplay si imparano le tecniche cosplay.
+4099|Salendo di livello, ne potrete usare sempre di più!
+4291|E con certi nomi in codice si resta in cosplay anche camminando.
+4531|Le ricette, invece, servono per cucinare.
+4735|Con gli ingredienti giusti si preparano tanti piatti, ma...
+4995|...vanno mangiati sul momento.
+5251|E dopo aver cucinato, prima di rifarlo bisogna combattere...
+5397|...perciò attento, zietto!
+5514|Ricevuto, Moano!
+5701|<1>:/aggiunta una nuova voce!
+5917|Moano è uguale a Moa persino nella gentilezza!
+6176|È uguale a quella lì persino nel fare gli occhi dolci al sergente!
+6442|Keroro, non abbiamo tempo per stare qui a chiacchierare.
+6647|È vero. Perdonate la domanda, madamigella Moano...
+6905|I tre equipaggiamenti leggendari vi dicono forse qualcosa?
+7085|Equipaggiamenti leggendari?
+7333|Al Villaggio Biancaneve c'è un santuario con una reliquia sacra...
+7565|Forse è proprio quello che state cercando.
+7773|Evvai! Abbiamo una pista! Partiamo subito!
+8053|Aspetta, zietto! Vedi, al Villaggio Biancaneve...
+8315|...si arriva solo da un passaggio segreto.
+8617|Lo conoscono solo gli abitanti e noi mercanti ambulanti...
+8801|...perciò vi farà da guida Moano!
+9049|Su, su! Chi ha tempo non aspetti tempo! Andiamo!
+9181|...cioè, tipo, si salpa?
+9543|Adesso ci tocca valicare i monti...
+9883|...quindi approfitto del futon di Moano per un riposino!
+10177|Grrr! Quellaaa! Prima mi ruba gli sguardi del sergente...
+10418|...e adesso pure il futon...!!
+10531|Questo Tamama non lo permetterà!
+10647|Sergente!!
+10722|Gero? Che c'è, soldato Tamama?
+10830|Lasci stare quel futon logoro pieno di pulci e acari!
+11034|Venga a riposare sulle mie ginocchia! Sono pulite!
+11274|Il futon l'ho appena steso al sole: è bello caldo!
+11414|...cioè, tipo, bucato fresco?
+11507|Oh! Allora mi ci tuffo subito!
+11581|Buonanotte a tutti!
+11723|Questa...! Come osa, col MIO sergente...!
+11847|Ehi, Tamama, che combini? Dormi, su.
+11919|Uffa... Sì...
+12035|Vuoi riposarti?
+12475|Ah... Zietto, lì non si può aprire!
+12586|...cioè, tipo, top secret?
+12804|Zietto, lì non si può aprire!
+12862|Gero? Proprio proprio no?
+12915|No!
+12978|...cioè, tipo, vietatissimo?
+13252|Zietto, lì non si può aprire! ...cioè, tipo, ultimo avviso?
+13397|Gero...!? R-Ricevuto! Perdonami, Moano!
+#Field/Script/Dn_01/Idx_00/Event.dat
+105|Sai come funziona la squadra?
+286|Dal menu Squadra decidi chi partecipa alle battaglie.
+566|Combattono i tre che metti a sinistra.
+776|I due a destra restano a guardare...
+944|...quindi pensaci bene, prima di cambiare!
+1136|E poi, il personaggio in cima a sinistra...
+1284|...è quello che controlli tu quando inizia lo scontro.
+1482|Se vuoi usare qualcuno in particolare, mettilo lì in cima.
+1694|Fai un po' di prove...
+1831|...e trova la squadra ideale!
+1988|Avete l'aria di chi ha bisogno. Volete comprare qualcosa?
+2266|Capooo~ Ma non si andava a quel castello?
+2346|G-Gero... Non era da questa parte...
+#Field/Script/Dn_01/Idx_02/Event.dat
+255|C'è piantato un pino.
+432|Che splendido esemplare di pino...
+678|<1>: ottenuto!
+856|È questo il tesoro sepolto?! Quanto oro! Abbaglia!
+1105|Gero? Ma qui un tesoro così deve valere una fortuna...
+1383|E se lo vendessimo per fare la bella vita da queste parti?
+1663|Ehi, sergente! Si fa accecare dal primo oro che vede?!
+1889|Se non ferma i mostri sulla Terra, laverà il bagno in eterno!
+2088|GEROO! Quello no, per carità! Plotone Keroro!
+2346|Si torna subito al posto di blocco con il tesoro!
+#Field/Script/Evt_01/Idx_00/Event.dat
+260|Sento un nemico! State in guardia!
+1632|Quest'arpia! Ficca il naso anche in un altro mondo, e col MIO sergente...
+1844|Tutorial sulle tecniche speciali/Come comunicare con la base
+1956|Allora io vado! Mettetecela tutta, zietto!
+#Field/Script/Evt_01/Idx_06/Event.dat
+245|Gero!? È buio pesto! Non si vede niente!
+425|Ehi, Keroro, che facciamo? Andare avanti così è pericoloso.
+665|Ha ragione, sergente. È meglio tornare indietro.
+845|Giusto. Per ora ritirata!
+1108|Gero! È buio pesto! Non si vede niente!
+1326|Capitano, proseguire così non è forse pericoloso?
+1558|Già, capo. Giriamo i tacchi.
+1710|Giusto. Per ora si torna indietro!
+1937|Gero! È buio pesto! Non si vede niente!
+2093|Per ora si torna indietro!
+#Field/Script/Evt_01/Idx_23/Event.dat
+111|E voi chi siete?!
+278|Dei tipi loschi come voi non passano!
+504|Gero? Ma i tipi loschi siete voi, si vede lontano un miglio!
+711|Siete voi quelli loschi, si vede benissimo!
+948|Chiunque direbbe che i loschi siete voi.
+1093|Più loschi di voi... Kuuu ku ku ku~
+1246|I loschi figuri siete voi!
+1309|Z-Zitti!
+1428|Via, via! Aria!
+1604|Gero? Ehi, ma questo cos'è?!
+1928|Questa villa di lusso è il covo dei banditi? Nessuno mi ha detto niente!
+2062|Qui sarà una faticaccia.
+2239|Allora chiamiamo anche noi dei rinforzi.
+2481|Rinforzi? Si può fare?! Che forte, Kururu!
+3025|Estrae il Potere del Cuore rimasto negli oggetti e lo usa in battaglia.
+3275|Lo chiamo Sistema di Supporto. Vi renderà la vita più facile.
+3419|Oyuki vi ha dato/<1>, no?
+3523|Proviamolo subito.
+3687|Aggiunto il supporto di Oyuki!
+3939|In battaglia, tocca i pannelli in basso per usare i supporti.
+4257|Ogni supporto consuma una certa quantità di batteria.
+4491|Dal menu Supporto scegli quali vuoi usare.
+4692|Ricevuto! Li provo subito!
+5022|Ehi, voi! Che state combinando lì?!

@@ -1,0 +1,400 @@
+1500|I Tratti hanno pregi e difetti, e cambiano...
+1501|...a seconda di chi è.
+1502|Con te, per esempio, quando cambia la fortuna...
+1503|...è più facile che diventi più che discreta, ma...
+1504|...sulla mappa i tuoi compagni subiscono più danni.
+1505|Con te, per esempio, è un po' più facile ottenere ingredienti...
+1506|...però dopo la battaglia prendi un po' meno Gold.
+1507|Con te, per esempio, dopo la battaglia...
+1508|...ricevi più esperienza, ma...
+1509|...la difesa di tutta la squadra scende un po'.
+1510|Con te, per esempio, si vedono gli oggetti nascosti nelle città...
+1511|...però sulla mappa si cammina un po' più piano.
+1512|Con te, per esempio, sulla mappa si cammina un po' più veloci...
+1513|...ma è più facile che i nemici ti accerchino.
+1514|Mh? Vuoi qualcosa da me? Se no, non rivolgermi la parola.
+1515|Oh? Un amico di papà? Buongiorno!
+1516|Miao? Miaooo!
+1517|Errore pers.
+1518|Fare l'allenamento di fascino?
+1519|Il fascino di Keroro è salito!
+1520|......O così sembrava!
+1521|...Ma se non è salito per niente! Che roba è?!
+1522|Basta con l'allenamento di fascino!
+1523|Il fascino di Tamama è salito!
+1524|Tama? Il mio fascino non è mica salito...
+1525|Ma io vado benissimo già così come sono!
+1526|A me quest'allenamento non serve!
+1527|Il fascino di Giroro è salito!
+1528|È salito o non è salito? Si decida...
+1529|Ma che razza di specchio è...?
+1530|Con il tempo che si perde qui, tanto vale allenarsi sul serio.
+1531|Eh? Pensavate davvero che lo facessi?
+1532|Basta con questa storia del fascino, no? Kuuu ku ku ku~
+1533|Il fascino di Dororo è salito!
+1534|E questo che significa mai?
+1535|Più che allenarci, ora dobbiamo andare avanti. Presto!
+1536|Ehi, signore! Sfida KeroCa due contro due a eliminazione?
+1537|Però niente resa e niente oggetti!
+1538|Ah, no? Allora giochiamo un'altra volta!
+1539|Signore, quando ti compri le KeroCa giochiamo, eh!
+1540|Uffa... Ho perso... Sei forte, signore!
+1541|Ho vinto io! Signore, giochiamo ancora, eh!
+1542|Che faccio per cena stasera...?
+1543|Magari le patatine e pollo che piacciono tanto a mio figlio...
+1544|Come? Non conoscete il pollo fritto con patatine?
+1545|Allora tenete, vi do questa.
+1546|E per farlo vi serviranno anche questi, no?
+1547|Ecco, ci siamo! Tornate a casa e provate a farlo!
+1548|Com'era il pollo con patatine?
+1549|Uffa! Il Capitano è proprio un pazzo scatenato!
+1550|Va bene che siamo bravi a nuotare, ma questo è troppo!
+1551|Suvvia, capitano, intanto al vulcano siamo arrivati.
+1552|Infatti, sergente! Tutto è bene quel che finisce bene!
+1553|Voi due siete troppo buoni...
+1554|La prossima volta che lo vedo, il Capitano mi sente!
+1555|Keroro, smettila di brontolare e muoviti!
+1556|Uff... Dovevo perdermi proprio qui...
+1557|Ehi, già che ci siete, non comprate niente?
+1558|Benvenuti! Non comprate niente?
+1559|Ma quella...
+1560|Lalla~ lalla~ lalla~/Lallallà~ lallà~
+1561|Una sirena! Che carina! Ed è identica a Momocchi!
+1562|Un momento, Tamama! Una sirena che canta... Non sarà mica...
+1563|È quella la sirena del canto?! AAAH!
+1564|Ehilààà, signorina sirena!
+1565|KYAAA! Perché c'è gente che non è una sirena?! NOOO!
+1566|AAAH!
+1567|NOOO!
+1568|Insomma! Silenzio! Calmatevi tutti e due!
+1569|KYAAA!! AIUTOOO!
+1570|Insomma! E adesso che c'è?!
+1571|Aiuto! Il tempio delle sirene...!
+1572|I mostri stanno attaccando la nostra città!
+1573|NOOO!
+1574|Ho detto di calmarvi!
+1575|Ma... Ma... Quello... Quello... NOOO!
+1576|Ancora mostri...
+1577|Pare che tra i pirati qualcuno sappia comandare i mostri.
+1578|Adesso arrivano persino i mostri! Per noi sirene è la fine!
+1579|Proteggiamo le sirene dai mostri!
+1580|Signorina sirena, è ferita?
+1581|G-Grazie infinite! Mi avete salvata...
+1582|Io mi chiamo Momoel. Ecco, questo non è il posto adatto...
+1583|Per ringraziarvi, vi va di venire nella mia stanza?
+1584|Hai un'amica sirena?! Sei grande, sergente! La voglio conoscere!
+1585|Però attento, Vinter: il canto delle sirene è pericoloso.
+1586|Oh, il piccolo Tama! Quanto tempo!
+1587|Evviva! Momocchi! Quanto tempo!
+1588|E-Ecco... E... E lui chi è...?
+1589|Uaaah! È proprio una sirena! Che bello! Che bello!
+1590|Signorina Momoel, avremmo bisogno di/<1>...
+1591|...e vorremmo chiederle una mano, ma...
+1592|...Gero? Signorina Momoel?
+1593|Uh? Momocchi, che c'è? Perché fissi Vinter?
+1594|Ma guarda. Stessa faccia, stesso debole per lo stesso tipo di ragazzo.
+1595|Vinter? OK! Bravo Tamà! Il nome ce l'ho!
+1596|Chiaro, Momoel? Adesso lo inviti in camera con disinvoltura!
+1597|Tipo "non stiamo qui in piedi, venite da me"! 
+1598|Su, coraggio! Si va!
+1599|Ecco... Vi... Vi... Vi... Vinter... C-Ca...
+1600|Camera mia non è il posto adatto! Stiamo pure qui in piedi!
+1601|...Ma è tutto il contrario!
+1602|Eh? La stanza di una sirena?! Sì, sì, voglio vederla!
+1603|Ah... Davvero? A-Allora vi faccio strada...
+1604|Faccio la guardia perché non entrino i pirati.
+1605|Non mi disturbate.
+1606|Perché i pirati si avvicinano, nonostante il canto di Momoel...?
+1607|Di solito nessuno ci riesce. È strano...
+1608|Un passaggio segreto nella grotta... D'ora in poi staremo attente.
+1609|Benvenuti al tempio, ospiti di Momoel~
+1610|Momoel aveva qualcosa di strano.
+1611|Di solito Momocchi scoppia di energia...
+1612|Che si senta poco bene?
+1613|Kururu, la visiti lei, la prego!
+1614|Te lo scordi.
+1615|Per quella basta portarle Vinter e guarisce all'istante.
+1616|Tama? Dice davvero?
+1617|Allora portiamole Vinter!
+1618|Kururu, perché con Vinter si risolverebbe tutto?
+1619|Non sarebbe meglio visitarla, prima?
+1620|Uff... Che barba dover spiegare. Muoviamoci.
+1621|Ah! Mi aspetti!
+1622|La signorina Momoel è qui in fondo.
+1623|Se tenete alla pelle, evitate ogni mancanza di rispetto.
+1624|Ah, benvenuti! La signorina Momoel è qui in fondo.
+1625|Ma guardaaa~ Siete ospiti della signorina Momoel?
+1626|La signorina Momoel è in fondooo~
+1627|Capisco. Avete sconfitto i pirati.
+1628|Grazie infinite a tutti voi!
+1629|Per ringraziarvi, tenete pure la pistola leggendaria.
+1630|Eeeh? Ma non è il tesoro che si tramandano le sirene?
+1631|Sì, ma tenete pure la pistola leggendaria.
+1632|Eeeh? Però, a pensarci bene...
+1633|Ho detto PRENDETEVELA E BASTA!
+1634|Finché c'è quella, la città verrà attaccata di nuovo!
+1635|A-Allora Momoka e Momoel si somigliano pure nel carattere...
+1636|E poi noi sirene abbiamo ritrovato anche la nave del Capitano.
+1637|Gero! Che bella notizia! Buon per lei, eh, Capitano?
+1638|Ho fatto in modo che solo voi possiate attraversare la baia.
+1639|Anche l'equipaggio sta bene. Andate alla spiaggia della baia!
+1640|Allora, a caccia del prossimo equipaggiamento!
+1641|Ku ku ku~ Però una nave non risale quella cascata gigante.
+1642|Risalire la cascata...?
+1643|Se volete andare nel mondo di sopra, io so come fare.
+1644|Dite davvero, Momoel?!
+1645|Nel mare a est della città c'è un vulcano sottomarino...
+1646|...e salendo per la sua grotta si arriva al mondo di sopra.
+1647|Momocchi, senza di te saremmo persi!
+1648|Sergente, prima andiamo alla baia!
+1649|Uaaah! La benedizione è fortissima! Sott'acqua si respira!
+1650|Così sto tranquillo pure io che non so nuotare.
+1651|Sono lusingata che ti piaccia così tanto...
+1652|Dunque, signorina Momoel, per la faccenda di/<1>...
+1653|Aaah......... Vinter, che bel profilo...
+1654|Momocchi! MOMOCCHI!!
+1655|Eh? Ah, sì... <1>, giusto?
+1656|Per fare <1>/serve qualcosa che cresce solo...
+1657|...sull'Isola Mistica: <1>./Ma l'isola è sacra...
+1658|...e per entrarci serve <1>,/segno della nostra fiducia...
+1659|Gero... Non potrebbe prestarcelo solo per un po'?
+1660|È il tesoro che ci tramandiamo. Non posso prestarlo a cuor leggero...
+1661|Chiuda un occhio, la prego!
+1662|Ma...
+1663|Te lo chiedo anch'io, Momoel...!
+1664|SÌ! Tutto quello che vuoi! Prego! Prego!
+1665|Momoel vi consegna/<1>!
+1666|Evviva! Grazie, Momoel!
+1667|Su, sergente, andiamo subito all'Isola Mistica!
+1668|Bentornato, Vinter! Ti sei fatto male?
+1669|No, sto bene! E abbiamo trovato/<1>.
+1670|Volevo chiederti di fare/<1>!
+1671|Certo! Per te, Vinter, ne faccio volentieri 100, anzi 1000!
+1672|Ah ah ah! Non ne servono così tanti! Sei buffa, Momoel!
+1673|Ho come la sensazione che ci abbiano lasciati indietro...
+1674|A quanto pare Momoel ha occhi solo per Vinter.
+1675|Con questo, in mare non avrete più nulla da temere.
+1676|Che bello... Sono stata utile a Vinter...
+1677|Allora, Vinter, andiamo al mare maledetto?
+1678|Grazie, Momoel! Allora ciao!
+1679|Sì! Ti aspetto quando vuoi!
+1680|Momocchi! Sono venuto a trovarti! Momocchi...?
+1681|Momocchi!! MOMOCCHI!!
+1682|Oh? Ciao, piccolo Tama...
+1683|Momocchi, che succede? Hai qualche preoccupazione?
+1684|Vedi, Tama...
+1685|V-Vinter... sta bene...?
+1686|Vinter? Mah, credo che stia benone!
+1687|A-Ah... Meno male... ......Uff...
+1688|Uff...
+1689|Momocchiii! Ci sono visite per te!
+1690|Oh, Tama... Visite...?
+1691|AH...!?
+1692|Quanto tempo, Momoel!
+1693|Poter respirare sott'acqua... La vostra benedizione è fantastica!
+1694|A... A... AAAAH, ecco! Qu-Quanto tempo...!!
+1695|E... Ma perché sei qui...?
+1696|Ho sentito che eri giù di morale e sono venuto a trovarti.
+1697|Ma non era vero! Ti vedo in gran forma, meno male.
+1698|Vinter...!
+1699|Senti, Momoel, posso venire ancora qui ogni tanto?
+1700|EVVAI! Grande, Tamà!! Sei proprio in gamba!
+1701|Bene! Avanti così, a tutta birra!
+1702|M-Ma certo!
+1703|Altro che ogni tanto! Vinter, puoi venire tutti i giorni!!
+1704|Uaaah...! Grazie!
+1705|In che posto vivete, come sono le vostre giornate...
+1706|È interessantissimo! Voglio studiarvi per bene!
+1707|I-Interessante... A-Ah, era questo...
+1708|Mi pare che qui noi siamo di troppo...
+1709|Però sono felice che Momocchi stia di nuovo bene!
+1710|Kururu, grazie!
+1711|Non c'è di che.
+1712|Che strano. Tu che dici una cosa simile?
+1713|Tanto da Momoel ho già avuto il mio compenso. Ku ku ku~
+1714|GERO!? Kururu, ma quando...? E solo tu?! Non vale!
+1715|Mi pareva strano... Ecco cosa c'era sotto.
+1716|Bene, qui saremmo d'intralcio. Leviamo il disturbo.
+1717|Ah! Tama! Aspetta!
+1718|Che c'è, Momocchi?
+1719|...Volevo rivedere Vinter da tanto tempo...
+1720|Ma non era facile andare a trovarlo...
+1721|Perciò grazie di avermelo portato!
+1722|Per Momocchi questo e altro!
+1723|Eh eh...! Grazie!
+1724|Allora noi andiamo! Torno a trovarti!
+1725|Ciao, Tama!
+1726|Grazie di quello che fate per noi.
+1727|Se siete stanchi, perché non riposate un po'?
+1728|Grazie infinite a tutti!
+1729|Per il mondo di sopra, a est c'è il vulcano sottomarino...
+1730|...e salendo per la grotta ci si arriva.
+1731|Ecco, se siete stanchi, perché non riposate un po'?
+1732|Buongiorno a tutti! Volete riposare un po'?
+1733|L'Isola Mistica si trova a sud-ovest di qui.
+1734|A proposito...
+1735|Se siete stanchi, volete riposare un po'?
+1736|Uff... Vinter...
+1737|Avete riposato bene? Allora fate attenzione!
+1738|Va bene. Non strapazzatevi, mi raccomando!
+1739|Eh eh, benvenuti!
+1740|Senti, facciamo una sfida KeroCa uno contro uno?
+1741|Dai, una partitina! Uffa!
+1742|Oh? Non ce le hai... Allora non possiamo giocare!
+1743|Uffaaa... Ho perso... Sfidiamoci ancora!
+1744|Evviva! Grazie della partita!
+1745|Mh? Che c'è?
+1746|Più avanti è crollato tutto, è pericoloso. Non si passa, scusate.
+1747|Oh, siete voi che avete cacciato i pirati?
+1748|Grazie, vi siamo grate!
+1749|Chissà se la signorina Momoel sta bene...
+1750|Si preoccupa sempre per noi, ma dovrebbe pensare a se stessa...
+1751|Ah! Voi!
+1752|Grazie per aver salvato la signorina Momoel!
+1753|Se vi va, usate questo!
+1754|Grazie per la signorina Momoel! Venite a trovarci quando volete!
+1755|Era un pezzo che non veniva gente di un'altra razza!
+1756|Ecco! Già che ci siete, vi insegno un piatto tipico di noi sirene!
+1757|E poi, e poi! Vi do pure questi!
+1758|Assaggiate il nostro piatto tradizionale~
+1759|La fate la Zuppa Appiccicosa? Se no, assaggiatela~
+1760|Ti conviene riposarti, eh.
+1761|Prima della Torre del Mago c'è una città: Balorda Town.
+1762|Non è lontana. Adesso voglio solo andare avanti.
+1763|Ku ku ku~ Secondo i miei calcoli hai superato il limite da un pezzo...
+1764|Heh... Se volete riposare, fate pure. Io vado avanti.
+1765|U......... Dannazione... Proprio... qui... Principessa...
+1766|RAIN!?
+1767|Kuuu ku ku. Che ti avevo detto? Non dormiva da giorni...
+1768|Dal fisico e dalla stanchezza, poteva crollare in ogni momento.
+1769|Kururuuu! Certe cose dille prima!
+1770|Beh, anche a dirglielo, col suo carattere non avrebbe ascoltato.
+1771|Mh, non c'è altra scelta. Riposiamoci un po'.
+1772|Ti avevo detto di riposarti al corpo di guardia...
+1773|Se non c'erano loro, sai come finiva? Pensaci bene.
+1774|Su, su, sta bene, è questo che conta!
+1775|Una marcia forzata per amore della principessa... Mi commuovo!
+1776|...E com'è questa principessa Summer?
+1777|La principessa...
+1778|È sempre allegra, gentile con tutti... È il sole del nostro regno!
+1779|Allegra e gentile... Uguale a Natsumi non solo nell'aspetto, eh?
+1780|Quindi sei cotto della principessa... Ku ku ku~
+1781|M-Ma che sciocchezze! Come cavaliere della guardia, il mio dovere...
+1782|Non sono affatto sciocchezze.
+1783|Volevate andare a salvarla tutto da solo.
+1784|E questo, in genere, si chiama essere cotti. Kuuu ku ku
+1785|B-Basta riposare! Su, andiamo!
+1786|ARRIVANO!
+1787|Missione compiuta. Torniamo dalla principessa Summer... Mh?
+1788|Ehi, voi! State tutti bene!
+1789|Principessa Summer!!
+1790|Rain ha provato a fermarla più volte, ma non c'è stato verso.
+1791|Povero Rain, immagino la fatica...
+1792|Principessa Summer, dovevi aspettarci al corpo di guardia...
+1793|...Non ti fidavi di noi?
+1794|Eh? No, non è per questo! È che ero in pensiero...
+1795|Una principessa come te, di norma...
+1796|...non dovrebbe nemmeno metterci piede, in un posto simile.
+1797|Queste cose lasciale a noi. Tu aspetta e abbi fiducia.
+1798|E noi torneremo da te, sempre.
+1799|Lo pensano di certo anche Rain e gli altri cavalieri.
+1800|Perciò, qualunque cosa accada, fidati.
+1801|Giroro...
+1802|Ho capito. D'ora in poi starò attenta.
+1803|Allora torniamo! Mi fai da scorta, vero, Giroro?
+1804|Ricevuto. Ti proteggerò con tutte le forze!
+1805|Buongiorno, zietto! Hai riposato bene?
+1806|Gero! Grazie a Moanne ho cento volte più energia!
+1807|Ce la faccio fino alla prossima città!
+1808|A nord, sul mare, c'è Vacance City. È famosa per la spiaggia!
+1809|E andando ancora più a nord si arriva a Royal City.
+1810|E per suggellare la nostra amicizia, ecco a voi!
+1811|Le sosia di Moa sono sempre tutte gentili...
+1812|Ci rivedremo da qualche parte, zietto! ...cioè, tipo, to be continued?
+1813|Allora, ultimo sforzo verso nord!
+1814|Zietto, l'altro giorno un avventuriero...
+1815|...mi ha insegnato a fare il budino. Lo insegno anche a te!
+1816|Ah, ma con la ricetta sola non si può fare...
+1817|Così lo fai subito: ti regalo pure gli ingredienti!
+1818|...cioè, tipo, tutto compreso?
+1819|A proposito, zietto, vuoi riposarti un po'?
+1820|Buongiorno, zietto! Vuoi riposarti un po'?
+1821|Buongiorno, zietto! Allora buon viaggio!
+1822|Zietto, in bocca al lupo anche per oggi!
+1823|...cioè, tipo, forza e coraggio?
+1824|Ehilà, benvenuti! Su, guardate un po' tutto!
+1825|Noi siamo nomadi. Viviamo viaggiando in questa zona.
+1826|Se ci siamo incontrati è destino. Benvenuti!
+1827|Sarete stanchi del viaggio, no? Restate pure!
+1828|Se volete dormire in tenda, chiedete alla piccola Moanne.
+1829|Viaggiate anche voi, signori? Pure noi!
+1830|Magari ci incontriamo ancora da qualche parte!
+1831|Dove andate, signori? Noi non abbiamo una meta!
+1832|Signori, se vi mancano gli oggetti, comprateli dal mio papà!
+1833|Con 6 di <1>/vi do 850 Gold.
+1834|Con 6 di <1>/vi do 700 Gold.
+1835|Ottenuti 850 Gold!
+1836|Ottenuti 700 Gold!
+1837|Qui non abbiamo da fare.
+1838|Prima cerchiamo notizie a Balorda Town.
+1839|Script post-scontro Uccello Sacro.
+1840|Guardate là!
+1841|È di sicuro l'uovo dell'Uccello Sacro! Quant'è grosso!
+1842|Lo portiamo indietro e, missione compiuta, siamo volontari!
+1843|Aspettate un momento. Da un uovo simile, che uccello nasce...?
+1844|......? Perché il sole si è oscurato...?
+1845|Dalla grandezza dell'uovo ho fatto due calcoli...
+1846|KYEEEEEEH!!
+1847|RAIN! In alto!
+1848|...il genitore dovrebbe essere grande più o meno così.
+1849|AAAH!! Ma quest'uccello è DAVVERO troppo grosso!
+1850|Ehi, uccellino bello, aspetti un momentino...
+1851|Noi guardavamo solo il nido, l'uovo non volevamo mica rubar...
+1852|Non se la beve per niente!
+1853|KYEEEEH!/KYEEEEH!
+1854|È pronto a dare la vita per difendere l'uovo...
+1855|KYEEEEH!
+1856|L'amore di un genitore per il suo pulcino... Che commozione...
+1857|Portar via l'uovo a un genitore così mi spezza il cuore.
+1858|Poverino......
+1859|Gero... Ma l'esame per arruolarci...
+1860|Basterà questo guscio. Di sicuro Natsumi... no...
+1861|...la principessa Summer capirà.
+1862|Heh... Già. Lo penso anch'io. Allora torniamo.
+1863|È questa Vacance City?
+1864|Che posto allegro!
+1865|Riposiamoci e facciamo un giro.
+1866|Questa è Vacance City! Sei qui in vacanza anche tu, signore?
+1867|Che bel tempo anche oggi. È proprio la giornata per una passeggiata!
+1868|Com'è bello il mare...
+1869|Dici? Tu sei più bella. Al mare preferisco guardare te.
+1870|Uffa, dai...! Eh eh...!
+1871|L'arena è ancora chiusa! Non è possibile...!!
+1872|E adesso come faccio a mostrare quanto valgo?!
+1873|Eh eh eh eh... Ah ah ah ah...! È giunta... È giunta la mia ora!
+1874|Adesso mostrerò a tutti la forza che ho temprato!
+1875|Avanti! Verso l'arena!
+1876|...Il problema è entrarci. Che agitazione... Uuuh...
+1877|Ahia... Il mio stomaco...
+1878|E io che ho preso le ferie apposta... e l'arena è chiusa...
+1879|L'arena ha riaperto, finalmente! Devo sbrigarmi a vederla!
+1880|Che casa grandeee! Che cosa sarà?
+1881|Ehi, signore! Sfida KeroCa due contro due a eliminazione!
+1882|Eeeh? Perché?!
+1883|Uh? Signore, ma tu non hai le KeroCa!
+1884|Allora non possiamo giocare! Uffa!
+1885|EEEH!? Ho perso... Signore, sei forte...
+1886|Eh eh! Ho vinto io! Sei una schiappa, signore!
+1887|Oh... È qui in vacanza anche lei? Eh eh, sa, anch'io!
+1888|Senta, le andrebbe una sfida KeroCa uno contro uno con me?
+1889|E naturalmente niente resa: rovinerebbe l'atmosfera.
+1890|Che ne dice?
+1891|Oh... Che peccato. Sarà per un'altra volta...
+1892|Ma...! Lei non possiede nemmeno una KeroCa...
+1893|In tal caso farebbe meglio a non accettare le sfide.
+1894|Oh... Ho perso io. Che peccato.
+1895|Oh! Ho vinto io...! La ringrazio tanto!
+1896|Miaooo!
+1897|Bau!
+1898|Uff... Potessi andare da lui...
+1899|Ma non si può... Anche mio padre...

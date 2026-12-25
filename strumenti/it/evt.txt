@@ -1,0 +1,130 @@
+#Field/Script/Evt_00/Idx_00/Event.dat
+219|Sigillato da un potere misterioso.
+342|Le porte sono ben chiuse.
+504|Gero? Non si riesce a entrare!
+651|Non v'è traccia nemmeno di porte segrete.
+780|Che facciamo, sergente?
+911|Che guaio! Ero sicuro che qui avremmo trovato qualche indizio...
+1014|Muah ah ah ah!/Muah ah ah ah!
+1127|Gero! Cos'è questa voce?!
+1235|Chi va là?!
+1344|Io sono il Re Demone! Siete arrivati fin qui, dunque, o eroi!
+1614|Per aprire quelle porte vi serviranno i tre equipaggiamenti leggendari!
+1776|Per cominciare, prendete questo!
+1915|Ottenuti la mappa del mondo e il bestiario!
+2195|Con questi girate il mondo e trovate i tre equipaggiamenti leggendari!
+2315|E ora, addio! Muah ah ah ah!
+2498|Che fortuna, il Re Demone è gentile!
+2617|Ehm... Bella la mappa, eh... Ma dov'è che dovremmo andare, scusi?
+2719|Muah ah ah ah!/Muah ah ah ah!
+2865|Allora puntate a ovest! Ci si arriva a piedi!
+3079|Eroi! Fremo al pensiero di affrontarvi! Muah ah ah ah!
+3309|Ci dice pure dove andare! Questo Re Demone è tutto compreso!
+3500|A proposito, sergente, conosce i nomi in codice?
+3679|Verso ovest! Plotone Keroro, avantiii!
+#Field/Script/Evt_00/Idx_08/Event.dat
+712|Siamo circondati... Tocca combattere.
+1021|Però, capo, pare che qui le nostre armi non funzionino.
+1172|Gero!? E allora come facciamo?!
+1414|Prevedendo l'evenienza, ho cercato armi adatte a ciascuno di noi.
+1661|Keroro e gli altri si equipaggiano con le armi portate da Dororo!
+1923|Per vedere l'equipaggiamento premi X e apri il menu.
+2134|Ehi! Perché a me un bastone?! Non c'era niente di meglio?!
+2486|Accontentati! Pensa ai nemici che hai davanti!
+2884|Ahiaaa! Che male!! Uffa, così mi passa la voglia!
+3095|Gero? Non fa più male! Che cosa è successo?
+3400|Sergente! I suoi PV sono tornati su!
+3530|Zietto! Tutto bene?
+3737|Oooh, Moa! Ci hai salvati tu!
+3970|Per il mio zietto andrei anche in un altro mondo!
+4167|Su Moa si può sempre contare!
+4449|Grrr! Viene a ficcare il naso pure qui, e col MIO sergente...
+4701|Ah, giusto... Zietto, conosci il Potere del Cuore?
+5111|Se lo liberi in battaglia, puoi/combattere in tantissimi modi diversi!
+5321|Lascia che Moa te lo spieghi.
+5606|Allora io vado! Mettetecela tutta, zietto!
+5730|...cioè, tipo, buona guerra?
+#Field/Script/Evt_00/Idx_11/Event.dat
+949|Sigillato da un potere misterioso.
+1145|Ehi, sergente! Visto che è arrivato fin qui...
+1349|...non farebbe meglio ad andare ancora un po' avanti?
+1448|Giusta osservazione!
+1610|È presto per tornare indietro!
+1793|Piuttosto... non la incuriosisce quel cerchio magico?
+2087|Deve sapere che lì si può salvare! Ce ne sono anche altri che curano i PV...
+2297|...e altri ancora che la portano fuori dal dungeon.
+2509|Quando ne trova uno, lo usi senza farsi problemi!
+2689|Oops! Dimenticavo una cosa!
+2927|Sergente, se si perde o se non sa più dove deve andare...
+3077|...prema il tasto SELECT.
+3178|Nel mio piccolo, le darò indicazioni io.
+3334|Eh? Che è un lavoro comodo? Ma no! Le assicuro di no!
+3478|Anche noi abbiamo i nostri problemi.
+3629|Farò il tifo per lei dietro le quinte. In bocca al lupo!
+3797|Le porte sono ben chiuse.
+4029|Gero? Non si riesce a entrare!
+4214|Non v'è traccia nemmeno di porte segrete.
+4365|Che facciamo, sergente?
+4550|Che guaio! Ero sicuro che qui avremmo trovato qualche indizio...
+4659|Muah ah ah ah!/Muah ah ah ah!
+4794|Gero! Cos'è questa voce?!
+4924|Chi va là?!
+5087|Io sono il Re Demone Agon! Siete arrivati fin qui, dunque, o eroi!
+5465|Per aprire quelle porte vi serviranno i tre equipaggiamenti leggendari!
+5665|Per cominciare, prendete questo!
+6118|Si trovano nel menu, in Oggetti, alla voce Importanti. Provi a usarli.
+6550|Con questi girate il mondo e trovate i tre equipaggiamenti leggendari!
+6676|E ora, addio! Muah ah ah ah!
+6869|Che fortuna, il Re Demone è gentile!
+7022|Ehm... Bella la mappa, eh... Ma dov'è che dovremmo andare, scusi?
+7130|Muah ah ah ah!/Muah ah ah ah!
+7374|Allora puntate a ovest! Ci si arriva a piedi!
+7678|Eroi! Fremo al pensiero di affrontarvi! Muah ah ah ah!
+7978|Ci dice pure dove andare! Questo Re Demone è tutto compreso!
+8222|Allora, verso ovest! Plotone Keroro, avantiii!
+8482|A proposito, sergente, conosce i nomi in codice?
+8704|Se ne sceglie uno dal menu Equipaggiamento...
+8880|...può aumentare le sue statistiche.
+9098|I nomi in codice si trovano un po' in tutto questo mondo...
+9380|Quando ne ottiene uno nuovo, lo provi, mi raccomando!
+9555|Nomi in codice, eh? Ricevuto, signor Narratore!
+10194|Le porte sono ben chiuse.
+10460|Ma Keroro e i suoi alzano verso le porte i tre equipaggiamenti...
+10658|Gero...
+10747|Non è che adesso dal castello esce una valanga di mostri...?
+10883|P-Pare tutto a posto...
+10959|Muah ah ah ah!/Muah ah ah ah!
+11552|Avete riunito gli equipaggiamenti leggendari e aperto le mie porte!
+11880|Venite dunque al mio cospetto! Ci affronteremo lealmente!
+12195|Gero! Il plotone Keroro non le prende da un Re Demone qualunque!
+12377|Che grande, sergente! Mi fa innamorare!
+12791|Re Demone! L'apparecchio per tornare nel nostro mondo ce l'hai tu, vero?
+13019|Eh eh eh... Venite da me e lo scoprirete da soli!
+13199|Non vedo l'ora di incontrarvi! Muah ah ah ah!
+13431|Il pezzo importante non ce lo dice. Tipo difficile, eh? Ku ku~
+13782|Tuttavia, dal suo tono si direbbe che qualcosa sappia.
+14122|Sconfiggiamolo e scopriamo dov'è l'apparecchio!
+14668|Gero...? Siamo davanti alle porte?
+15073|Quando quelle tre hanno sigillato Gemumu, siamo stati sbalzati fuori.
+15368|Aaah! I sigilli sulla porta sono aumentati!
+15520|Da tre a sei...
+15796|Quelle porte non le aprirà mai nessuno.
+16045|Neanche un Re Demone farà il bello e il cattivo tempo qui.
+16195|Perché questo è il nostro mondo!
+16585|Coi nuovi equipaggiamenti, Re Demone/e apparecchio sono intoccabili.
+16973|E per rinforzare il sigillo useremo il potere di questo mondo.
+17141|Ci stooo! Allora ciaociao, signori eroi!
+17362|Ferme lì, voi tre!
+17695|Finché il sigillo regge, non potremo tornare a casa.
+17958|E chissà che combinano adesso i mostri sulla Terra...
+18197|Per spezzare il sigillo dobbiamo trovare quelle tre...
+18362|Ma come? Non sappiamo dove sono andate!
+18530|Ku ku ku~ Tranquilli.
+18673|Me l'aspettavo. Ho già preso le mie contromisure.
+18846|Gero? Ha qualche piano in mente?
+19054|Fidati, capo. Intanto torniamo a casa Hinata.
+19417|Il Re Demone mi ha ordinato di vendervi la merce. Uffa, kii!
+19589|Ringraziate il Re Demone, kii!
+19853|Le porte sono ben chiuse.
+20119|Ma Keroro e i suoi alzano verso le porte i sei equipaggiamenti...
+20358|Si va, signorsì!

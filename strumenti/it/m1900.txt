@@ -1,0 +1,268 @@
+1900|Vorrei almeno fargli avere questa lettera... Ma come faccio...?
+1901|Eh? Gliela portate voi?
+1902|Grazie! Allora ecco, conto su di voi!
+1903|È a Royal City. Fa parte dell'Ordine dei cavalieri...
+1904|...perciò cercate qualcuno in armatura.
+1905|Già... Perché mai dovreste fare un favore a una sconosciuta?
+1906|Cercate qualcuno in armatura, mi raccomando!
+1907|Gliel'avete consegnata! Eh? Una lettera per me...?
+1908|Da parte sua...!?
+1909|...E dire che mi aveva detto di dimenticarlo... Però... Eh eh!
+1910|Grazie a voi!
+1911|Aspetterò qui che venga a prendermi.
+1912|Anche se ci vorranno anni.
+1913|Se vi va, accettate questo! Per ringraziarvi.
+1914|Io aspetto qui che venga a prendermi.
+1915|Anche se ci vorranno anni! Anche se mio padre è contrario!
+1916|Benvenuti! Guardate pure con calma.
+1917|Ehi, voi, per 30 Gold vi interessa quella cosa lì?
+1918|Eh no, che cos'è non ve lo dico! Lo scoprirete dopo l'acquisto.
+1919|Allora? La comprate?
+1920|Ehi, ehi, per quella cosa lì non vi bastano i soldi!
+1921|Grazie!
+1922|Che c'è? Avete troppa roba e non ci sta più?
+1923|Allora ve la ricompro io a metà prezzo, 15 Gold?
+1924|Tieni
+1925|Ottenuti 15 Gold!
+1926|Ehi, ehi, così la buttate via gratis. Va bene lo stesso?
+1927|Che spreco...
+1928|Eh, lo credo bene! Tenete.
+1929|Ah, no? Se cambiate idea, tornate pure!
+1930|IN ALLESTIMENTO/        Il proprietario
+1931|Ehi, bel ragazzo! Sì, sì, proprio tu!
+1932|Su, su, da' un'occhiata! Ti faccio lo sconto!
+1933|Solo oggi, prezzo stracciato: questo vaso per 800000 Gold! Eh?!
+1934|Eh? Non lo compri?
+1935|Uffa... Un poveraccio... Tsk...
+1936|Ai poveracci non vendo niente! Sciò, sciò!
+1937|Ai poveracci non vendo niente! Sparisci, sei d'impiccio!
+1938|Oh, giovanotto, in vacanza?
+1939|Allora comprati qui un ricordino!
+1940|In offerta speciale, ti regalo un vaso portafortuna!
+1941|Eh? Non lo vuoi? Capisco... E allora aria, aria!
+1942|Se non compri, non mi interessi.
+1943|Ah, benvenuti! Guardate pure con calma.
+1944|Benvenuti! Che cosa desiderate oggi?
+1945|Eh? Volete solo... guardare...?
+1946|Va benissimo lo stesso! Guardate quanto volete!
+1947|Già fatto? Grazie mille!
+1948|Tornate a trovarci!
+1949|Mmh... Ultimamente vanno tutti dalla signora di là...
+1950|Chissà perché... Dovrò inventarmi qualcosa... Borbotto borbotto...
+1951|Benvenuti!
+1952|Che ne dite di questo, come ricordo di Vacance City?
+1953|Eh? Non vi serve...? Ah, va bene. Grazie lo stesso!
+1954|Sììì, benvenuti... Zzz...
+1955|Zzz...
+1956|Benvenuti! Da dove venite?
+1957|Però, venite proprio da lontano!
+1958|E allora, che ne dite di questo per ricordo? È un affare!
+1959|SONO A PRANZO/          Il proprietario
+1960|Signore, le vanno dei dango?
+1961|Eh? Gli Ikinari Dango...? Mmh, quelli non li ho...
+1962|Mi scusi...
+1963|Benvenutiii! Volete un ricordo di Vacance City?
+1964|Eh? Avete finito i soldi?
+1965|Uffa! E perché non siete venuti prima da me?!
+1966|Ah... Mi scusi tanto.
+1967|Grazie! Tornate a trovarci!
+1968|Se foste venuti prima di tutto da me...
+1969|Sììì, benvenuti!
+1970|...No, io sto solo badando al negozio, non so niente. Scusate!
+1971|Benvenuti! Facce nuove. Siete in vacanza?
+1972|Ah, no?
+1973|E allora, sentite, avrei un favore da chiedervi...
+1974|...mi ascoltate?
+1975|Vedete, ultimamente vendo sempre meno...
+1976|Quella ragazza col negozio di fronte mi ruba tutti i clienti!
+1977|Andreste a spiare che cos'ha lei che io non ho?
+1978|Naturalmente vi ricompenso. Conto su di voi!
+1979|Andate a spiare il negozio di quella ragazza, qui di fronte!
+1980|Allora, com'era il negozio di quella ragazza?
+1981|Eh? È gentilissima con i clienti? E i prezzi, la qualità...?
+1982|Ah, ecco. Mi siete stati utili, grazie!
+1983|Ah, giusto! Ecco quel che vi avevo promesso. Tenete!
+1984|Non mi farò battere da quella ragazza!
+1985|...Oh, siete voi! È merito vostro se...
+1986|...le vendite, piano piano, risalgono. Grazie!
+1987|...Oh, siete voi! Come va, ultimamente?
+1988|Capisco... Sarà dura, ma non mollate!
+1989|Benvenuti! La mia merce è la migliore che ci sia!
+1990|Ehi, bel ragazzo! Non compri dei fiori?
+1991|Ce l'avrai anche tu una ragazza o due che ti piacciono, no?
+1992|Su, su, coraggio! Prendi!
+1993|N-No... Adesso... andiamo di fretta. Lasciamo stare.
+1994|Peccato... Sarà per la prossima volta!
+1995|Con 4 di <1>/vi do 4500 Gold.
+1996|Con 4 di <1>/vi do 5400 Gold.
+1997|Ottenuti 4500 Gold!
+1998|Ottenuti 5400 Gold!
+1999|In lavori
+2000|Benvenuti all'arena!
+2001|...vi direi, ma adesso è chiusa.
+2002|Tornate tra un po' di tempo.
+2003|Benvenuti all'arena! Partecipate numerosi!
+2004|...Uh...? Ma quello perché non si è cambiato?
+2005|Ehi! Che combini? Vatti a mettere la divisa!
+2006|Mh... Maledizione. Sono ancora vestito così...
+2007|Ehi, ehi... Quante arie, tu che di solito dormi e basta!
+2008|Un momento, non t'agitare. Vado subito a cambiarmi.
+2009|Mah... Di solito dorme, e con quel vestito si sveglia...
+2010|Invece di pensare a fare il ninja, dovrebbe lavorare...
+2011|Capooo~ Mi sono cambiato... Zzz...
+2012|Bene! Allora diamoci da fare e... EHI! SVEGLIA!
+2013|A pensarci bene... noi due siamo allo stesso livello, eh, capooo?
+2014|Ch-Che dici, così di punto in bianco? M-Mi fai arrossire...
+2015|Zzz... Zzz...
+2016|...MA PARLAVI NEL SONNO?! Non dormire! Lavora!
+2017|Mah, ci risiamo! Ehi! Sveglia! Non si dorme sul lavoro!
+2018|...S...ììì
+2019|Adesso~... purtroppo~... l'arena è chiusaaa~...
+2020|Tornate tra un po'~... Yawn... Zzz...
+2021|Zzz... Sììì... Sono sveglio~... Zzz...
+2022|Zzz... Sììì... Capooo... Fa troppo rumore~... Zzz...
+2023|L'arenaaa~... è apertaaa~... Partecipate~... Zzz...
+2024|Zzz... L'arena... è aperta... partecipate quando vi pare~... Yawn...
+2025|Oh... È un pezzo che non vi vedo. Vi siete allenati per bene.
+2026|Voi siete davvero dei/<1>!
+2027|Ottenuto il nome in codice/<1>!
+2028|Continuate a perfezionarvi.
+2029|Le armi o i Guardian... Che cosa è meglio...?
+2030|Voglio partecipare anch'io! Bene! Vado!
+2031|...Tieni questo e sparisci. Non mi seccare.
+2032|Oggi vinco. OGGI VINCOOO!!
+2033|A giudicare dalle apparenze ci si fa male. Stai attento.
+2034|Non devo scappare. Non devo scappare. Non devo scappare...
+2035|Papà mi ha detto di non tornare finché non vinco tutti i Ranghi...
+2036|È dura...
+2037|Non devo scappare, non devo scappare, non devo scappare...
+2038|Anche l'arena ha il suo perché.
+2039|...Non rivolgermi la parola, nullità.
+2040|Benvenuti!
+2041|Siamo spiacenti, ma al momento non ci sono tornei.
+2042|Vi aspettiamo presto!
+2043|Benvenuti all'arena! Oh? Facce nuove!
+2044|È la vostra prima volta in arena? Volete che vi spieghi come funziona?
+2045|Benvenuti all'arena! Che cosa desiderate oggi?
+2046|Prima si sceglie un solo partecipante...
+2047|...e poi la classe da affrontare.
+2048|Sono cinque scontri di fila: chi perde è fuori.
+2049|In battaglia non si può fuggire né usare oggetti e supporti...
+2050|...quindi fate molta attenzione.
+2051|Non valgono neanche gli effetti dei piatti. Tenetelo a mente!
+2052|Se perdete non è Game Over...
+2053|...quindi combattete tranquilli!
+2054|Però vincendo non si ottengono né esperienza né oggetti.
+2055|Se resistete fino in fondo, avete conquistato la classe...
+2056|...e ricevete il premio relativo.
+2057|E a quel punto potrete tentare il Rango superiore.
+2058|Allora puntate in alto e in bocca al lupo!
+2059|Chiedo scusa, siete già pratici. Che cosa desiderate oggi?
+2060|Grazie di partecipare! Chi si batte?
+2061|Che cosa desiderate oggi?
+2063|A quale Rango partecipate?
+2064|Rango normale, dunque. A quale partecipate?
+2074|Chi partecipa?
+2105|A quale Rango partecipate?
+2106|Vi aspettiamo di nuovo!
+2107|Oh? Il vostro diritto di sfida è revocato. Non potete partecipare.
+2108|Benvenuti! Comprate una buona arma e puntate alla vittoria!
+2109|Benvenuti! Su, date un'occhiata.
+2110|Benvenuti! Se fate il torneo, comprate qui da me!
+2111|Benvenuti! Guardate quanto volete.
+2112|Ben fatto lo stesso! Purtroppo avete perso.
+2113|Non buttatevi giù, andrà meglio la prossima!
+2114|Chi l'avrebbe mai detto che per l'anniversario...
+2115|...mio marito mi portava in un posto così lussuoso! Che uomo d'oro!!
+2116|È così felice... E io come le dico che ho sbagliato albergo...?
+2117|Benvenuti! Sono 500 Gold a notte.
+2118|Grazie come sempre. Vi aspettiamo ancora!
+2119|Oh? Signori, pare che i soldi non bastino...
+2120|Vi aspettiamo presto!
+2121|Ehi! Questa stanza l'ha presa papà! Non entrate senza permesso!
+2122|Ecco perché detesto i poveracci!
+2123|Mah... Questa figlia mi fa disperare...
+2124|Però quando fa le moine è così carina, ma così carina...
+2125|Senti, ascolta un po'...
+2126|Mio figlio lavora qui e ci ha invitati in questa locanda!
+2127|Papà è... papà è... tanto felice!
+2128|Sono contento di essere vivo!
+2129|È diventato proprio un brav'uomo... La mamma è così felice...!
+2130|Ho invitato i miei, ma non pensavo che si commuovessero tanto...
+2131|Mi imbarazza un po'...
+2132|Ogni tanto, per cambiare, è bello stare in un posto così.
+2133|...Benvenuti. Sono 50 Gold a notte.
+2134|Come state? Non strapazzatevi.
+2135|......Mi sa che non bastano.
+2136|...Tornate, eh.
+2137|Siete ospiti anche voi? Questa locanda è piccola ma carina, no?
+2138|Sento parlare tanto di queste sfide KeroCa. È divertente?
+2139|Prima o poi vorrei provarci. Voi ci giocate?
+2140|Capisco. Allora, tra un po', tornate a trovarmi?
+2141|Credo che avremo di che parlare. A presto!
+2142|Tornate a trovarmi tra un po'.
+2143|Qualcuno mi dà/<1>...
+2144|...per/<1>...?
+2145|Scusate!
+2146|Se per caso avete/<1>...
+2147|...lo scambiereste con la mia/<1>?
+2148|1 <1>/1 <2>
+2149|Grazie!
+2150|La volevo a tutti i costi,/<1>!
+2151|Se capita, facciamo altri scambi! Ciao!
+2152|Capisco... Va bene, chiederò a qualcun altro. Ciao...
+2153|Con voi ho fatto un ottimo scambio. Grazie!
+2154|Ho un favore da chiedervi: tra un po' di tempo...
+2155|...tornate a trovarmi?
+2156|Magari facciamo un altro scambio. Allora, a presto!
+2157|Qualcuno, 7/<1>...
+2158|Ehi, ragazzi, grazie dell'altra volta! Oggi vorrei fare un altro scambio.
+2159|Se avete 7 di/<1>...
+2160|7 <1>/1 <2>
+2161|Sì, sì! Questo disegno è proprio bellissimo...!
+2162|Grazie davvero! Ciao!
+2163|Ehi! Grazie a te la mia vita KeroCa va a gonfie vele~
+2164|Il signore non c'è e magari le cameriere battono la fiacca...
+2165|Sarà bene controllare.
+2166|Ehi, tu, hai tempo, no? Facciamoci una KeroCa tre contro tre!
+2167|Uffa, non hai tempo?
+2168|Ehi, ehi, ma non hai le KeroCa!
+2169|Uffa... Che peccato...
+2170|AAAH! Però, sei forte! Ti rivaluto! Giochiamo ancora, eh!
+2171|Mi sa che ho vinto io, scusa! Mi sono divertito. Rifacciamolo!
+2172|Il padrone non c'è, che pacchia!
+2173|Se non ci fossero pure quelle due vecchie brontolone... Tsk...
+2174|Ehi! Guarda che ti sento! Mettiti a lavorare!
+2175|Sì, sììì...
+2176|Mmh, mi sa che era meglio quando c'era il padrone...
+2177|Mah... Quella ragazza sa solo battere la fiacca!
+2178|Mi manca solo <1>/e potrei fare la cotoletta al miso...
+2179|Come ho fatto a dimenticarmelo...
+2180|Devo preparare e non posso muovermi...
+2181|Come faccio...?
+2182|Ecco! Senti, scusa, mi compreresti/<1>?
+2183|In cambio ti insegno a fare la cotoletta al miso!
+2184|Allora conto su di te!
+2185|Comprami <1>/prima che sia tardi per la cena!
+2186|Consegnare <1>?
+2187|Consegnato <1>!
+2188|Ah, l'hai comprato! Grazie!
+2189|Tieni, come promesso: la ricetta della cotoletta.
+2190|La ricetta da sola non basta, prendi anche questi.
+2191|...Oh, no... Il miso... ce l'avevo già in casa!
+2192|Scusami, ti ho fatto andare per niente!
+2193|Comunque ora puoi fare la cotoletta al miso. Provaci!
+2194|Stasera per cena c'è la mia specialità: cotoletta al miso!
+2195|Miao miao
+2196|SIGNORE E SIGNORI!
+2197|Oggi, a infiammare i vostri cuori, sarà.........
+2198|IL SERGENTE KERORO!!
+2200|E ora, primo turno... VIAAA!!!
+2201|MISS
+2203|E ora, secondo turno... VIAAA!!
+2205|E ora, terzo turno... VIAAA!!
+2207|E ora, quarto turno... VIAAA!!
+2209|Signori, forse forse ce la fa davvero!
+2210|E ora, l'ultimo turno... VIAAA!!
+2211|Congratulazioni!
+2214|Signore e signori, alla prossima!!

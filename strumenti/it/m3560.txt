@@ -1,0 +1,414 @@
+3560|Adesso che so che papà... che mio padre non vivrà a lungo...
+3561|...ho una montagna di cose da fare.
+3562|Non vivrà a lungo? Ehi, ehi, non portare iella.
+3563|Eh? Ma... Kururu, sei tu che hai detto che era malato...
+3564|Malato? Mai detta una cosa del genere.
+3565|Ho detto che non si sa fino a quando vivrà.
+3566|E chi lo sa fino a quando vive uno? Non lo sa nessuno, no?
+3567|Tranquillo. Quello lì arriva arzillo alle nozze dei pronipoti.
+3568|......Pf... Pfff!
+3569|Ah ah ah ah! Ma allora mi hai proprio imbrogliato! Ci sono cascato!
+3570|Ku ku ku~ Sannojo, per i dadi adesso siamo pari.
+3571|Rassegnati e prendi il suo posto.
+3572|Anche fare il signore del castello è come tirare i dadi, no?
+3573|Certo, la vita spensierata te la scordi. Ku ku ku~
+3574|Eh eh eh... Grazie a tutti. Buona fortuna per il vostro viaggio.
+3575|Prendete questo, come portafortuna.
+3576|Sannojo vi dà/<1>!
+3577|Aggiunto il supporto di Sannojo!
+3578|Io renderò questa città ancora più bella.
+3579|Venite a vederla quando volete! E ora vi saluto.
+3580|Sannojo sarà di sicuro un bravo signore!
+3581|Già... Lo penso anch'io.
+3582|Su, basta lacrimucce. Passiamo al prossimo.
+3583|Il prossimo segnale del radar è... qui.
+3584|Gero! Ma è in mezzo al mare! Ci serve il Capitano!
+3585|Allora, a caccia del prossimo equipaggiamento! Plotone, in mareee!
+3586|Ehilà, benvenuti! Questa è la Città del Castello.
+3587|Sono di ronda. Vi prego di non intralciarmi.
+3588|Lì ci abita la persona più importante di tutte!
+3589|Chissà com'è il posto dove abitano le persone importanti?
+3590|Ah! Sannojo! Giochi con noi?!
+3591|Mmh, scusate, oggi non posso. Un'altra volta!
+3592|Va bene! Ma un'altra volta giochiamo di sicuro, eh!
+3593|Sannojo! Giochiamo, giochiamo!
+3594|Sannojo non gioca con noi, oggi?
+3595|Dove me ne vado di bello, oggi~?
+3596|Quasi quasi passo al circolo a trovare Sannojo...
+3597|Oh, Sannojo! Che si fa oggi? Esci? Allora stai attento!
+3598|Mio figlio è sempre fisso al circolo, che smidollato...
+3599|Pure il mio! Tutti i santi giorni piantato là.
+3600|Che fatica, eh, per tutte e due...
+3601|Impossibile inserirsi nella conversazione!
+3602|Ah, Sannojo. Vai da qualche parte?
+3603|Che cos'è successo a Sannojo? Ultimamente ha un'aria così fiera...
+3604|Sì, sono stupita anch'io. Sarà successo qualcosa?
+3605|Oh, Sannojo! Com'era lo stufato che ti ho portato l'altro giorno?
+3606|La mamma parla tanto... Che noia...
+3607|Sannojo non viene a trovarci?
+3608|Sannojo! Uh? Ma stai uscendo?
+3609|Oh? Mai viste le vostre facce. Da dove venite?
+3610|C'è qualcuno che fa cambio...?
+3611|1/<1>...
+3612|...per la mia/<1>. Facciamo cambio?
+3613|Grazie! Facciamolo ancora!
+3614|Uffaaa... E io che avevo trovato qualcuno che ce l'aveva...
+3615|Grazie! Eh eh...! Adesso le ho tutte!
+3616|Oh? Che c'è? Ho qualcosa in faccia?
+3617|Su, su, pesce frescooo! Pescato stamattinaaa!
+3618|L'affare di oggi deve andare in porto a tutti i costi!
+3619|Quasi quasi passo al circolo... Mh? Se ti interessa, vacci!
+3620|È dove c'è l'insegna con i dadi.
+3621|Verdura colta stamattinaaa! Chi primo arriva meglio alloggiaaa!
+3622|Voi! Vi va una sfida KeroCa tre contro tre a eliminazione?
+3623|Ma guarda! Ecco come sono i giovani d'oggi...
+3624|Mh? Ma guarda, non avete le KeroCa...
+3625|Quando le avrete, vi sfiderò a eliminazione.
+3626|Mh... Perdere contro dei ragazzini... Ho ancora da imparare...
+3627|Heh... Ai ragazzini non la do vinta! Io non vado in pensione mai!
+3628|Signore, lì dai fastidio. Ti sposti?
+3629|Sannojo! Insegnaci tante cose anche oggi!
+3630|Uh? Oggi non sei con Sannojo?
+3631|La mamma dice che non si parla con gli sconosciuti.
+3632|Ah! Sannojo! A che si gioca oggi?
+3633|Oggi Sannojo non viene?
+3634|Mi fermerò in questa città per un po'.
+3635|Vedo che avete il vostro daffare. Statemi bene.
+3636|La mamma dice di stare attenti alla pietrificazione.
+3637|Quando sei di pietra c'è un'icona sulla barra dei PV.
+3638|E poi non puoi fare più niente!
+3639|Se diventano di pietra tutti i compagni è Game Over...
+3640|...ma passa a fine scontro o con magie e oggetti.
+3641|E certe abilità la prevengono!
+3642|Con 6 di <1>/vi do 970 Gold.
+3643|Con 6 di <1>/vi do 820 Gold.
+3644|Ottenuti 970 Gold!
+3645|Ottenuti 820 Gold!
+3646|Ehi! Che impressione vi ha fatto mio padre?
+3647|Si disperava perché lei non vuole prendere il suo posto.
+3648|Ah, sì...? Mi spiace per lui, ma le strade già tracciate non fanno per me.
+3649|Ha detto che vorrebbe almeno farle fare la cerimonia!
+3650|Io voglio solo dipingere, scrivere poesie e vivere libero... Che guaio.
+3651|Beh, la cerimonia la farò quando mi andrà.
+3652|Sicuro di poter stare così tranquillo? Tuo padre ti nasconde qualcosa.
+3653|Ero curioso e gli ho fatto una scansione.
+3654|Non si sa fino a quando vivrà.
+3655|Davvero?
+3656|Che tu mi creda o no, sono affari tuoi. Però...
+3657|...se lo chiede a degli estranei come noi, un motivo ci sarà, no?
+3658|Capisco... Papà...
+3659|...Va bene.
+3660|Farò la cerimonia. E naturalmente mi aiuterete anche voi, vero?
+3661|Gero! Si è deciso?! Ma certo che l'aiutiamo, con piacere!
+3662|Ma no, noi stiamo cercando gli equipaggiamenti leggendari...
+3663|Giroro, non capisci proprio niente! Lui è il prossimo signore!
+3664|Se lo aiutiamo, magari dopo ci copre di regali!
+3665|Ah, ecco dove voleva arrivare...
+3666|Ma è ovvio! Chi fa del bene lo riceve indietro!
+3667|La cerimonia è qui, vediamo... alla Grotta della Vena del Drago.
+3668|Bisogna prendere il Segno del Signore.
+3669|Eh? Ma è proprio dove il radar segnalava l'arma leggendaria!
+3670|Allora, andando là, troveremo pure quella.
+3671|La cerchiamo e intanto aiutiamo Sannojo: due piccioni con una fava!
+3672|Ha ragione il sergente! Il bene è già tornato indietro!
+3673|E poi, prima della cerimonia, oltre la Palude del Rancore...
+3674|...si passa sempre al tempio sul monte. Non dimenticatelo!
+3675|Allora, verso la Grotta! Plotone Keroro, in azione!
+3676|Il signore non c'è. Chi non ha motivo di stare qui se ne vada.
+3677|Ah, signorino Sannojo, se esce stia molto attento.
+3678|Che è successo al signorino? Vuole prendere il posto del padre...
+3679|Beh, comunque sia, il signore adesso sarà più tranquillo.
+3680|Questo è il castello del signore. Comportatevi come si deve.
+3681|Signorino, suo padre è nella sala delle udienze.
+3682|Ho sentito che il signorino prende il posto del padre!
+3683|Ah, che bella notizia!
+3684|Ch-Che c'è?
+3685|Guarda che noi non siamo mica tipi loschi!
+3686|Siamo solo due passanti che stanno battendo la fiacca!
+3687|N-N-N-Non siamo mica loschi, eh!
+3688|Eh? Così sembriamo ancora più loschi? Che ti devo dire...
+3689|Su, camminate!
+3690|Accidenti...! Voi! Me la pagherete!
+3691|Me la pagherete!
+3692|Avete fatto bene ad avvisarci. Tenete, per ringraziarvi.
+3693|Ottenuti 765 Gold!
+3694|Con permesso.
+3695|Ma no, è solo un'impressione! Siamo cittadini perbene.
+3696|Allooora, dove sarà il tesoro~? ...N-No, niente!
+3697|In un castello così ci sarà un tesoro enorme... Eh eh!
+3698|Voi! Vi va una sfida KeroCa tre contro tre?
+3699|Mmh... Pazienza. Aspetterò la prossima occasione.
+3700|Mh...? Ma voi non avete le KeroCa.
+3701|Accettare senza avere di che combattere è da avventati.
+3702|Ugh... Vuol dire che sono ancora un pivello...
+3703|Bella partita. Vi ringrazio.
+3704|Aspetto con ansia la prossima sfida.
+3705|GERO!? Allora Sannojo è l'erede di questo castello?!
+3706|Ma che storia è?! Che colpo di scena! Ma si può?!
+3707|Siete al cospetto del signore! Tutti in ginocchio!
+3708|Lascia stare, lascia stare. Gli amici di Sannojo sono miei ospiti.
+3709|Però, che figlio ingrato, quel Sannojo...
+3710|Mi saluta un momento e corre subito a chiudersi in camera.
+3711|È uscito "per conoscere il mondo" e non torna quasi mai al castello.
+3712|E scappa pure dalla cerimonia per prendere il mio posto.
+3713|Dunque, la cerimonia serve a diventare adulti...
+3714|...in pratica è come la festa della maggiore età.
+3715|Non potreste parlargli voi, a Sannojo?
+3716|Gero... Ma se non vuole, costringerlo sarebbe un po'...
+3717|No, se davvero non volesse, avrebbe già lasciato la città.
+3718|Non sta a me dirlo, ma Sannojo è un ragazzo intelligente.
+3719|Se adesso non vuole succedermi, un motivo ci sarà. Però...
+3720|...non potreste convincerlo a fare almeno la cerimonia?
+3721|Se è solo per questo, ci pensiamo noi! Vado a parlargli!
+3722|Oh, sergente, quanto entusiasmo!
+3723|Beh, ce lo chiede un signore in persona... Gero gero gero...
+3724|Ehi, quanto tempo! Vi vedo in forma come sempre.
+3725|Anche lei, Sannojo! Mi fa piacere!
+3726|Non quanto voi!
+3727|A proposito, vorrei chiedervi una cosa...
+3728|Voi, per il compleanno di qualcuno, che cosa regalate?
+3729|Gero? Vediamo un po'...
+3730|Si regala quello che farebbe piacere a noi, è ovvio...
+3731|...e quindi, per me, un Gunpla!
+3732|Quello che fa piacere a noi... E gli altri?
+3733|Io, una stanza PIEEENA di dolci!
+3734|Io......
+3735|Io un'arma, così è pure utile.
+3736|Capisco. E tu, Kururu?
+3737|Ch-Che cattivi...
+3738|Non so che cosa ti aspetti, ma... qual è il punto?
+3739|Il punto? Ma dai, era solo curiosità!
+3740|Lascia perdere gli scherzi. Tu stai tramando qualcosa, no?
+3741|Ah ah! Sei proprio buffo. Esatto!
+3742|...E lo scopo qual è?
+3743|Tra poco è il compleanno di mio padre.
+3744|Ehi, ehi. Non mi dirai che stai pensando...
+3745|...a che cosa regalargli? Tu...?
+3746|Ah ah ah! Proprio così! Per questo l'ho chiesto a voi.
+3747|Sorprendente. Non ti facevo così.
+3748|Senti chi parla...! Vorrei dirti...
+3749|...ma non c'è tempo, quindi lasciamo perdere.
+3750|In questo castello, chi diventa signore fa un dono al predecessore...
+3751|...per il compleanno. È la tradizione, e io non sapevo che fare.
+3752|Allora prima di tutto scopriamo che cosa piace a suo padre!
+3753|Dov'è il papà di Sannojo?
+3754|Purtroppo a lui non si può chiedere. Anche questa è tradizione.
+3755|Ah, è così...? Che impiccio...
+3756|E allora come facciamo?
+3757|Forse non c'è bisogno di affannarsi tanto.
+3758|Quando si riceve un dono da qualcuno a cui si vuole bene...
+3759|...qualunque cosa sia, è sempre una grande gioia.
+3760|Basta metterci il cuore, e sarà il dono più bello di tutti.
+3761|Tanto quel padre sarà felice qualunque cosa tu faccia.
+3762|Fai come ti pare e basta, no?
+3763|Hai sondato noi, ma in cuor tuo sapevi già che cosa dargli, vero?
+3764|Beh, sì. Però volevo sentire anche altri pareri.
+3765|Me l'immaginavo. Kuuu ku ku ku
+3766|Bene, allora mi metto all'opera.
+3767|Gero? E alla fine che cosa ha deciso?
+3768|Un quadro
+3769|Il primo che dipingo da signore del castello.
+3770|E voglio dipingere il panorama dal tempio sul monte.
+3771|Il posto dove ho lasciato la mia vita spensierata.
+3772|Il luogo della fine e dell'inizio?
+3773|Sotto sotto sei un romantico. Kuuu ku ku ku
+3774|Non era mia intenzione! Bene, allora vado.
+3775|Voi restate pure a dormire qui. Lo dico io al personale.
+3776|SUL SERIO?! YAHOO! Grazie, Sannojo!
+3777|Sergente! La battaglia dei cuscini! Facciamola!
+3778|Uh? Kururu, che c'è?
+3779|È che non sono abituato a posti così.
+3780|Ah ah, davvero? Allora andiamo.
+3781|Vado a darlo a mio padre. Grazie dell'aiuto.
+3782|Noi non abbiamo fatto niente, ma facciamo il tifo per lei!
+3783|Papà sarà felicissimo, vedrà!
+3784|Comunque vada, non abbatterti.
+3785|I vostri sentimenti gli arriveranno di certo.
+3786|Ciao a tutti!
+3787|Ehi, Sannojo...
+3788|...in bocca al lupo.
+3789|...Tu che ti preoccupi per gli altri? Che ti prende?
+3790|Hai la lingua lunga, eh?
+3791|Pure tu.
+3792|Kuuu ku ku...
+3793|Ah ah ah ah ah ah...!
+3794|Quindi venite pure a vedere la città quando volete.
+3795|Voi siete sempre i benvenuti.
+3796|Il signorino è un bel problema...
+3797|Grazie di aver convinto il signorino Sannojo!
+3798|Anche il nostro signore è felice.
+3799|Cari ospiti, vi affido il mio Sannojo.
+3800|Cari ospiti, vi ringrazio per Sannojo.
+3801|E restate pure in città quanto volete. Siete i benvenuti.
+3802|Aaah... Che noia...
+3803|È un po' buio, ma non si sta poi così male.
+3804|Ah! Voi! Ehi! Non fate finta di niente, fratelli!
+3805|Ah, già! Sentite, fratelli, ci aprite la cella?
+3806|Ci siamo stufati di vivere qua dentro...
+3807|Vogliamo partire per un mondo nuovo! Perciò, vi prego, aprite!
+3808|Oooh! Grazie, fratelli! Allora sbrigatevi!
+3809|Grazie! Noi ce ne andiamo... Ehi.
+3810|Ah, prendete questo. È per averci aperto.
+3811|Noi ce ne andiamo. Ciao!
+3812|Ci rivediamo da qualche parte, fratelli!
+3813|Tsk... Niente, eh...? Aaah... Voglio uscire di qui...
+3814|Gero? Perché c'è una gallina in cella...?
+3815|Non è che... ha combinato qualcosa di brutto?
+3816|Coccodè!!
+3817|GERO! Che spavento...
+3818|Certo che con quel caratterino, qualcosa può averla combinata...
+3819|Tama? Perché c'è una gallina in cella?
+3820|Che abbia fatto qualcosa di brutto?
+3821|Mh, una gallina. La tengono in un posto proprio strano.
+3822|Allevare galline in cella... È una città proprio pacifica.
+3823|Mh...? Perché mai una gallina, in un posto simile...?
+3824|Che la stia allevando qualcuno?
+3825|C'è una gallina che ne avrà combinata una.
+3826|C'è una gallina che qualcuno sta allevando.
+3827|Benvenuti! Allora, oggi con che cosa facciamo cambio?
+3828|Benvenuti! Oggi che cosa cercate?
+3829|Oh! Sannojo! Benvenuto! Che cosa le do oggi?
+3830|Benvenuti! Il miglior negozio della città è il mio!
+3831|Benvenuti! Venghino, signori! Guardate che merce!
+3832|Buongiorno! Allora buon viaggio!
+3833|Signori, pare che i soldi non bastino... Così non posso ospitarvi...
+3834|Capisco. Allora fate attenzione!
+3835|Su, puntate, puntate! Puntate tutto, tranne la testa del babbo!
+3836|Di questo passo Sannojo ci porta via tutto di nuovo!
+3837|Aaah! Ha vinto di nuovo tutto Sannojo!
+3838|Nel momento decisivo vince sempre Sannojo!
+3839|Ma no, figurati! È solo fortuna! Fortuna e basta!
+3840|GERO!? Un altro sosia, stavolta di Saburo!
+3841|Pare che sia fortissimo ai dadi! Dice che è solo fortuna...
+3842|Fortuna? Ma figurati.
+3843|Se vince sempre quando conta... non è che bara?
+3844|Questa non la lascio passare. Stai dicendo che baro?
+3845|Ku ku ku~ Allora mi fai provare? Smaschero io il trucco.
+3846|Volentieri! Si tirano due dadi: può uscire pari o dispari.
+3847|OK, OK. Pari o dispari. Quando vuoi.
+3848|Eh eh eh... In guardia!
+3849|Ehi, ehi, Sannojo ha perso contro un novellino...
+3850|Uffa... Lo sapevo, la fortuna non dura mai a lungo. Ah ah ah ah!
+3851|Ma come?! Pure Sannojo fa cilecca! Ah ah ah!
+3852|Ehi, novellino! E tu lo accusavi di barare!
+3853|Dillo un'altra volta e ti butto fuori a calci! Chiaro?!
+3854|Ku ku ku~ Hai buttato via la partita per farmi vincere...
+3855|...e nascondere il trucco. I furbacchioni così non mi dispiacciono.
+3856|Ehi, novellino! Contro la fortuna di Sannojo non c'è niente da fare!
+3857|...E allora il trucco l'hai scoperto?
+3858|Un trucco che non riesco a scoprire nemmeno io... Che tipo!
+3859|Ah, quindi non bara? Pure novellino, e parla a vanvera!
+3860|Bene, per oggi ho giocato abbastanza. Me ne torno a casa!
+3861|Ah, ecco. Sentite, perché non venite da me?
+3862|Gero... Noi?
+3863|Credo che abbiamo parecchio di cui parlare, no?
+3864|...Già. Va bene, vengo.
+3865|Gero? Kururu, che ti prende?
+3866|E dai. Andiamo a sentire che ha da dire questo qui.
+3867|Rotola rotola...
+3876|Mh? Che gioco è questo?
+3877|Pari o dispari: si paga una quota per giocare...
+3878|...e se vinci ricevi Punti Grado.
+3879|Provaci almeno una volta! È divertentissimo~
+3880|Oggi non perdo di sicuro!
+3881|L'altra volta era uscito quello, quindi adesso... No, però...
+3882|Pari o dispari è l'ideale per ammazzare il tempo.
+3883|Volete giocare?
+3884|Davvero? Che peccato! Tornate a trovarci, mi raccomando.
+3885|È un gioco in cui si paga una quota per vincere Punti Grado.
+3886|Dovete indovinare se i dadi danno pari o dispari.
+3887|Se la somma dei dadi è pari, è "pari". Se è dispari, "dispari".
+3888|Se indovinate, vi do Punti Grado in base alla quota.
+3889|Se sbagliate, niente di niente. Tenetelo bene a mente.
+3890|E dunque, che cosa fate?
+3891|Quanto puntate?
+3892|Che cosa fate?
+3893|Pare che non bastino per la quota. Che cosa fate?
+3894|Giochi con 100 Gold.
+3895|Giochi con 500 Gold.
+3896|Giochi con 1000 Gold.
+3897|Allora cominciamo! Che cosa scegliete?
+3898|Via... Hop!!
+3927|Congratulazioni! Avete vinto voi.
+3928|Ottenuto 1 PG!
+3929|Ottenuti 5 PG!
+3930|Ottenuti 10 PG!
+3931|Ma guarda, avete perso.
+3932|Giocate ancora?
+3933|Vi serve qualcosa da me?
+3934|Il padrone è affascinante anche oggi... Che fortuna servire lui...
+3935|Allora... Chi vi ha mandati da me? Mio padre, vero?
+3936|Gero? Di che cosa parla?
+3937|Ah ah! Non fate i finti tonti.
+3938|Il pittore spensierato che bara ai dadi è solo una facciata.
+3939|Voi mi avete avvicinato perché sapete chi sono, no?
+3940|Ku ku ku... Allora baravi davvero. Però...
+3941|...un trucco che nemmeno io so scoprire... Mica male. Ku ku ku~
+3942|No... Noi non abbiamo idea di che cosa stiate parlando...
+3943|Vi ho detto di non fare i finti tonti! Tanto vi manda mio padre...
+3944|No, loro non c'entrano. Signorino, non ci sottovaluti.
+3945|Dove si nascondeva l'abbiamo scoperto da un pezzo.
+3946|Su, signorino! Oggi lei torna a casa, senza storie!
+3947|...Uff, ho capito.
+3948|Ogni tanto mi tocca andare a salutare papà...
+3949|È pieno di disegni e poesie di qualcuno.
+3950|È pieno di disegni e poesie di Sannojo.
+3951|Ehi, non si aprono i cassetti degli altri!
+3952|È pieno di disegni e poesie di Sannojo un po' sbiaditi.
+3953|Vorrei saper disegnare anch'io come Sannojo...
+3954|Li avete mai visti i suoi quadri? Sono pazzeschi!
+3955|Come dire... ti toccano il cuore. Se non li avete mai visti...
+3956|...guardateli almeno una volta! Vi commuoverete!
+3957|SANNOJO!? S-Se le va, la prossima volta mi insegni a disegnare!
+3958|Voglio vedere il nuovo quadro di Sannojo!
+3959|Oh, santo cielo... Tu sei identico al mio povero marito...
+3960|A guardarti, mi torna in mente il mio vecchio...
+3961|Ecco! Ti regalo questa.
+3962|Da giovane, quando lui partiva per la guerra...
+3963|...gliela cucinavo perché tornasse vivo.
+3964|La ricetta da sola non basta. Prendi anche questi.
+3965|A lui non posso più prepararla, ma...
+3966|...se la mangi tu, sono contenta. Ciao ciao!
+3967|Allora? La fai la carne caramellata?
+3968|Certo che tu sei proprio identico al mio vecchio...
+3969|Soprattutto questa testa liscia e lucida... È tale e quale...
+3970|Oh? Ma guarda, credevo che fosse Sannojo e invece no.
+3971|Se avete tempo, fate un po' di compagnia a questo vecchio?
+3972|Oooh, grazie, grazie! Di giovani così non ce n'è più.
+3973|Vediamo... Di che cosa parliamo? Mmh... Proprio quando serve...
+3974|...non mi viene in mente nulla... Va bene, andate pure.
+3975|Scusate!
+3976|Mah, che tirchi! Allora aspetterò buono buono Sannojo.
+3977|Bene, che cosa gli racconto oggi, a quello lì?
+3978|Sannojo non arriva ancora...
+3979|Oooh, Sannojo, ben arrivato! Mh? Ma come, stai uscendo?
+3980|Mh, allora pazienza. Stai attento, mi raccomando!
+3981|Che noia... Chissà se viene Sannojo...
+3982|Siete in viaggio anche voi? Questa città è grande e bellissima!
+3983|Io? Io vengo da un paesino desolato a sud-est di qui.
+3984|Al paese mi hanno chiesto di comprare delle KeroCa.
+3985|...Ma lasciamo stare. Se per caso passate vicino al paese...
+3986|...fateci un salto. È un posticino tranquillo.
+3987|Se per caso passate vicino al Paesino Desolato...
+3988|Qui scorre la forza della terra: la Vena del Drago arriva in superficie.
+3989|Dicono che porti fortuna, perciò la cerimonia si fa sempre qui.
+3990|La forza della terra... Forse c'entra con quelle tre...
+3991|Basta prendere il Segno del Signore che sta in fondo...
+3992|...e sarò riconosciuto erede. Così la cerimonia è finita.
+3993|Però in questa grotta ci sono tre prove.
+3994|La prima è "Via del Silenzio".
+3995|Davanti alla statua del dio bisogna mantenere il silenzio.
+3996|Quindi, davanti alla statua, non fate rumore. D'accordo?
+3997|Ricevuto! Su, andiamo!
+3998|Ops... Non siamo ancora passati dal tempio sul monte.
+3999|È a nord-est di qui. Prima andiamo là.
+4000|Il tempio sul monte è a nord-est di qui. Andiamo là.
+4001|Forse...
+4002|La prima prova vorrà dire che davanti al dio non si corre.
+4003|Non sbagliate: l'ordine è/I-RO-HA-NI-HO-HE-TO.
+4004|Script di carico dell'area letto.
+4005|L'atmosfera è cambiata, mi pare.
+4006|Qui c'è la seconda prova: la "Via delle Parole".
+4007|Seguite l'ordine/I-RO-HA-NI-HO-HE-TO.
+4008|Non si può sbagliare né tornare indietro. Fate attenzione.
+4009|L'atmosfera è cambiata ancora un po'.

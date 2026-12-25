@@ -1,0 +1,38 @@
+KERORO RPG - KISHI TO MUSHA TO DENSETSU NO KAIZOKU (Nintendo DS)
+Traduzione italiana - versione 0.2 (di prova)
+
+COME SI APPLICA
+1. Serve la ROM GIAPPONESE originale, non quella inglese di Foxtail.
+   SHA-1: 472c01377a112bf459f16771d563c02f0700c4c4
+2. Apri Delta Patcher.
+3. "Original file": la ROM giapponese.
+4. "XDelta patch": Keroro_RPG_ITA_v0.2.xdelta
+5. Premi "Apply patch". Fai prima una copia della ROM.
+
+COSA E' TRADOTTO
+- tutti i 10.787 messaggi di dialogo, le scelte, i suggerimenti
+- oggetti, armi, tecniche, ricette, Guardian, nomi in codice, nemici
+- gioco di carte KeroCa, guida, tutorial di battaglia, luoghi
+- i testi dei menu
+
+COSA E' ANCORA IN GIAPPONESE
+- le scritte disegnate: titolo, pulsanti dei menu, statistiche e simili
+
+STATO DELLE PROVE
+Provato su emulatore solo l'inizio: filmato, casa Hinata, i tutorial di
+battaglia, mappa del mondo, una parte dei menu, salvataggio e caricamento. Il resto del gioco non e' ancora
+stato giocato: potrebbero esserci errori. Salva spesso.
+Traduzione fatta con l'IA e non ancora riletta da una persona.
+
+PROBLEMA SEGNALATO
+A una persona, dopo la scena in cui scoprono di essere in un altro mondo, il
+gioco e' tornato alla schermata del titolo. Su DeSmuME non succede. La causa non
+e' ancora confermata: potrebbe essere la protezione del gioco originale.
+
+CREDITI
+Patch: duocecio
+Traduzione e strumenti: realizzati con l'aiuto dell'IA (Claude)
+Un grazie agli amici di Foxtail
+
+Patch amatoriale e gratuita. Il gioco appartiene ai rispettivi proprietari.
+La ROM non e' inclusa.

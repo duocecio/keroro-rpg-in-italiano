@@ -1,0 +1,500 @@
+4950|......Hmpf! Io il sergente non lo conosco!
+4951|Conoscendola, sergente, non è mica venuta per vedere me...
+4952|...lei vuole solo/<1>!
+4953|Se lo vuole a tutti i costi, se lo prenda con la forza!
+4954|Cominciare lo scontro con Tamama?
+4955|Tanto lei vuole solo/<1>!
+4956|Se lo vuole a tutti i costi, provi a battermi!
+4957|Che vuole? È venuto a perdere di nuovo?
+4958|Può provarci quanto vuole, tanto vinco io!
+4959|Accetto la sfida! Preparati, soldato Tamama!
+4960|Allora lei è sempre il sergente che ammiro...
+4961|Soldato Tamama! Guai a prendermi sottogamba!
+4962|Ho capito... Vengo con lei...
+4963|Tamama si unisce alla squadra!
+4964|Sergente, è debolissimo! AH! Non sarà mica che si è trattenuto...
+4965|NO! Può fingere quanto vuole di essere gentile, non ci casco!
+4966|Le strapperò quella maschera! E per farlo vengo con lei!
+4967|Sergente, è debolissimo! Si faccia sotto quando vuole!
+4968|...No, no. Adesso non sono pronto!
+4969|......Che c'è? Io da te non voglio niente.
+4970|Hai bisogno di me, eh? Se t'inchini, potrei anche aiutarti.
+4971|Ma no... Smettetela, siete compagni...
+4972|Se lo dice la principessa, va bene. Ma se vuoi il mio aiuto...
+4973|...battimi a quiz. Tanto non ce la fai. Ku ku ku~
+4974|Cominciare la sfida a quiz con Kururu?
+4975|Allora battimi a quiz. Tanto non ce la fai. Ku ku ku~
+4976|Ku ku ku~ Puoi provarci all'infinito. Arrenditi.
+4977|Kururu! In guardia!
+4978|Tsk! Si sarà guastato il sistema delle risposte...
+4979|Caro Kururu, io non sono uno Zaku qualunque! NON UNO ZAKU!
+4980|E va bene, uffa... ...Le promesse sono promesse. Torno.
+4981|Kururu si unisce alla squadra!
+4982|Ku ku ku... Mi sono pure stufato. Basta sfide.
+4983|Pazienza. È una seccatura, ma vi faccio compagnia.
+4984|Uffa... Così non c'è neanche gusto.
+4985|Aspetta un momento!
+4986|Lo Slime Tranquillo lascia/la Caramella Mostro?
+4987|Il Vero Muscolo lascia/le Mutande fortunate?
+4988|Il Marine Lucertola lascia/l'Ascia maledetta?
+4989|Come si chiama la sosia di Moa della Città della Gioia?
+4990|Come si chiama il sosia di Fuyuki?
+4991|Come si chiama il sosia di Saburo della Città del Castello?
+4992|Il Re Demone si chiama?
+4993|Che moneta si usa qui?
+4994|Che mappa è quella che ti dà la guardia del posto di blocco?
+4995|Rinunciate alla sfida?
+4996|...Capitano, con voi non ho nulla da dire. Andatevene!
+4997|Siete venuto a portarmi via l'oggetto?
+4998|Non ha detto questo! Dai, collaborate tutti insieme!
+4999|...Ho capito.
+5000|Ma solo se riuscirete a battermi... In guardia, e lealmente!
+5001|Trovate tutti i miei doppi nascosti in città e avrete vinto.
+5002|I doppi sono tre in tutto! Se proprio non riusciste a trovarli...
+5003|...parlatemi e accetterò la vostra resa.
+5004|Cominciare la sfida con Dororo?
+5005|Come pensavo, capitano, non c'è confronto.
+5006|Con così poca abilità, collaborare è impensabile.
+5007|Io non perdo!
+5008|D'accordo! Ninja!
+5009|Allora, capitano, si comincia!
+5010|...Ho perso. Allora verrò con voi, come promesso.
+5011|Ma non crediate che vi abbia perdonati.
+5012|U-Un momento!
+5013|Finalmente possiamo entrare nelle Rovine degli Dèi!
+5014|...Allora ti conviene sbrigarti. Prima ho visto quelle tre.
+5015|Quelle tre?! Proprio QUELLE tre?!
+5016|E perché non l'hai detto prima?!
+5017|Tsk, colpa vostra che non me l'avete chiesto.
+5018|Uffa! Non è il momento di litigare! Su, muoviamoci!
+5019|È ancora presto per sfidare me.
+5020|Trovate gli altri due e poi parlate con me.
+5021|Siamo due gemelli molto uniti! Quello azzurro ci ha detto tutto.
+5022|Indovina: chi di noi tre è quello azzurro?
+5023|Allora si comincia! MUSICA!!
+5024|Ebbene! Dove credete che io sia?!
+5025|Bravo, capitano! Mi avete smascherato!
+5026|Ne restano quattro. Cercate bene.
+5027|Ne restano tre. Cercate bene.
+5028|Ne restano due. Cercate bene.
+5029|Ne resta uno. Cercate bene.
+5030|Siete imbattibile, capitano.
+5031|Su, ora parlate con il mio vero corpo!
+5032|Per entrare nelle Rovine degli Dèi servono quattro/<1>.
+5033|La mia l'ho appena data a quello rosso.
+5034|Puoi cercare gli altri tre, ma se non ce le hai tutte non serve a nulla.
+5035|Se volete entrare nelle Rovine degli Dèi servono quattro/<1>.
+5036|La mia l'ho data poco fa a un girino carinissimo...
+5037|Le altre tre le hanno tre persone sparse in città.
+5038|Vuoi/<1> per entrare nelle Rovine degli Dèi?
+5039|Ah, anche quello giallo prima diceva lo stesso, guardando una mappa.
+5040|Parlava del segnale di un'arma leggendaria...
+5041|La mia/<1> l'ho data a lui.
+5042|Per entrare nelle Rovine degli Dèi servono quattro/<1>.
+5043|La mia? L'ho regalata al signore azzurro!
+5044|Se la vuoi per forza, cerca gli altri tre!
+5045|Benvenuti alla Città degli Studi!
+5046|Eh? Se ho visto quello rosso, quello giallo o quello blu?
+5047|Quello giallo l'ho visto in fondo a quella strada.
+5048|Pare che nelle Rovine degli Dèi, a nord-est di qui...
+5049|...ci siano mostri fortissimi. Meglio non andarci!
+5050|Prima è passato uno rosso, di gran carriera...
+5051|...verso l'istituto di ricerca. Chissà che era?
+5052|Tornare a casa a studiare... È molto più bello giocare fuori!
+5053|Anch'io, un tempo, passavo le giornate a fare ricerca là dentro.
+5054|Ora sono in pensione, ma vorrei tanto ricominciare...
+5055|Per entrare nelle Rovine degli Dèi, dov'era il grimorio leggendario...
+5056|...servono quattro/<1>.
+5057|La mia l'ho appena data a quello rosso.
+5058|Puoi cercare gli altri tre, ma se non ce le hai tutte non serve.
+5059|Il grimorio leggendario sarebbe nelle Rovine degli Dèi...
+5060|...ma là è pericolosissimo. Se ci andate, siate pronti a tutto.
+5061|La mia? L'ho regalata al signore azzurro!
+5062|Oggi la mamma mi compra un libro!
+5063|La mia l'ho data a quello giallo. Ma dovrebbero essercene altre tre.
+5064|Questa cosa che mi ha dato quello giallo... Che bello studiarla!
+5065|Se volete entrare nelle Rovine degli Dèi servono quattro/<1>.
+5066|La mia l'ho data poco fa a una rana carinissima...
+5067|Oh, signora rana carina, buongiorno!
+5068|Prima ho visto una rana con la coda...
+5069|...correre di là in fondo. Che ci sia una festa, oggi?
+5070|Senti, signore, c'è una festa? Quello è un costume, vero?
+5071|Devo impegnarmi per lavorare presto all'istituto di ricerca!
+5072|E allora per prima cosa: studiare, studiare~
+5073|Questa città è proprio il massimo. Uno scrigno di sapere!
+5074|Mumble mumble... Se la formula è così... qui viene così... Mumble...
+5075|Oh? Che c'è? L'istituto di ricerca è in fondo a questa strada!
+5076|Eh? Mai viste le vostre facce. Come siete arrivati fin qui?
+5077|AAAH!!
+5078|E dire che mi stava venendo una bella idea...
+5079|Ma perché mi avete parlato?! Uffa!
+5080|Zitti, mi sto concentrando!
+5081|Aaah, che noia... Quasi quasi prendo un libro all'istituto...
+5082|Oh, ma voi come siete arrivati fin qui?
+5083|Però... Con l'Uccello Sacro...
+5084|Non si direbbe, ma siete proprio in gamba!
+5085|Ah, scusate se vi ho fatto perdere tempo. Ciao!
+5086|Questa città è piena di studiosi e può sembrare seriosa...
+5087|...ma non lo è affatto. Giratela pure come vi pare!
+5088|Scusi! Non sto battendo la fiacca!
+5089|...Uh... Ma non è lui... Tutta questa agitazione per niente.
+5090|Non batto mica la fiacca!
+5091|Sto solo passeggiando per farmi venire una buona idea!
+5092|Scusa, non è ancora pronto.
+5093|Ehi, signori! Vi va di giocare a Scoppiapalloncini?
+5094|...È la prima volta che ci giocate?
+5095|Prima di tutto si sceglie il Rango a cui partecipare.
+5096|Ogni Rango ha un numero diverso di palloncini in posti diversi...
+5097|...fate attenzione!
+5098|A proposito, partecipa solo un rappresentante. Vediamo...
+5099|Oh, tu, signore verde! A guardarti bene, hai lo sguardo giusto!
+5100|Bene, il rappresentante sei tu! Fatti onore!
+5101|E ora il gioco dei palloncini vero e proprio...
+5102|Scoppi i palloncini sparsi in giro...
+5103|...e conta il tempo che ci metti a scoppiarli tutti!
+5104|Sembra facile, eh? Eppure, credimi, non lo è affatto.
+5105|Come dicevo, è una gara a tempo.
+5106|E se il tuo tempo è il migliore di tutti...
+5107|...non solo puoi tentare il Rango superiore...
+5108|...ma ricevi un premio in denaro in base al Rango!
+5109|È più difficile di quel che sembra. Mettetecela tutta!
+5110|Se a metà vuoi ritirarti, vai verso il bordo dello schermo...
+5111|...e continua a camminare verso l'esterno.
+5112|Sopra la testa del personaggio compare la Barra di Fuga...
+5113|...e quando si riempie sei fuori dal gioco.
+5114|Ops, stavo per dimenticarmene!
+5115|Sul cartello qui accanto a me c'è la classifica.
+5116|Se vuoi sapere a che posto sei, dagli un'occhiata!
+5117|Ops, scusa! Allora, che si fa oggi?
+5118|E allora, quale Rango vuoi tentare?
+5119|Che si fa?
+5120|Tenti il Rango 1, dunque?
+5121|Tenti il Rango 2, dunque?
+5122|Tenti il Rango 3, dunque?
+5123|Tenti il Rango 4, dunque?
+5124|Tenti il Rango 5, dunque?
+5125|Quale Rango vuoi tentare?
+5126|E allora... pronti, via!
+5127|Allora quando hai voglia di giocare fammi un fischio!
+5128|Non è andata bene? Non mollare, riprovaci!
+5129|Sapevo di averci visto giusto! Ecco il premio, prendilo!
+5130|Ottenuti 8000 Gold!
+5131|Ottenuti 10000 Gold!
+5132|Ottenuti 15000 Gold!
+5133|Ottenuti 20000 Gold!
+5134|Grande! Che modo di scoppiare! Uno spettacolo!
+5135|Che peccato! Ancora un pelo ed eri primo!
+5136|Peccato. Riprovaci, eh!
+5137|Mica male, dai! Non mollare, riprovaci!
+5138|Con 6 di <1>/vi do 3200 Gold.
+5139|Con 4 di <1>/vi do 3600 Gold.
+5140|Ottenuti 3200 Gold!
+5141|Ottenuti 3600 Gold!
+5142|La strada è lunga e ripida. Continuate a perfezionarvi.
+5143|C'è un cartello scritto a metà.
+5144|Benvenuti! Allora, oggi con che cosa facciamo cambio?
+5145|Benvenuti! Su, su, date un'occhiata!
+5146|Benvenuti! È tutta merce di cui vado fiero!
+5147|Benvenuti! Che cosa cercate oggi?
+5148|Eccomi! Sono 150 Gold a notte.
+5149|Potevate restare ancora un po'... Beh, fate attenzione!
+5150|Mh? Mi sa che i soldi non bastano. Ah ah, che sbadati!
+5151|Se siete stanchi, tornate quando volete!
+5152|Sì? A quest'ora sono tutti all'istituto di ricerca...
+5153|...quindi qui c'è poca gente.
+5154|Se vi interessa, perché non andate all'istituto?
+5155|Sì? Vi serve qualcosa da me?
+5156|Salve
+5157|Qui facciamo ricerca su ogni cosa esistente al mondo.
+5158|Se vi interessa, visitate pure con calma.
+5159|Niente è più fastidioso di una domanda senza risposta.
+5160|Oh? Ma che corpo interessante! Ti lasceresti sezionare un pochino?
+5161|Oh, no...? Che peccato...
+5162|Hai deciso di farti sezionare?
+5163|Uffa... Niente...? Che peccato...
+5164|Prima quell'esperimento, poi quell'altro... Aaah... Mi confondo...
+5165|Se vuoi andare avanti, battimi! Uno contro uno!
+5166|Beh, è una scelta saggia.
+5167|Che c'è? Vuoi un'altra sfida KeroCa con me?
+5168|Se è uno contro uno, posso anche concedertela.
+5169|Oh, sei tornato!
+5170|Capisco. Allora facciamo una sfida un'altra volta!
+5171|Se vuoi andare avanti, fammi un fischio!
+5172|Ma come, mi hai già battuto una volta e non hai le KeroCa...?
+5173|Ma che combini...? Roba da matti...
+5174|EH? Non hai le KeroCa? Uffa... Tempo sprecato...
+5175|Su, sparisci. Sei d'impiccio...
+5176|Io... ho... perso...!? Ugh...! E va bene... Passa.
+5177|Hai il diritto di andare oltre.
+5178|In questa Torre KeroCa ci sono i Quattro Re. Se li batti tutti...
+5179|Ops, non sarò certo io a dirti di più.
+5180|...Da qui in poi sono tosti. Preparati.
+5181|Io... ho... perso...!? Ugh...! Ammetto la sconfitta...
+5182|È stato divertente. Rifacciamolo!
+5183|Ho vinto io! Hai ancora da imparare. Ritenta!
+5184|Che c'è? Qui è vietato l'ingresso agli estranei.
+5185|Con le KeroCa, però, è un altro discorso.
+5186|Uuuh... Q-Questa relazione è per domani...
+5187|Non mi prenda sottogamba solo perché sono una bambina.
+5188|Io valgo più di tanta gente qui in giro!
+5189|Ora, se permettete, ho da fare. Addio.
+5190|Ehi, tu lì che non hai niente da fare! Sì, proprio tu!
+5191|Mi mancano dei materiali e sono nei guai. Me li vai a prendere?
+5192|7 di <1>/e 8 di <2>...
+5193|...3 di <1>/e 5 di <2>.
+5194|Tanto sei libero.
+5195|E allora collabora un po' alla mia ricerca!
+5196|Se hai capito, vai, sbrigati!
+5197|Oh? Li hai già presi? ...Ma no, non ancora! Che combini?
+5198|3 di <1>/e 5 di <2>. Muoviti!
+5199|Oh? Li hai già presi? Mica male!
+5200|7 <1>/8 <2>
+5201|3 <1>/5 <2>
+5202|Ecco la ricompensa. Su, prendila!
+5203|Quando sei libero, aiuta ancora la mia ricerca!
+5204|Stavolta ti ringrazio. Ciao.
+5205|Quando sei libero, ti concedo di aiutarmi nella ricerca!
+5206|Mi mancano ancora dei materiali. Me li vai a prendere?
+5207|4 di <1>/e 3 di <2>...
+5208|...12 <1>.
+5209|Se vuoi che il mio esperimento riesca, sbrigati!
+5210|12 <1>. Muoviti!
+5211|4 <1>/3 <2>
+5212|12 <1>
+5213|Ecco la ricompensa. Su, prendila subito!
+5214|Chiaro? Torna ad aiutarmi, eh!
+5215|Senti, tanto anche oggi non hai niente da fare, no?
+5216|8 di <1>/e 13 di <2>...
+5217|...3 di <1>/e 4 di <2>.
+5218|Per te è una passeggiata, no? Su, vai, sbrigati!
+5219|Oh? Li hai già presi? ...Ma no, non ancora! Che combini?!
+5220|Che fai? Sbrigati! Mi sto stancando di aspettare!
+5221|8 <1>/13 <2>
+5222|3 <1>/4 <2>
+5223|Adesso posso fare quell'esperimento...! Grazie!
+5224|Ah... Ehm. Tieni... La ricompensa.
+5225|Ciao ciao!
+5226|Non ho più niente da farti fare.
+5227|Devo preparare l'esperimento, ho da fare!
+5228|Va' via, su!
+5229|L'esperimento procede bene! Non mi serve più aiuto.
+5230|Sei d'impiccio, va' via!
+5231|Non rivolgetemi la parola! Disturbate la ricerca!!
+5232|La mia nuova medicina è quasi pronta! Poi venite ad assaggiarla!
+5233|Mmh... Perché nessuno vuole bere il frutto delle mie ricerche...?
+5234|TAMA!? Ch-Che razza di colore... Sembra disgustosa...
+5235|Mh... Però, che roba... Anch'io ne farei volentieri a meno...
+5236|Un colore bello funky. Kuuu ku ku ku
+5237|È una penitenza, per caso? L'effetto è quello...
+5238|E se provaste a cambiarne l'aspetto?
+5239|Se sembrasse buona, forse andrebbe un po' meglio.
+5240|Allora ci provo subito! Aspettatemi!
+5241|Ecco qua! Arancione! Non sembra buonissima?
+5242|Pare un'aranciata! Che buona!
+5243|Vero? Vero? E allora, perché non la bevete voi?
+5244|N-No, grazie, noi passiamo... È il frutto delle sue fatiche...
+5245|Già, deve berla qualcuno che la meriti più di noi!
+5246|No! Siete voi che mi avete aiutato! Dovete berla voi!
+5247|Io passo.
+5248|Io non voglio!
+5249|Mi astengo anch'io.
+5250|Piuttosto, voi l'avete mai provata?
+5251|Ma certo!
+5252|Però su di me non capisco se funziona davvero, quindi mi servite voi~
+5253|È solo un ricostituente, tranquilli! Perciò su, tutta d'un fiato!!
+5254|D-Dice a me...?
+5255|Coraggio, Keroro!
+5256|Sergente, è un grande!
+5257|Vai, speranza dell'esercito Keron!
+5258|Offrirsi volontario per berla... Siete proprio il nostro capitano.
+5259|Gero... Non ho più vie di fuga...
+5260|E va bene...
+5261|Mostrerò a tutti l'orgoglio di un capitano!
+5262|Keroro, in azione!!
+5263|Glu
+5264|UGH...!!
+5265|SERGENTEEEE!!
+5266|Un nobile sacrificio...
+5267|Sergente...
+5268|Keroro...
+5269|Capo... È stato breve, ma intenso.
+5270|Keroro, la tua volontà la raccoglieremo noi.
+5271|Perciò riposa in pace...
+5272|EHI, non ammazzatemi così!
+5273|Aaah... Che schifo tremendo... Che spavento!
+5274|Scusami!
+5275|Ho pensato troppo all'aspetto e per niente al sapore.
+5276|Però ti senti in forze, no?
+5277|Gero? In effetti mi sento il corpo più leggero...
+5278|Meno male! Allora l'efficacia è dimostrata!
+5279|Grazie! È solo un pensierino, ma accettalo!
+5280|Se serve, aiutatemi ancora! Ciao!
+5281|Se serve, aiutatemi ancora!
+5282|Diventare idol
+5283|Storia della Città
+5284|Dizionario di cucina: ora sei uno chef anche tu!
+5285|Gli elementi del mondo
+5286|Grande atlante dei misteri
+5287|Il mio diario
+5288|La fisica in un minuto
+5289|La fisica è spietata
+5290|Psicologia degli ingenui
+5291|Gli effetti dei farmaci
+5292|Uh? Strano... Eppure doveva essere proprio qui...
+5293|L'avranno spostato?
+5294|Se vedi un libro che si intitola "Gli effetti dei farmaci", me lo dici?
+5295|Eh? Era di là? Ho capito, grazie!
+5296|Ah, questo l'ho appena comprato: te lo regalo!
+5297|Grazie! È merito vostro se la ricerca va avanti!
+5298|Prestano libri anche a noi che non siamo studiosi...
+5299|...ed è una gran bella cosa!
+5300|C'è qualcuno che mi darebbe/<1>...?
+5301|Senti, la tua/<1>...
+5302|...per la mia/<1>. Facciamo cambio?
+5303|Eh eh~ Grazie! Così posso battere quello là!
+5304|Oh... Pazienza. No, non ti preoccupare! Ciao!
+5305|C'è qualcuno che fa cambio...?
+5306|...per 2 mie/<1>. Facciamo cambio?
+5307|Grazie! Alla prossima!
+5308|È piuttosto rara, lo capisco. No, non ti preoccupare! Ciao!
+5309|Grazie! Così la prossima sfida la vinco io!
+5310|Eh? Che sto giocando? Anche questa è vera ricerca~
+5311|Di punto in bianco: una sfida KeroCa tre contro tre a eliminazione?
+5312|Beh, pazienza. Quando ne hai voglia, giochiamo!
+5313|...Ah, ma tu non hai le KeroCa.
+5314|Scusa se ti ho sfidato così, all'improvviso.
+5315|Uh? Ho perso? Mmh, sei proprio forte!
+5316|Giochiamo un'altra volta!
+5317|Uh? Ho vinto? Sono sorpreso anch'io!
+5318|Allora giochiamo un'altra volta!
+5319|Qui potete consultare liberamente testi da tutto il mondo.
+5320|È però severamente vietato mangiare e bere. Tenetelo a mente.
+5321|Miaosooo! Benvenuti nella mia arena!
+5322|A dirla tutta-pelo! Tre contro tre! È lunga, quindi giochiamo subito!
+5323|Miaosooo! Rieccovi qui! Benvenuti nella mia arena!
+5324|A dirla tutta-pelo! Volete giocare tre contro tre?
+5325|Che schiettezza-pelo! Allora, everybody, alla prossima!
+5326|...Non hai le KeroCa?! Sono allibito!
+5327|Everybody, alla prossima!
+5328|A dirla tutta-pelo, vi ho presi sottogamba: credevo di vincere!
+5329|Andate pure avanti! Adiós!
+5330|Everybody, adiós!
+5331|Ho vinto io! E dire che non l'ho nemmeno fatto apposta...
+5332|A dirla tutta-pelo, è stato solo un caso!
+5333|Grazie del bel momento! Everybody, alla prossima!
+5334|Ah ah ah ah! Benvenuti! Vi sistemo tutti in una volta!
+5335|Sfida KeroCa tre contro treee! Su! Fatevi sotto!!
+5336|Scusate! Scusate sempre per mio fratello!
+5337|Ah ah ah ah! Sei tornato! Hai così tanta voglia di sfidarmi!
+5338|Ti capisco! Ti capisco! Allora, tre contro tre?!
+5339|Allora pazienza! Io ti aspetto in qualsiasi momento!
+5340|Mh? Un momentooo! TU! Ma non hai le KeroCa!
+5341|Così non si può giocare! Mi aspetto grandi cose da te, la prossima volta!
+5342|Scusate se mio fratello è così esagerato! Scusate!
+5343|Ah ah ah ah! Mi hai battuto! Bravo! Su! Passa pure!
+5344|Scusate il chiasso di mio fratello! Scusate!
+5345|Ah ah ah ah! Mi hai battuto! Bravo!
+5346|Non vedo l'ora di sfidarti ancora!
+5347|Ah ah ah ah! Vittoria schiacciante di 556, il Detective Spaziale!
+5348|Che bello... Hai vinto, fratellone...!
+5349|Ti aspetto in qualsiasi momento!
+5350|Ecco... Mio fratello vorrebbe parlarvi. Andate da lui, vi prego.
+5351|Siete tornati a trovare mio fratello...!
+5352|Anche lui vi aspettava!
+5353|Grazie di aver giocato con mio fratello! È così felice...!
+5354|Eh eh! Keroro e gli altri si stanno di nuovo divertendo!
+5355|Fate giocare anche me? Tre contro tre!
+5356|Eh eh! Siete tornati! Vi divertite sempre, eh?
+5357|Fate giocare anche me? Tre contro tre, vi va?
+5358|Uffaaa... Peccato. Però la prossima volta giochiamo, eh?
+5359|Eh...? No... Non ci credo...
+5360|Arrivare fin qui e non avere neanche una KeroCa...
+5361|Quando le avrete raccolte, giochiamo!
+5362|Fino ad allora, niente!
+5363|Uffaaa... Ho perso. Su, andate pure avanti!
+5364|L'ultimo... è forte, eh? Non abbassate la guardia!
+5365|Eh eh! Allora ciao!
+5366|Uffaaa... Ho perso. Però mi sono divertita!
+5367|Sfidiamoci ancora! Eh eh! Allora ciao!
+5368|Eh eh! Ho vinto io! Quando siete più forti, riproviamoci!
+5369|Ma guarda. Siete riusciti ad arrivare fin qui.
+5370|Ma qui finisce la vostra corsa... Sfida tre contro tre!
+5371|Volete sfidarmi di nuovo? Allora, che ne dite di tre contro tre?
+5372|Un soldato deve saper cogliere il momento. Lo sapete bene.
+5373|Oh... Arrivare fin qui e non avere KeroCa...
+5374|Non siete degni di combattere. Andatevene.
+5375|Ho perso. Riconosco la sconfitta. Magnifico scontro.
+5376|I vincitori siete voi. Avermi battuto è motivo di vanto.
+5377|PIVELLI! E pensavate di vincere con così poco?
+5378|Sapete perché non riuscite a vincere? Ripresentatevi.
+5379|Ehi! Siete venuti a trovarlo! Grazie!
+5380|Q-Questo... ecco...! Mi scusi!
+5381|...Ma tu chi sei? Non sei di qui, vero?
+5382|Meno male... Se eri uno di qui, non so che avrei fatto...
+5383|Senti, ho un favore da chiederti. Che tengo qui un cane...
+5384|...non lo dici a nessuno?
+5385|C'è una regola: qui non si possono tenere cani...
+5386|...ma io non riesco proprio ad abbandonarlo...
+5387|Perciò, ti prego, non dirlo a nessuno!
+5388|Grazie! Sei una brava persona.
+5389|Qui non c'è niente, ma d'ora in poi, quando vuoi...
+5390|...vieni pure a giocare in questa stanza.
+5391|Farà piacere anche a lui!
+5392|Bau bau!
+5393|...SSST! Fa' piano!
+5394|Caì...
+5395|Allora tornate a trovarci!
+5396|Ti scongiuro! Non dirlo a nessuno!
+5397|Dai, ti prego! Non dirlo a nessuno!
+5398|A-Allora non c'è scelta: facciamo un patto.
+5399|Se non lo dici a nessuno... potrai entrare liberamente in camera mia.
+5400|Che ne dici?
+5401|...Ma qualunque cosa scelga, mi tocca stare zitto lo stesso!
+5402|TAMA!? Non mi lascia dire di no... Questo qui è un duro...
+5403|Ugh... Cos'è questa pressione...?
+5404|Così è ovvio che non si riesca a dire di no...
+5405|Che c'è? Non penserai mica...
+5406|...che io stia al gioco, eh?
+5407|Non ci casco. Ku ku ku~
+5408|Ecco che cosa vuol dire "senza possibilità di replica".
+5409|Fiuuu... Ora sono più tranquillo. Grazie!
+5410|Che bel tempo anche oggi! Mi si apre il cuore!
+5411|I figli se ne sono andati tutti: in casa siamo rimasti noi due.
+5412|Però ultimamente di sopra si sentono miagolii...
+5413|Sarà entrato un gatto...
+5414|Miaorrr
+5415|Pare che questo sia il gatto capo.
+5416|GERO!? Questo gatto... mi pare che abbia appena fatto "bau"...
+5417|Miao miaooo~
+5418|Era solo un'impressione. Aaah, che spavento!
+5419|TAMA!? Questo gatto ha appena detto "bau"!
+5420|Gattino, lo ripeta un'altra volta, per favore!
+5421|Uh? Ho sentito male?
+5422|Che strano...
+5423|C-COSA...!? Tu... non sei un gatto...?
+5424|Miao? Miao miaooo~
+5425|Uff... Quel "bau" di prima era solo un'impressione...
+5426|Ehi, ehi, non mi spavento mica per così poco, io...
+5427|Miaooo...
+5428|EH!? Tu, adesso, non hai mica fatto "bau"?
+5429|Che strano. Avrò sentito male?
+5430|Ron ron... Miaooo~
+5431|Miaoo!
+5432|Mao...
+5433|Il letto è occupato dai gatti.
+5434|Keroro ottiene la spazzatura!
+5435|...Ma perché sto raccogliendo la spazzatura?!
+5436|La spazzatura si butta nel cestino!
+5437|Ecco, così va bene!
+5438|Tamama ottiene la spazzatura!
+5439|Alla spazzatura ci pensa di sicuro la cameriera...
+5440|...quindi la rimetto a posto!
+5441|Giroro ottiene la spazzatura!
+5442|Che ci fa qui della spazzatura...? Va buttata nel cestino.
+5443|Bene, ecco fatto.
+5444|Kururu ottiene la spazzatura!
+5445|Eeeh...? Figurati se raccolgo roba del genere.
+5446|Kururu rimette a posto la spazzatura!
+5447|Dororo ottiene la spazzatura!
+5448|Tenere tutta questa spazzatura fa male alla salute.
+5449|Ci penso io...!

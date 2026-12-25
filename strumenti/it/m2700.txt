@@ -1,0 +1,430 @@
+2700|Voi, se ripassate da queste parti, venite a trovarmi, chiaro?!
+2701|Certo!
+2702|Siete venuti. Bene.
+2703|Come vedi, io e la principessa siamo tornati sani e salvi. Vi ringrazio.
+2704|Rain, in questi casi si dice semplicemente "grazie".
+2705|Eh...! Kel...!
+2706|È dicendolo con sincerità che la gratitudine arriva.
+2707|Su, Rain, provaci.
+2708|................./......G-Grazie...
+2709|Rain... Come sei cresciuto. Ne sono fiero.
+2710|KEL!
+2711|Andate di fretta, vero? Fate buon viaggio.
+2712|Se avete tempo, visitate un po' il nostro regno.
+2713|Perché proprio io, così...! Ugh...!!
+2714|Scusate se vi abbiamo coinvolti, ma conto su di voi per il mostro.
+2715|Vi ringrazio per aver protetto la principessa Summer.
+2716|Rain, in questi casi...
+2717|L-Lo so! .........Grazie...
+2718|Grazie per aver abbattuto quel mostro, l'altro giorno.
+2719|Rain, mentre sei via, alla guardia ci pensiamo noi.
+2720|E poi... questo ti serve, no?
+2721|Sarai pure il numero uno, ma la prudenza non è mai troppa.
+2722|Su, prendilo!
+2723|Figurati, è il massimo che possa fare per te.
+2724|Voi, prendetevi cura della principessa e di Rain.
+2725|Meno male che Rain e la principessa stanno bene. Grazie a voi.
+2726|Ma siete voi...! Grazie per quello che avete fatto!
+2727|Se vi va, accettate questo. È un piccolo ringraziamento.
+2728|Tornate ancora a visitare il nostro regno!
+2729|La principessa e Rain ne saranno felici.
+2730|Vi darà parecchio da fare, ma prendetevi cura della principessa.
+2731|Benvenuti! Fate come a casa vostra.
+2732|Rain e la principessa saranno contenti.
+2733|Quel mago... Che sporco trucco avrà usato stavolta, per rapirla...!!
+2734|Arrivare fino a questo punto... Vuole davvero QUELLA cosa?!
+2735|Bravo il nostro Rain! L'ha trovata in un attimo!
+2736|Devo prendere esempio da lui!
+2737|Mi impegnerò per diventare come Rain e come voi!
+2738|Il comandante Rain vestito così... No, è pur sempre il suo dovere...!
+2739|Oh, siete voi, benvenuti! Come vedete, il deserto l'abbiamo passato.
+2740|E vi ringrazio ancora: quella volta siete stati preziosi.
+2741|E poi, se vi va, usate questo. In viaggio vi sarà utile!
+2742|Voi, se passate di qui, fatevi vedere, chiaro?
+2743|Per voi la porta è sempre aperta.
+2744|Il mostro del Monte del Tuono è forte. Non abbassate la guardia.
+2745|Benvenuti! Mettetevi comodi!
+2746|Ehi, sfida KeroCa tre contro tre a eliminazione?
+2747|Ah, no... Mi toccherà lavorare...
+2748|Oh... Ma tu non hai le KeroCa. Allora non si può giocare...
+2749|Uuuh... Perché ho perso...? Ch-Che rabbia...!
+2750|Era una vita che non vincevo! Grazie! Giochiamo ancora, eh!
+2751|Rapire la principessa...
+2752|Allora vogliono davvero il tesoro della famiglia reale?
+2753|Il signor Rain è fantastico... L'ha trovata in un attimo!
+2754|Che resti tra noi: quel divano e quel tavolo...
+2755|...li ha fatti mettere il signor Rain per la principessa.
+2756|La principessa è sempre la solita... Vi prego, badate a lei.
+2757|Hanno rapito la principessa Summer... Chissà se lei sta bene...
+2758|Ho sentito che la principessa è stata ritrovata.
+2759|Possiamo stare tranquilli.
+2760|A proposito, chissà che cosa farà lei, adesso...
+2761|Aaah... Chissà che cosa farà lei...
+2762|Ah...! Vogliate scusarmi.
+2763|Signor Keroro, siete gli eroi del regno! Aver salvato la principessa...
+2764|...ve ne siamo davvero grati.
+2765|Eh? Una lettera per me...? Non sarà mica...
+2766|Questa calligrafia... Aaah, è proprio lei!
+2767|Capisco... Mi sta aspettando... Ah... Scusatemi.
+2768|Io vengo da Vacance City, sapete.
+2769|Però volevo diventare cavaliere, e contro il parere di tutti...
+2770|...anzi, lasciando lei, lo sono diventato.
+2771|Le avevo detto che poteva dimenticarmi...
+2772|Lei è nobile, io un poveraccio... Non eravamo destinati...
+2773|E invece lei aspettava il mio ritorno.
+2774|Potete aspettare un momento? Le scrivo subito una risposta!
+2775|Vorrei che la consegnaste a lei. Scusate, conto su di voi.
+2776|Scusate, ma vorrei che la consegnaste. Conto su di voi.
+2777|Per essere degno di lei farò grandi imprese come Rain...
+2778|...e poi andrò a prenderla. Lo devo a lei che mi aspetta.
+2779|Mh? Che cosa sto facendo?
+2780|Riordino i documenti e intanto cerco i punti deboli del mago.
+2781|...No, in realtà è il contrario: riordino mentre cerco.
+2782|Ho sentito che hanno rapito la principessa e non riuscivo a star fermo...
+2783|Mh? Io? Riordino i documenti.
+2784|Grazie per aver trovato la principessa!
+2785|Io continuerò a studiare i punti deboli del mago.
+2786|Però! Sconfiggere addirittura quel mago!
+2787|Scusate se non ho aiutato.
+2788|Il mago può attaccare in ogni momento, perciò le armi...
+2789|...vanno curate!
+2790|L'hanno trovata, ma non dobbiamo abbassare la guardia!
+2791|La forza del mago non va presa alla leggera!
+2792|Avete sconfitto quel mago! Vi prego, insegnatemi la tecnica!
+2793|Ho sentito che andate alla Città degli Studi.
+2794|I mostri da quelle parti sono temibili. Fate attenzione!
+2795|Le armi vanno sempre tenute in ordine, qualunque cosa accada!
+2796|Benvenuti! Prego, guardate pure!
+2797|Bau! Bau bau!
+2798|Ehilà, benvenuti! Guardate pure con calma.
+2799|Benvenuti! Contro i mostri, le mie armi sono le migliori.
+2800|OOOH! Gli eroi! Benvenuti! Su, date un'occhiata!
+2801|Ehi, tu! Laggiù!
+2802|Tu mi sembri a posto, ma ultimamente qui rubano parecchio.
+2803|Te lo dico, per sicurezza: niente furti, chiaro?
+2804|Lo so, lo so!
+2805|Ugh... L-La pancia...! Proprio adesso...! Ugh...!
+2806|È il momento buono! Rubare la merce?
+2807|Rubarla davvero?
+2808|Ghe-gero... Il commesso non guarda. È il momento buono!
+2809|Una cosa simile non la posso fare!
+2810|Allora guardiamo la merce con calma.
+2811|Io ti avevo avvertito, no? Niente furti.
+2812|...E ora la punizione!
+2813|.........ro......h......Ehi...!
+2814|Ehi! Keroro!
+2815|Uh...? Ma io non ero morto adesso...? Era un sogno...?
+2816|Mah... Sei sempre così svagato che sogni a occhi aperti!
+2817|Datti un po' un contegno!
+2818|R-Ricevuto...
+2819|Rubare è un reato! Non fatelo!
+2820|Bambini bravi, non imitatelo mai, eh!
+2821|Benvenuti! Abbiamo merce buona.
+2822|Ehilà, eroi! Benvenuti! Guardate pure con calma!
+2823|Mh? Voi... Vedo che raccogliete un po' di tutto.
+2824|Sì, sì, non dite nulla. Io l'ho già capito.
+2825|Anche voi collezionate tutto quello che si trova...
+2826|...in giro per il mondo, vero?
+2827|In 70 anni ho raccolto armi, ingredienti e ogni sorta di cose...
+2828|...ma il bestiario, le ricette, le KeroCa e il tesoro di Keparou...
+2829|...quelli no, non ci sono riuscito.
+2830|Ma voi, a quanto vedo, li state raccogliendo.
+2831|Perciò, se riusciste a completarli...
+2832|...me li fareste vedere almeno una volta?
+2833|Voglio vedere a tutti i costi le collezioni complete!
+2834|Io resterò qui per un po'. Quando li avete, vi aspetto!
+2835|Oooh! Avete completato il bestiario!
+2836|Mh, mh... Oooh...! Quel mostro è fatto così! Meraviglioso!
+2837|Una raccolta vale davvero solo quando è completa.
+2838|Voi meritate davvero di chiamarvi/<1>!
+2839|Oooh! Avete completato le ricette!
+2840|Mh, mh... Bene, bene! Davvero magnifico!
+2841|Oooh! Avete completato le KeroCa!
+2842|Oooh...! Questa è la carta che non usciva mai!
+2843|E quest'altra dove mai l'avete trovata?
+2844|Io ho girato dappertutto e non l'ho mai vista...
+2845|Mh, mh! Una raccolta vale davvero solo quando è completa!
+2846|Ah, già! Pare che in un paesino desolato ci sia un nuovo...
+2847|...distributore di KeroCa. Se avete tempo, fateci un salto.
+2848|Dunque
+2849|Oooh! Avete completato il tesoro di Keparou!
+2850|Mh, mh... Un tesoro in un posto simile... Che tipo, Keparou!
+2851|Mh! Magnifico! Davvero magnifico!!
+2852|Una raccolta vale davvero solo quando è completa!
+2853|Ora avanti con bestiario, ricette, KeroCa e tesoro di Keparou...
+2854|...puntate a completarli tutti!
+2855|E adesso che cosa colleziono? Mmh... Non mi viene in mente nulla.
+2856|Vi mancano ancora:
+2857|Bestiario
+2858|Rice.
+2859|Kero
+2860|Tesoro Keparou
+2861|...e questo è tutto. Conto ancora su di voi!
+2862|Giovanotti, vi ringrazio!
+2863|Giovanotti, vi ringrazio! Conto su di voi anche per il resto!
+2864|Ehi, lei. Le regalo questa. Sia riconoscente e la prenda.
+2865|E prenda anche questi.
+2866|Volevo cucinare io, ogni tanto, per cambiare...
+2867|...ma era un'impresa superiore alle mie forze.
+2868|Lo prepara, il riso con l'omelette?
+2869|La ricetta che le ho dato... non la sprechi, mi raccomando.
+2870|Benvenuti! Sono 80 Gold a notte.
+2871|Vi aspettiamo di cuore anche la prossima volta.
+2872|Signori, pare che i soldi non bastino...
+2873|Capisco. Vi aspettiamo la prossima volta.
+2874|C'è un gatto sotto il letto!
+2875|Che cosa fai col gatto?
+2876|È meglio lasciarlo in pace.
+2877|KYAAAAAH!
+2878|Mi ha graffiato...
+2879|...Aspetta, CUCINARLO?! Ma no!
+2880|Perché c'è una scelta del genere?! Fa paura, eh!
+2881|Mah, se lo chiede a me... non saprei proprio...
+2882|Quando fate una scelta, pensateci bene!
+2883|Non si disturbano i gatti! Lasciamolo in pace!
+2884|TAMAAA!!
+2885|Mi ha graffiato...
+2886|Tama? Cucinare che cosa?
+2887|Che scelta strana. Non l'ho capita bene.
+2888|Mi sa che è meglio lasciarlo in pace.
+2889|Miaooo~
+2890|Oh, bravo, bravo...
+2891|...Ma perché ho scelto di cucinarlo...?
+2892|N-Non posso farlo... C-Cucinare questo qui...
+2893|Qui conviene lasciar perdere.
+2894|Io passo.
+2895|Kuuu ku ku ku~ Allora vediamo un po' che farne...
+2896|MIAOOORRR!!
+2897|Aaah, sconfitto~
+2898|Che tipo. Non sa stare allo scherzo.
+2899|Conviene lasciarlo in pace.
+2900|Però è proprio carino.
+2901|Per quale motivo ho mai scelto di cucinarlo...?
+2902|Non potrei mai fare una cosa simile.
+2903|C'è un gatto sotto il letto.
+2904|Chi l'avrebbe detto: rapire la principessa... Sarà stato il mago?
+2905|Pare che l'abbiano ritrovata, la principessa! Meno male!
+2906|Meno male! E allora un altro bicchierino!
+2907|Ehilà, eroi! Ho saputo che avete sconfitto il mago!
+2908|Forti! Ma come avete fatto?
+2909|Ehi, hai sentito? A rapire la principessa...
+2910|...è stato il mago, dicono. Perché? E che ne so io?
+2911|Quindi la principessa voleva sconfiggere il mago...
+2912|Che principessa! L'ha fatto pensando a noi...
+2913|Sob...! Oste! Un altro giro!
+2914|Eccolo!
+2915|Ehilà, eroi! Che si dice oggi?
+2916|Mmh... Quel mago non impara mai. Quante volte vuole attaccarci?!
+2917|E poi rapire la principessa! Che infame!!
+2918|La principessa sta bene, d'accordo, ma quel mago...
+2919|...se torna gli faccio una bella predica!
+2920|Mh? E voi sareste gli eroi? Non dite sciocchezze!
+2921|Uff... Che vita! Prima il mago, poi i mostri...
+2922|Ma perché ci attaccano?! Aaah... Beviamoci su, va'...
+2923|Uiii~... Eroi? Mai sentiti. Hic...
+2924|Scusa, mi lasci da solo? Voglio bere in pace.
+2925|Chissà che cosa cerca quel mago nel nostro regno...
+2926|Hanno trovato la principessa, che sollievo!
+2927|Un brindisi agli eroi che ci hanno salvati!!
+2928|E pure quel mago, sarebbe ora che la piantasse!
+2929|Ehilà, eroi! Visti da vicino siete proprio belli...
+2930|...Anzi no, era solo un'impressione! Ah ah ah!
+2931|Sono l'unica cameriera qui. È dura, sapete...
+2932|Almeno un'altra potrebbero pure assumerla...
+2933|Benvenuti! Divertitevi, eh!
+2934|Già che siete qui, restate pure!
+2935|Allora, ti piace casa mia? È grande, eh? È magnifica, eh?
+2936|Un poveraccio come te nemmeno in tutta la vita...
+2937|...potrebbe farsi una casa così! Ah ah ah ah ah ah ah!
+2938|Io metto da parte i soldini! Sono brava, vero? Vero?
+2939|Li ho dati alla mamma. Chissà quanti ne ho messi via?
+2940|Eh? Vai tu a chiederle quanti soldini ho?!
+2941|Grazie! E allora, quanti sono?
+2942|Eh? Li ha spesi? Mamma cattivaaa!!
+2943|Uaaah...! La mamma mi ha sgridata...!
+2944|"A furia di dire soldi, soldi, diventi come papà", ha detto...
+2945|Come papà no! Non voglio! Basta dire soldi, soldi!
+2946|Quelli che volevo mettere da parte li regalo a te, signore.
+2947|Così sarai felice, signore!
+2948|Ottenuti 876 Gold!
+2949|Oh? Sono meno del previsto. Pensavo di averne di più...
+2950|Però la mamma dice che è difficile metterli da parte. Sarà così!
+2951|Ne metterò via ancora tantissimi!
+2952|Signore, sei diventato felice?
+2953|Continuerò a mettere via tantissimi soldini!
+2954|Ehi, ehi! Guarda la mia spada! C'è una gemma! Bella, eh?
+2955|Oh, sì, dimmi? Eh? I risparmi della bambina...?
+2956|Ne ho spesi un po', quindi sono 1302 Gold.
+2957|Eh? In che cosa? È un segreto! E non dirlo a lei, eh?
+2958|Ricchi o poveri, che differenza fa quando si sta tra persone...?
+2959|Perché mio marito divide sempre la gente in ricchi e poveri...?
+2960|Ho paura che sia un cattivo esempio per i bambini...
+2961|Hanno rapito la principessa... Spero che stia bene.
+2962|Per fortuna la principessa e il signor Rain stanno bene!
+2963|Oh, signor eroe, buongiorno!
+2964|Mmh... Se avessi qualche anno di meno, andrei io a salvarla...
+2965|Mi tocca lasciar fare all'Ordine dei cavalieri...
+2966|Bravo Rain! Non per niente è il numero uno dell'Ordine!
+2967|Con la principessa e Rain, il regno è in buone mani.
+2968|Miaoo!
+2969|Hanno rapito la principessa... Allora vado anch'io a salvarla...!
+2970|...No, meglio di no, eh...?
+2971|Aaah, la principessa è tornata sana e salva, meno male!
+2972|Allooora, che si fa per cena stasera?
+2973|Ehi, senti un po', hai saputo?
+2974|Dicono che ci sia un eroe che ha salvato il nostro regno!
+2975|Chissà chi è? ...Ma adesso pensiamo alla cena!
+2976|Evviva! Siamo di nuovo in superficie!
+2977|Finalmente si rivede il sole! Sono a pezzi...
+2978|In effetti è ora di fare rifornimento.
+2979|Lo immaginavo e ho controllato: a nord c'è una città.
+2980|Ancora a piedi?! Uffaaa! Che barba!
+2981|Ancora un piccolo sforzo, sergente! Forza!
+2982|Ma quando si arriva? Non faccio più neanche un passo...
+2983|Anch'io sono stanco morto...
+2984|AH! Mollare per così poco! È perché salti sempre l'addestramento...
+2985|...e pensi solo a giocare! E poi, quando serve davvero...!
+2986|Le prediche non le voglio sentire... Oggi le mie orecchie sono chiuse...
+2987|Oh, zietto! C'è qualche problema?
+2988|Gero! Un'altra sosia di Moa!
+2989|Abbiamo camminato troppo e non arriveremo mai alla città.
+2990|Allora perché non venite nella mia tenda a mangiare e a riposare?
+2991|...cioè, tipo, vitto e alloggio?
+2992|Gero! Ci salvi la vita! Accettiamo subito!
+2993|Vivo da nomade viaggiando in questa zona. Mi chiamo Moanne.
+2994|Moanne, eh? Piacere di conoscerti!
+2995|PERICOLO/VIETATO L'ACCESSO SENZA PERMESSO!!
+2996|"Per la maledizione del Re Demone i fulmini qui non cessano mai."
+2997|"Quando la saetta corre, colpirà colui che si muove."
+2998|È il Monte del Tuono. Più avanti i fulmini hanno già ucciso.
+2999|Nessuno può sal... Signor Rain!? Che succede?
+3000|Devo passare per cercare la principessa Summer.
+3001|Questi sono i miei attendenti. Non c'è da preoccuparsi.
+3002|Ma più avanti, con quei fulmini...
+3003|Lo so bene. Su, lasciaci passare.
+3004|Sissignore! Agli ordini!
+3005|Nessuno può salire. Mi dispiace, ma dovete tornare indietro.
+3006|Signor Rain, stia attento!
+3007|Oh, siete voi. Prego, passate pure.
+3008|Gerooo... Che caldo...
+3009|La principessa Summer sta più avanti?
+3010|Può darsi. Ma prima cerchiamo notizie a Balorda Town.
+3011|Balorda Town è vicinissima al Monte del Tuono. Andiamo.
+3012|Prima cerchiamo notizie sulla principessa a Balorda Town.
+3013|Il sole che picchia! La sabbia al vento! Un caldo spietato assale il plotone!!
+3014|Gerooo... Che caldo...
+3015|TAMA!?
+3016|Mi è entrata la sabbia in bocca...
+3017|Il Monte del Sole è oltre questo punto...?
+3018|No... Il Monte del Sole è a sud-est di Balorda Town.
+3019|Adesso la priorità è l'uovo dell'Uccello Sacro.
+3020|Non c'è tempo da perdere. Andiamo.
+3021|Il Monte del Sole è a sud-est di Balorda Town.
+3022|Adesso dobbiamo prendere l'uovo dell'Uccello Sacro sul Monte del Sole.
+3023|Ehi, ma che roba è questa?!
+3024|Va bene la tempesta di sabbia, ma questa è esagerata!
+3025|Non si vede a un palmo dal naso! Che facciamo?
+3026|Invece di perderci, è meglio aspettare che si plachi.
+3027|No, aspettare non serve. Questa non è una tempesta qualsiasi.
+3028|La sta creando qualcuno, artificialmente, con qualche potere.
+3029|È opera del mago della Torre?!
+3030|Mi sa di sì. Non vuole che qualcuno si avvicini.
+3031|Una tempesta che non si placa... Siamo in un vicolo cieco.
+3032|Questo verso...
+3033|GERO!! Non sarà mica venuto a vendicarsi?!
+3034|Se ci attacca adesso siamo spacciati!
+3035|Tu... Ho capito! Ci ringrazi perché non abbiamo preso l'uovo...
+3036|Keroro, dice che ci porta lui dall'altra parte del deserto!
+3037|Davvero?! Che bella notizia!
+3038|Dice di salire! Su, saltiamo tutti in groppa!
+3039|Andare alla Torre del Mago?
+3040|Chi fa del bene riceve del bene.
+3041|La gentilezza fatta agli altri fa il giro e prima o poi torna indietro.
+3042|Il mago è sconfitto e la tempesta di sabbia è finita!
+3043|Oh...? Quel verso...
+3044|Gero! L'Uccello Sacro è venuto a prenderci!
+3045|Allora ci salutiamo qui. Ecco la spada leggendaria, come promesso.
+3046|Ora i tre equipaggiamenti leggendari ci sono tutti!
+3047|Ci salutiamo qui? Ma non possiamo lasciarvi soli in un posto simile...
+3048|Allora saliamo tutti insieme sull'uccello!
+3049|E poi facciamo una deviazione per Royal City...
+3050|No, non possiamo darvi altro disturbo.
+3051|E poi, senza la tempesta, attraversare il deserto è uno scherzo.
+3052|Sì. Voi continuate il vostro viaggio.
+3053|Grazie a tutti! A dire il vero avevo un po' paura...
+3054|Avevo messo su i volontari, ma non sapevo se ce l'avremmo fatta...
+3055|Sono stata felice che foste con me... Grazie.
+3056|Principessa Summer...
+3057|Su! Basta malinconie!
+3058|Se avete qualche problema, venite a trovarmi quando volete!
+3059|Vi accoglierò come gli eroi che hanno salvato il mio regno!
+3060|Eroi?! Ci veniamo di sicuro! Di sicuro!
+3061|Statemi bene, tutti!
+3062|Summer! Rain! È stato un vero piacere conoscervi!
+3063|Io non vi dimenticherò mai!
+3064|Se ne sono andati... Per un po' saremo soli noi due.
+3065|Eh.........
+3066|Scortare la principessa giorno e notte: un sogno per un cavaliere, no?
+3067|Allora proteggimi bene, eh? Su, andiamo!
+3068|Sì! Come desidera!
+3069|Se battiamo il Re Demone, si torna finalmente a casa!
+3070|Ehi, dove credete di andare?! Il mago è qui dentro!
+3071|Dove andate?! Volete scappare e lasciare qui la principessa?!
+3072|Io sono Giroro, soldato senza paura.
+3073|Parola d'ordine: giro giro giro.
+3074|Numero fortunato: 723.
+3075|Fermo! Dove credi di andare? E Summer la lasci qui?
+3076|Da qui non si torna più indietro. Siete pronti?
+3077|Certo!
+3078|Allora andiamo!
+3079|KYAH!!
+3080|KYAAAAAH!!
+3081|PRINCIPESSA!? PRINCIPESSAAA!!
+3082|PRINCIPESSAAA!! Sta bene?! Principessa!?
+3083|EHIII, MI SENTITEEE?! IO STO BENEEE!!
+3084|IN FONDO VEDO UNA LUCEEE! PROVO AD ANDARE DI LAAA!
+3085|Ma è pericoloso, principessa!
+3086|NON MI SONO FATTA NIENTEEE! HO DETTO CHE STO BENEEE!
+3087|ALLORA CI SEPARIAMO PER UN PO'! VA BENEEE?!
+3088|Principessa! Aspetti! Principessa!?
+3089|Pare che sia andata. Pazienza, muoviamoci anche noi.
+3090|Aaah! Meno male! Qualcuno!
+3091|Uff... Incontrare gente qui dentro... Che fortuna sfacciata!
+3092|Io? Io sono venuto a sconfiggere il mago, ma ho paura...
+3093|Guardate, tremo tutto! Non riesco più ad andare avanti.
+3094|E voi che ci fate in un posto simile...?
+3095|Eh? Volete sconfiggere il mago? Accidenti... Io non ce la farei...
+3096|Ecco!
+3097|Sentite, volete comprare gli oggetti che mi sono portato?
+3098|Mi sa che servono più a voi che a me.
+3099|Volete dare un'occhiata?
+3100|Dopo lo scontro con falsa Summer.
+3101|Il cerchio magico non reagisce in alcun modo.
+3102|Gero...? Non succede niente.
+3103|Come mai...!?
+3104|Dororooo~ Mettiti un po' lì sopra!
+3105|Va bene così?
+3106|Che cattivo, Kerorooo!!
+3107|Fiuuu... C'è mancato poco...
+3108|Capo, mi sa che questo è rotto.
+3109|Ah, ecco perché avevo un brutto presentimento.
+3110|Che cattivo, Keroro...
+3111|Allora proseguiamo!
+3112|GEROOOO!!
+3113|C-Certe cose... dille... un po'... prima...
+3114|Kuuu ku ku ku~
+3115|Beh, almeno adesso abbiamo la prova che è rotto.
+3116|La prossima volta stai più attento. Ku ku ku~
+3117|Quella è... la principessa Summer!
+3118|Principessa! Sta bene?!
+3119|Kiiih ih ih...
+3120|COSA...?! È UNA COPIA!?
+3121|Ugh...!! Come ho potuto cascarci...
+3122|Eh eeeh~ Cascare in un trucchetto così sempliceee! Che tonti!
+3123|Così arriverete mai dalla grande Mimicryyy? Chissà!
+3124|Vi aspetto all'ultimo piano, ma mi sa che non ci arrivate~ Ciaociao!
+3125|Rain! Stai bene?!
+3126|A-Ah... Sì... Ma... dietro...
+3127|GYAWAWAWAWAH!!
+3128|...Uffa! Una ragnatela mi ha ridotto i capelli un disastro!
+3129|Oh, siete arrivati prima di quanto pensassi!

@@ -1,0 +1,79 @@
+0|Ball|Ha una sola arma, il cannone sulla testa, e due bracci da lavoro.
+1|Ball [08]|Ball arancione con cannone doppio da 180 mm. Una volta ha battuto persino uno Zaku.
+2|Ball [SM]|Fa parte della flotta di pattuglia di Luna II. La bocca enorme dipinta fa paura.
+3|Zaku I|Il primo MS prodotto in serie. Detto anche "vecchio Zaku".
+4|Zaku Cannon|Variante dello Zaku II con un cannone antiaereo sulla spalla destra.
+5|Zaku II F|MS di serie di Zeon, usato nello spazio. La F viene dalla sigla del modello.
+6|Zaku II J|Il tipo F adattato alla terraferma. Detto anche tipo da terra.
+7|Zaku II F2|Zaku riprogettato per combattere contro altri MS. Detto anche tardo modello.
+8|Zaku I di Ral|Zaku I blu personale di Ramba Ral, detto il Gigante Blu.
+9|GM|MS di serie della Federazione: la versione economica del Gundam.
+10|Zaku Matsunaga|Zaku II bianco personale di Shin Matsunaga, detto il Lupo Bianco.
+11|Zaku II Neri|Zaku II neri di Gaia, Ortega e Mash, le Tre Stelle Nere.
+12|Zaku di Ridden|Zaku II cremisi personale di Johnny Ridden, il Fulmine Cremisi.
+13|Guntank|Il primo MS riuscito alla Federazione. Si muove sui cingoli.
+14|Gouf|MS famoso per la frase "Questo non è uno Zaku, ragazzo!".
+15|Zaku di Char|Zaku II rosso personale di Char Aznable, detto la Cometa Rossa.
+16|GM da Terra|Prodotto prima del GM normale. Funziona solo sulla terraferma.
+17|GM Sniper|Soprannome del GM da terra con un grosso fucile laser a lunga gittata.
+18|Dom|MS famoso per l'Attacco Jet Stream. Si muove fluttuando sul terreno.
+19|Rick Dom|Il Dom, nato per la terraferma, adattato allo spazio.
+20|Rick Dom Char|Rick Dom rosso personale di Char Aznable, detto la Cometa Rossa.
+21|Acguy|MS anfibio. I suoi artigli allungabili sono potentissimi.
+22|Gogg|MS anfibio che si difende dalle mine con una sostanza gelatinosa.
+23|GM Kai [S]|GM Kai delle forze spaziali, dipinto di rosso e bianco.
+24|G-Fighter|Mezzo di supporto che trasporta il Gundam al suo interno. Nei film non c'è.
+25|GM Kai|GM Kai delle forze di terra, dipinto di crema e blu.
+26|GM Custom|GM potenziato per gli assi: più forte in combattimento.
+27|Guncannon|MS di supporto a media distanza. Corazza così spessa che non gli serve lo scudo.
+28|Gouf Custom|Gouf rivisto e corretto nei suoi difetti. Detto anche Gouf B3.
+29|Z'Gok|Il principale MS anfibio di Zeon. Si riconosce dagli artigli.
+30|Z'Gok di Char|Z'Gok rosso personale di Char Aznable, detto la Cometa Rossa.
+31|Gelgoog|MS di serie di Zeon, il primo della sua parte con un fucile laser.
+32|Gyan|MS esperto nel corpo a corpo. Ricorda un'armatura occidentale.
+33|Gelgoog di Gato|Gelgoog blu personale di Anavel Gato, l'Incubo di Solomon.
+34|Gelgoog di Char|Gelgoog rosso personale di Char Aznable, detto la Cometa Rossa.
+35|Gelgoog Cannon|Gelgoog con un cannone laser nello zaino. Detto anche tipo C.
+36|Gundam da Terra|MS di preserie forte quasi come il Gundam, ma inutilizzabile nello spazio.
+37|Gundam Ez8|Gundam da terra di Shiro Amada, profondamente modificato.
+38|GM Quel|MS di serie dei Titans, sviluppato dal GM Custom.
+39|Kampfer|MS blu di Zeon, con un'arma speciale: la catena di mine.
+40|Hizack|Zaku II migliorato con le tecnologie di Federazione e Zeon insieme.
+41|Nemo|MS di serie dell'AEUG. Si distinse nella guerra di Gryps.
+42|Gundam|L'MS bianco di Amuro Ray. I nemici, temendolo, lo chiamavano "quello bianco".
+43|Zeong|MS di Zeon per Newtype. Senza gambe, completo all'80%, affrontò il Gundam.
+44|Gundam Casval|Il Gundam rosso di Casval Rem Deikun. Appare solo nei videogiochi.
+45|Gundam G-3|Gundam reso più potente dal rivestimento magnetico.
+46|Gundam NT-1|Gundam creato apposta per i Newtype. Detto anche Alex.
+47|Gundam GP04|Gundam bianco e blu armato del potente Mega Beam Launcher.
+48|Gundam GP05|Gundam bianco e rosso armato di una mitragliatrice gigante.
+49|Zephyranthes|MS nato dal Gundam per spingerne al limite le prestazioni.
+50|Physalis|L'MS dall'attacco più potente, costruito attorno a una testata tattica.
+51|Full Burnern|Il prototipo 1 modificato per combattere nello spazio.
+52|Stamen|Gundam per lo spazio: unito all'Orchis diventa fortissimo.
+53|Rick Dias|MS nero ben corazzato, il primo prodotto in serie dall'AEUG.
+54|Rick Dias [Q]|Il Rick Dias rosso di Quattro Bajeena. No, non va tre volte più veloce.
+55|Perfect Gundam|Gundam super armato costruito da Kyoshiro nel manga "Plamo-Kyoshiro".
+56|Perfect Zeong|Zeong con le gambe costruito da Sakky Takeda nel manga "Plamo-Kyoshiro".
+57|Mk-II|L'Mk-II rubato dall'AEUG e ridipinto di bianco. Va esattamente come prima.
+58|Mk-II [Titans]|Gundam nero sviluppato dai Titans con le tecnologie più recenti.
+59|Super Gundam|Unione tra G-Defenser e Mk-II, con un grosso fucile a lunga gittata.
+60|Hyaku Shiki|Potente MS dorato di Quattro Bajeena, agilissimo.
+61|Zeta Plus C1|Zeta Plus da atmosfera, riprogettato dalla Federazione per lo spazio.
+62|Zeta Plus [T]|MS bianco e arancione che si dice pilotato da Amuro Ray.
+63|Zeta Gundam 3|Zeta Gundam bianco a righe viola assegnato al Karaba.
+64|Zeta Gundam|Il Gundam di Kamille Bidan. Si trasforma nel velivolo Waverider.
+65|FAZZ|Versione di prova del FA-ZZ. Il cannone è finto e non si trasforma.
+66|Qubeley|MS per Newtype sviluppato da Axis. Attacca con una miriade di funnel.
+67|Qubeley Mk-II|Il Qubeley rosso di Ple Two. Per il resto è uguale all'originale.
+68|S Gundam|Erede diretto dello Zeta Gundam. Ha a bordo un'intelligenza artificiale.
+69|Re-GZ|Nato per produrre in serie lo Zeta Gundam. Non può trasformarsi.
+70|ZZ Gundam|Gundam formato da tre velivoli, con un enorme cannone sulla fronte.
+71|Ex-S Gundam|L'S Gundam potenziato. Nome completo: Extraordinary Superior Gundam.
+72|FA-ZZ Gundam|Lo ZZ con una corazza più spessa e armi ancora più potenti.
+73|Gundam F91|Gundam piccolo e potentissimo. Senza limiti lascia dietro di sé immagini solide.
+74|Crossbone X1|MS dei pirati. Si riconosce dai propulsori a ossa incrociate e dal teschio.
+75|Turn A Gundam|L'MS che sembra avere i baffi bianchi. Detto anche White Doll.
+76|Sazabi|MS che riunisce tutta la tecnologia di Zeon.
+77|Nu Gundam|Ha i fin funnel, ali per attacco e difesa. Non è mica lì per bellezza!
+78|Hi-Nu Gundam|Viene dal romanzo, e poi divenne un modellino. Molto più forte del Nu Gundam.

@@ -1,0 +1,147 @@
+0|Keroro 1|Serie 1/La posa classica che non delude mai!
+1|Keroro 2|Serie 1/Sempre in prima linea:/è proprio un capitano!
+2|Tamama 1|Serie 1/Una posa carina che stende tutti
+3|Tamama 2|Serie 1/Non farti ingannare dal faccino!
+4|Giroro 1|Serie 1/Un vero uomo parla con le spalle
+5|Giroro 2|Serie 1/Guardia perfetta:/la vittoria è sua
+6|Kururu 1|Serie 1/Antipatico quando vince/e pure quando perde
+7|Kururu 2|Serie 1/È lo stratega,/ma se serve combatte
+8|Dororo 1|Serie 1/Esperto: non abbassa la guardia/neanche dopo la vittoria
+9|Dororo 2|Serie 1/Ninja dal cuore gentile:/mai violenza senza motivo
+10|Keroro 3|Potere della Risonanza!/Gerogerogerogerogerogerogerogero/Gerogerogerogerogerogerogerogero
+11|Tamama 3|Potere della Risonanza!/Tamatamatamatamatamatamatamatama/Tamatamatamatamatamatamatamatama
+12|Giroro 3|Potere della Risonanza!/Girogirogirogirogirogirogirogiro/Girogirogirogirogirogirogirogiro
+13|Kururu 3|Potere della Risonanza!/Kurukurukurukurukurukurukurukuru/Kurukurukurukurukurukurukurukuru
+14|Dororo 3|Potere della Risonanza!/Dorodorodorodorodorodorodorodoro/Dorodorodorodorodorodorodorodoro
+15|Samurai Keroro 1|Serie 2/Con l'armatura si sente/un samurai che vale per mille
+16|Samurai Keroro 2|Serie 2/Misura la distanza/e chiude in un colpo solo!
+17|Ashigaru Tama 1|Serie 2/Anche un ashigaru sa farsi valere!
+18|Ashigaru Tama 2|Serie 2/Fuori è adorabile,/dentro brucia di ardore
+19|Ronin Giroro 1|Serie 2/Anche da samurai/preferisce le armi da fuoco
+20|Ronin Giroro 2|Serie 2/Una cannonata/e i nemici spariscono!
+21|Dott. Kururu 1|Serie 2/Finge di essere disarmato/per farti abbassare la guardia!
+22|Dott. Kururu 2|Serie 2/Cambia il vestito,/ma non i suoi principi
+23|Capo Dororo 1|Serie 2/Spazza via tutti con l'arte ninja!
+24|Capo Dororo 2|Serie 2/Si fa notare/più del solito
+25|Pirata Keroro 1|Serie 3/Il Re dei Pirati va all'arrembaggio!
+26|Pirata Keroro 2|Serie 3/Sarò io/il Re dei Pirati!
+27|Pirata Tamama 1|Serie 3/Con l'enorme ascia travolge tutti!
+28|Pirata Tamama 2|Serie 3/Si mette la maschera/ed è subito il Distruttore!
+29|Pirata Giroro 1|Serie 3/Mira spietata e precisa,/degna di un Re Cannoniere
+30|Pirata Giroro 2|Serie 3/Vestito di rosso, il Re Cannoniere/solca il grande mare
+31|Pirata Kururu 1|Serie 3/Aiuta i compagni/colpendo da lontano
+32|Pirata Kururu 2|Serie 3/Antipatico come sempre
+33|Pirata Dororo 1|Serie 3/Vola nel cielo e beffa i nemici:/è il Pirata dei Cieli
+34|Pirata Dororo 2|Serie 3/Accorre se i compagni sono nei guai:/che cuore gentile
+35|Eroe Keroro 1|Serie 4/Abbatte i nemici con immensa forza!
+36|Eroe Keroro 2|Serie 4/Con la spada in pugno/è proprio un eroe
+37|Lottat. Tamama 1|Serie 4/Un colpo pieno di ardore!
+38|Lottat. Tamama 2|Serie 4/In qualunque posa, nessun problema!
+39|Pesante Giroro 1|Serie 4/Annienta i nemici in un attimo,/come una cometa rossa
+40|Pesante Giroro 2|Serie 4/Con quella corazza pesante/è un vero carro armato
+41|Mago Kururu 1|Serie 4/Un colpo di magia/e si vince senza fatica!
+42|Mago Kururu 2|Serie 4/La prima linea la lascia agli altri!
+43|Assass. Dororo 1|Serie 4/L'arte ninja colpisce per prima!
+44|Assass. Dororo 2|Serie 4/Comunque si vesta,/resta sempre un ninja
+45|Oyuki|Identica a Koyuki, è una ragazza/gentile che ama il suo villaggio
+46|Momoel|Identica a Momoka,/è la principessa delle sirene
+47|Summer|Identica a Natsumi, è una/principessa piena di energia
+48|Sannojo|Identico a Saburo,/è un tipo che non si scompone mai
+49|Vinter|Identico a Fuyuki,/è un ragazzo curiosissimo
+50|Moa|Ragazza angol: per il suo zietto/distruggerebbe anche Pekopon
+51|Dio della Mont.|Sembra un bambino,/ma in realtà è un dio
+52|Cap. Frog|Capitano spavaldo, solca/il grande mare con la ciurma
+53|Rain|Cavaliere freddo e ardente:/combatte per la principessa
+54|Dig Dug|Un Pooka che insegue/sempre Dig Dug/Da "Dig Dug"
+55|Andor Genesis|Enorme fortezza volante: distruggi/il nucleo e fai un sacco di punti!/Da "Xevious"
+56|Mappy|Poliziotto pieno di senso/del dovere, recupera la refurtiva/Da "Mappy"
+57|Gilgamesh|In armatura d'oro, punta/alla cima della torre/Da "The Tower of Druaga"
+58|Ki|Sacerdotessa di Ishtar,/trasformata in pietra dal demone/Da "The Tower of Druaga"
+59|Kagekiyo|Risorto grazie alle offerte,/lotta contro i nemici/Da "Genpei Toma Den"
+60|Tarosuke|Monello birichino/in maniche e calzoni corti/Da "Yokai Dochuki"
+61|Wonder Momo|Eroina della giustizia/arrivata da un altro pianeta/Da "Wonder Momo"
+62|Bravoman|Eroe dalle braccia allungabili,/difende la pace della Terra/Da "Bravoman"
+63|Richard Miller|Abilissimo agente della VSSE,/organizzazione di spie/Da "Time Crisis"
+64|Susumu Hori|Ragazzo a un passo dal titolo/di "Mr. Driller"/Da "Mr. Driller"
+65|Don e Katsu|Fratelli gemelli/ospiti di casa Wada/Da "Taiko no Tatsujin"
+66|Principe|Alto 5 centimetri, fa rotolare/le palle per creare le stelle/Da "Katamari Damacy"
+67|Re del Cosmo|Mezzo brillo, ha distrutto/per sbaglio il cielo stellato/Da "Katamari Damacy"
+68|Valchiria|Figlia del dio,/venuta a salvare la Terra/Da "Legend of Valkyrie"
+69|Krino Sandra|Un padre in cerca/di una medicina leggendaria/Da "Sandra no Daiboken"
+70|Klonoa|Viaggiatore dei sogni,/comanda il vento con l'anello/Da "Klonoa"
+71|Guntz|Cacciatore di taglie errante, detto/"il Dio Dorato della Morte"/Da "Klonoa Heroes"
+72|Wagan|Eroe che ha riconquistato/Wagan Land al Dr. Devil/Da "Wagan Land"
+73|Runner|Corre fino al traguardo/tra trappole e ostacoli/Da "Metro-Cross"
+74|Clovis|Giovane in viaggio per salvare/la principessa rapita dal drago/Da "Dragon Buster"
+75|Barone Rosso|Eroe che ha salvato Birdland/per l'amore e la libertà/Da "Sky Kid"
+76|Haseo|Detto "il Terrore della Morte",/domina il potere di Skeith/Da ".hack//G.U."
+77|Pac-Man|Lo inseguono sempre,/ma ogni tanto insegue lui/Da "Pac-Man"
+78|Slime Tranquillo|Serie 1/È un mostro, ma così debole/che lo batte anche un contadino
+79|Bat Randagio|Serie 1/Pipistrello non notturno:/svolazza a tutte le ore
+80|Scorpione Ebbro|Serie 1/Attenti al pungiglione!/Pericolosissimo
+81|Fiocco di Neve|Serie 2/È neve? È altro? Chi lo sa./A toccarlo è freddo
+82|Spettro Bu-Bu|Serie 2/Non spaventa soltanto: lecca pure./Spettro di che cosa? Mistero
+83|Fata del Mare|Serie 5/Piccola e graziosa,/ma non fidarti troppo
+84|Serpe di Siepe|Serie 1/Sbuca dai cespugli./Con le rane non ha pietà
+85|Famiglio|Serie 3/Vorrebbe smettere/di prendere ordini, ma niente
+86|Coboldo Scavino|Serie 5/Pala e casco sono il marchio/di questo gran lavoratore
+87|Battiali|Serie 4/Uccello che becca:/occhio alla testa!
+88|Rovinaorti|Serie 3/Ti carica appena ti vede. Poi/devasta i campi e torna al monte
+89|Lupo|Serie 2/Morde in continuazione./No, non sta giocando
+90|Messo Montano|Serie 1/Orso enorme che protegge il monte./Può spuntare ovunque
+91|Mago della Torre|Serie 3/Sa fare le magie, ma non/i giochi di prestigio. Che tristezza
+92|Padrone di Casa|Serie 5/Il vero mostro è l'armatura:/chi la indossa è uscito
+93|Scheletro Abissi|Serie 4/Lancia le proprie ossa,/e non finiscono mai!
+94|Ninja Fallito|Serie 2/Tanti imparano l'arte, tanti no./Questi si sono persi. Nin nin!
+95|Lumaca Lenta|Serie 3/Molliccia e appiccicosa:/fa un po' schifo
+96|Paguro Corazza|Serie 2/Ha un guscio gigante sulle spalle./Qualcuno lo scambia per un granchio
+97|Rettile Mozzo|Serie 4/Non lascia mai la sua ascia:/è la sua compagna
+98|Rettile Marinaio|Serie 4/Non lascia mai la sua lancia:/è sua amica
+99|Ultimo Arrivato|Serie 2/Galoppino e tuttofare:/chissà perché, non fa mai carriera
+100|Fiore Ambulante|Serie 5/Voleva muoversi in libertà:/quel desiderio gli ha dato le gambe
+101|Sauro di Sabbia|Serie 3/Il teppista del deserto./È pur sempre un dinosauro
+102|Capobrigante|Serie 1/Un gigante in mutande che s'impegna./A volte lo prendono per maniaco
+103|Bambola Mimicry|Il golem di Mimicry:/potentissimo, pieno di funzioni
+104|Dragon Lord|Serie 5/Nobile e fiero:/anche i mostri lo rispettano
+105|Ghegheso Gigante|Serie 2/Quante zampe ha? Non si sa./È un calamaro, quindi 10?
+106|Uccello Sacro|Serie 3/Una creatura sacra/dall'aspetto divino
+107|Tiranno di Bosco|Serie 5/Mai sottovalutare le piante!/Nel bosco è il più forte
+108|Alea 1|Per le sorelle/combatte sul serio
+109|Alea 2|Serie 5/La maggiore delle tre:/adora le sorelline
+110|Ilinx 1|La sua frusta brucia. Sembra/severa, ma è buona
+111|Ilinx 2|Serie 5/La seconda delle tre:/tiene molto alle altre due
+112|Mimicry 1|È la più piccola,/ma di talento ne ha da vendere!/Guai a sottovalutarla
+113|Mimicry 2|Serie 5/La terza delle tre:/adora i pupazzi
+114|Le Tre Sorelle|Alea, Ilinx e Mimicry:/insieme non temono/niente e nessuno!
+115|Re Agon 1|Maestoso e solenne:/è il padrone di questo mondo
+116|Re Agon 2|Serie 4/L'unico Re Demone,/signore di questo mondo
+117|Re Gemumu 1|Davanti al suo immenso potere/i nemici si prostrano
+118|Re Gemumu 2|Che faccia avrà sotto la maschera?/Impossibile dirlo./Questo sì che è un Re Demone
+119|Gemumu Finale 1|Questo è il suo vero aspetto./Nessuno l'ha mai visto prima
+120|Gemumu Finale 2|Per il suo scopo/combatte con le proprie forze,/dando tutto
+121|Pausa|Serie 2/Recupera il 30% di PV e PM/Prendi fiato e poi forza!
+122|Tifo|Serie 4/Recupera il 50% di PV e PM/Non deludere i tifosi!
+123|Medicina|Serie 5/Recupera il 70% di PV e PM/E si ricomincia alla grande!
+124|Doppio Taglio|Serie 5/Raddoppia i danni al nemico,/ma ti fai male anche tu
+125|Tamama Impact|Serie 4/Danneggia il nemico/Se ti distrai, sono dolori!
+126|Kero Ball|Serie 5/Riduce il nemico in fin di vita/Quando usarla? Decidi tu!
+127|Onde Confuse|Serie 1/Confonde il nemico/Onde pericolose!
+128|Furbata|Serie 5/Risucchia i PV del nemico/e se li tiene
+129|Onde Strane|Serie 5/Il nemico non può agire/per un po'
+130|Veleno|Serie 1/Avvelena il nemico/Goccia a goccia si scava la roccia
+131|Nebbia Velenosa|Serie 4/Avvelena gravemente il nemico/Punge che è un piacere
+132|Blocca Oggetti|Serie 5/Il nemico non può/usare gli oggetti
+133|Attacco Giù|Serie 3/Abbassa l'Attacco del nemico/E la vittoria si avvicina!
+134|Spaccadifesa|Serie 3/Abbassa la Difesa del nemico/È il momento giusto!
+135|Bolle Frenanti|Serie 4/Abbassa la Velocità del nemico/E adesso tocca sempre a me!
+136|Tenebre|Serie 4/Il nemico fa meno colpi critici/I colpi dolorosi no, grazie!
+137|Riflesso|Rimanda indietro gli attacchi/per qualche volta
+138|Sangue Caldo|Serie 2/Aumenta l'Attacco/Fai vedere quanto vali!
+139|Muro di Ferro|Serie 2/Aumenta la Difesa/Così pari tutto!
+140|Occhio Acuto|Serie 3/Aumenta la Velocità/Gira intorno al nemico!
+141|Grinta|Serie 3/Aumenta i colpi critici/Fagli sentire un colpo doloroso!
+142|Antiveleno|Serie 1/Elimina il veleno/E passa la paura!
+143|Anticonfusione|Serie 1/Elimina la confusione/Rimettiti in sesto subito!
+144|Spezzariflesso|Elimina il riflesso/Via quello scudo seccante!/È il momento giusto!
+145|Sveglia!|Serie 5/Elimina le Onde Strane/Dormito bene?
+146|Azzeratutto|Serie 5/La forza del sapere cancella/ogni effetto sulle statistiche

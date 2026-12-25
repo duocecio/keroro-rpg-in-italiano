@@ -1,0 +1,59 @@
+0|Manzo|Carne di manzo per mille piatti. La più amata è quella tenera e marezzata.
+1|Pollo|Carne magra di pollo. In certe zone lo chiamano "kashiwa".
+2|Maiale|Carne ricca di vitamina B1, ottima contro la stanchezza.
+3|Tonno|Pesce rosso ricco di DHA ed EPA. Famoso quello pescato all'amo.
+4|Sgombro|Pesce ricco di DHA ed EPA. La stagione giusta cambia da zona a zona.
+5|Salmone|È rosa, ma conta come pesce bianco. Le sue uova salate sono una prelibatezza.
+6|Calamaro|Si mangia quasi tutto, tranne il becco. Le dieci zampe si chiamano "geso".
+7|Gambero|Vive in fiumi e mari. In giapponese si scrive in modi diversi secondo la taglia.
+8|Cavolo|Delicato e tenero, va bene ovunque. Come contorno, resta sempre nel piatto.
+9|Lattuga|Verdura simile al cavolo. Di solito si mangia cruda.
+10|Cetriolo|Si raccoglie acerbo. È acqua al 90 per cento e nutre pochino.
+11|Carota|Famosa per il carotene e la vitamina A. Fa subito pensare ai conigli.
+12|Cipolla|Data a una scimmia, la sbuccerà in eterno. Per cucinarla servono gli occhialoni.
+13|Fungo Shiitake|Fungo amato negli stufati. Secco, è ottimo per il brodo.
+14|Pomodoro|Tondo e rosso come il sole. Di solito si mangia crudo.
+15|Patata|Buona in mille piatti. Keroro va matto per quelle fritte.
+16|Patata Dolce|In certe zone è l'alimento base. Arrosto o al vapore diventa dolcissima.
+17|Cavolo Cinese|Simile al cavolo ma più lungo. D'inverno, con la brina, è ancora più dolce.
+18|Fragola|Spesso finisce nei dolci. È la preferita dei bambini.
+19|Banana|Economica, dolce, buona: la regina dei frutti. La buccia è indispensabile ai comici.
+20|Carambola|Tagliata di traverso ha la forma di una stella. Contiene keronina.
+21|Riso|Riso bianco soffice e fumante. Buono da solo e cucinato.
+22|Pane|Pane soffice e profumato. Buono da solo e col burro.
+23|Farina Gommosa|Farina bianca per udon e mochi. Va dosata bene l'acqua.
+24|Uovo|Uovo bianco e nutriente. Facile da cucinare, va bene dappertutto.
+25|Latte|Latte di mucca nutriente. Alla mensa scolastica non manca mai.
+26|Tofu|Tofu di soia e acqua di fonte, lucente come un gioiello. Ne parlano tutti.
+27|Alga Kombu|Alga di mare. Si secca per il brodo o si mangia sotto aceto.
+28|Alga Nori|Alga nera in fogli, ricca di fibre e vitamine. Peccato si attacchi ai denti.
+29|Miso|Condimento di soia fermentata. Ogni zona ha il suo sapore.
+30|Cacao|La base di cioccolata e cioccolato, ricco di polifenoli.
+31|Fagioli Azuki|Indispensabili per i dolci giapponesi. Si usano anche per giochi e strumenti.
+32|Alieno|Resta vivo anche da cotto. È carnivoro e prova ad azzannare chi ha vicino.
+33|Caramella Mostro|Strana caramella dolce e fresca. Va fortissimo in versione tenia gommosa.
+34|Caram. Mostro G|Caramella dolcissima che si scioglie in bocca. Più buona e più cara.
+35|Zanna Oscura|Zanna rosso scuro e appuntita. Se punge, si rischia la vita.
+36|Zanna Imperiale|Zanna dorata. Si dice che dia forza a chi ne è degno.
+37|Doctol|Serve per l'antidoto. È difficile da trattare: ci vuole la licenza.
+38|Destol|Antico rimedio di erbe, senza alcuna base scientifica.
+39|Pelle Serpente|Nel portafoglio porterebbe soldi. L'effetto non è confermato.
+40|Squama Proibita|Strana squama dalla luce pallida. Chi la tocca fa infuriare il mostro.
+41|Ala di Mostro|Pare che ti riporti in volo dove sei già stato. E invece non fa nulla.
+42|Piuma Pregiata|Piuma costosa per trapunte di lusso. Delicata e difficile da curare.
+43|Carne Cruda|Carne di mostro dal sapore forte. Va lavorata, o non si può mangiare.
+44|Carne Ben Cotta|Carne cotta a puntino. Qualcuno l'ha alzata al cielo gridando di gioia.
+45|Artiglio Mostro|Artiglio bianco e affilato. Lavorato, diventa un'arma o un gioiello.
+46|Artiglio Raro|Artiglio dall'aura misteriosa. Diventa un'arma o un gioiello di pregio.
+47|Liquido Viscido|Scivoloso e appiccicoso. Si scivola più che su una buccia di banana.
+48|Lozione Idratant|Lozione amata dalle signore. Pochi sanno con che cosa è fatta.
+49|Chela Granchio|Chele dal guscio duro. No, non è la mossa di un signore bassino.
+50|Guscio Duro|Serve a fare le armature. È duro, quindi difficile da lavorare.
+51|Fungo a Chiazze|Fungo rosso a chiazze bianche. Non fa crescere: fa venire i traumi.
+52|Miele Denso|Miele famoso per il gusto intenso e la dolcezza che dà dipendenza.
+53|Squama di Drago|Dicono che serva per le sintesi. E invece non fa nulla.
+54|Osso di Drago|Verrebbe voglia di farne un'arma, ma non serve a niente.
+55|Spezie Curry|Miscela di spezie per il curry, usata in tutte le case.
+56|Spezie Speciali|Miscela creata per una famiglia reale. Piace molto alle signore.
+57|Spezie Furenti|Miscela per chi cerca il piccante estremo, ma senza perdere il sapore.
+58|Spezie Kururu|Miscela segreta di Kururu. Nessuno sa che cosa ci sia dentro.

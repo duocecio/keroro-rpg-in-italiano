@@ -1,0 +1,25 @@
+0|Occhio Esperto|Permette di vedere le statistiche del nemico.
+1|Kuga|Salta in avanti in diagonale e colpisce.
+2|Tenchi|Sparisce e attacca piombando dal cielo.
+3|Tenku|Aumenta la propria Velocità.
+4|Reppu|Falcia il nemico a tutta velocità.
+5|Zekku|Abbassa la Velocità del nemico.
+6|Tsukikaze|Tre ampi fendenti di fila.
+7|Senpu|Salta e lancia in aria il nemico.
+8|Croce di Luce|Lancia shuriken di energia.
+9|Hayate|Grande scatto a zigzag, a forma di V.
+10|Soga|Attraversa il nemico in linea retta, tagliandolo.
+11|Batto|Fa cadere l'oggetto che il nemico porta con sé.
+12|Kodama|Fa spuntare piante che bloccano il nemico. [Samurai]
+13|Veleno Jiraiya|Un rospo gigante sputa nebbia velenosa. [Samurai]
+14|Lama dei Venti|Un tornado che taglia come mille lame. [Samurai]
+15|H-Fubaku|Lancia kunai che a volte paralizzano. [Pirata]
+16|J-Renzan|Lancia in aria e colpisce ancora al volo. [Pirata]
+17|K-Kirisame|Cura gli stati anomali di tutti. [Pirata]
+18|Tecnica Finta|Si sdoppia e attacca da destra e sinistra. [Cavaliere]
+19|Kagutsuchi|Fa esplodere tutto intorno a sé. [Cavaliere]
+20|Raiko|Il fulmine lancia in aria, poi altri colpi. [Cavaliere]
+21|Lampo di Leone|Un'aura a forma di leone scaraventa via il nemico.
+22|Wind Shoot|Magia: lancia tre lame di vento.
+23|Brave Storm|Magia: scaglia in avanti un vortice di vento.
+24|Zerojigen Zan|Super mossa: si fonde col buio e colpisce da ogni lato.

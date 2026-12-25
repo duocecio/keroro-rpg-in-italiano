@@ -1,0 +1,115 @@
+#Field/Script/Twn_00/Idx_00/Event.dat
+496|Lo spazio-tempo è distorto: di là non si può andare.
+761|Gero!? Non si entra in soggiorno!
+942|Ehi, Keroro! Non si apre nemmeno questa porta!
+1039|Qui neanche...
+1170|Nemmeno al piano di sopra si sale.
+1355|Si direbbe che un muro invisibile ci sbarri la via.
+1473|Che razza di storia è questa?!
+1604|Kuuu ku ku ku. Mettiti l'anima in pace, capo.
+1668|Gero!? E perché mai?
+1897|Il teletrasporto ha distorto lo spazio-tempo.
+1968|E cioè...?
+2129|In parole povere: di là non ci si va.
+2214|GEROOO!?
+2495|Neanche alla mia tenda? Trovare armi sarà un problema...
+2637|Ma di là ho i Gunpla che si stanno asciugando!!
+2711|Fai qualcosa, Kururu! Ti prego!
+2815|Impossibile.
+2972|E se quella porta si aprisse davvero...
+3180|...vagheresti in eterno tra le pieghe dello spazio-tempo.
+3268|Più che perdere tempo qui...
+3665|...ci conviene andare a cercare il modo di tornare nel nostro mondo.
+3867|R-Ricevuto! Plotone Keroro, si parte!
+#Field/Script/Twn_00/Idx_02/Event.dat
+2446|A casa ci siamo tornati... E adesso, Kururu?
+2715|Zietto! È terribile!
+2875|Gero? Una chiamata da Moa!
+3207|Casa Hinata è sotto attacco! E non sappiamo chi sia il nemico!
+3361|...cioè, tipo, emergenza?
+3586|Gero! Un attacco nemico?! Moa, tu stai bene?!
+3900|Moa sta benone! Ma una parte degli impianti è fuori uso.
+4120|Le serrande fino alla base si aprono solo a mano.
+4438|Gli interruttori aprono e chiudono a turno le serrande rosse e quelle blu.
+4728|Il nemico sta ancora attaccando. Stai attento, zietto!
+4870|Ricevuto!
+5145|Mi serve una cosa dal laboratorio. Intanto andiamo alla base.
+5461|Questa non è una porta, è solo un disegno!
+5577|Vuoi riposarti?
+5921|Fiuuu! Come nuovo!
+6110|...Ma figuriamoci se uno si riposa in un secondo! No?!
+6340|Ku ku ku~ Guarda bene, capo. I PV sono al massimo...
+6476|Oh! È proprio vero!
+6701|Premendo R esce lo stato rapido.
+6911|Se ti preoccupano i PV, guarda lì.
+7016|Però, che comodità!
+7119|È la prassi, no? Ku ku ku~
+7714|Sergente, adesso usciamo a dare un'occhiata a quel castello!
+7971|Zietto, alla base ci pensa Moa!
+8037|Vi darò tutto il mio appoggio!
+8143|...cioè, tipo, retroguardia?
+8294|Ooh, ricevuto! Moa, contiamo su di te!
+8506|Zietto, alla base ci pensa Moa!
+8620|...cioè, tipo, retroguardia?
+8773|Andare alla base del plotone?
+8987|A proposito, capo.
+9152|Quando hai pochi PV, fatti un sonnellino su quel letto.
+9322|Ti rimette in sesto i PV.
+9553|E poi, premendo R esce lo stato rapido.
+9775|Se ti preoccupano i PV, guarda lì.
+9888|Oh! Bravo Kururu! Ricevuto!
+10167|La mia collezione di Gunpla è sana e salva!
+10333|Aah... A furia di guardarli mi è venuta voglia di montarne uno...
+10411|Solo un pochino... che male c'è?
+10499|Ehi, Keroro! Cosa stai facendo in un momento simile?!
+10670|Eh? Giroro, non lo vedi? Monto un Gunpla.
+10792|Questo lo vedo da me!
+10971|Ti sto chiedendo che ti salta in testa di farlo durante un'emergenza!
+11161|Beh, sai, come dire... Concentrazione mentale? Un Gunpla e via...
+11315|GEROOO!?
+11472|Natsumi potrebbe essere in pericolo e tu, disgraziato...!
+11746|Abbiamo perso tempo! Muoviamoci!!
+12190|Gero? Siamo tornati?
+12309|Controlliamo subito!
+12393|No, non c'è tempo.
+12660|Già... Se non spegniamo l'apparecchio,/chissà cos'altro ci tira addosso.
+12919|Uh? Ma qui... Moa era nella base sotterranea...
+13045|Cioè, tipo, teletrasporto?
+13403|Tutti quelli giunti qui per via di quella ragazza li ho rispediti da voi.
+13624|Messer Gemumu! Lì è tutto pronto?!
+13834|Tutto pronto. Al vostro segnale, io ci sono.
+13941|Bene. Conto alla rovescia... via!
+14073|3...
+14150|2...
+14231|1...
+14298|ZERO!!
+14454|Grazie di cuore a tutti voi.
+14624|Io a voi non vi dimentico. Mai!
+14714|Ciaociao a tutti!
+14859|Sono felice che gli eroi foste voi... Grazie...
+15005|Addio, signor Gemumu!
+15193|Gero? È tutto come prima?
+15343|Controlliamo subito!
+15509|Sergente! Dov'eri finito?!
+15881|Gero!? Fuyuki! Quanto tempo!!
+16045|Quanto tempo? Ma se sei sparito da neanche un giorno!
+16179|Che tipo...
+16390|Gero? Eppure mi pare di essere stato via molto di più...
+16754|In mondi diversi il tempo scorre diversamente. Un classico, direi.
+16960|Ma allora, sergente, sei stato via?
+17118|Gerooo! Fuyuki, ho un sacco di cose da raccontarti!
+17256|Non vedo l'ora! Ah ah ah ah!
+17582|Vinter, Summer, Momoel, Oyuki, Sannojo... e Gemumu...
+17854|Mi sembra di aver fatto un lungo sogno...
+18020|O forse... è stato davvero tutto un sogno.
+18145|EHIII! STUPIDO...
+18263|AH! Quella voce!
+18596|E così mi hai lasciato a sistemare tutti quei mostri, eh...
+18728|Sistemare... i mostri? M-Ma allora...
+18854|GEROOO!! Allora non era un sogno!
+19253|Gemumu! Solo un momentino! Mi richiami di là, la scongiuro!
+19465|Aiuto! Gemumuuu!
+19658|Mah, ne sono successe tante, ma niente batte la pace di casa Hinata...
+19828|Pace un corno!
+20080|RANOCCHIO! Per punizione il bagno per una settimana! Anzi, due!
+20202|GEEEROOO!!

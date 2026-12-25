@@ -1,0 +1,139 @@
+2062|Partecipa Keroro, dunque. A quale Rango?
+2065|Partecipa Keroro, dunque. A quale Rango?
+2066|Partecipa Tamama, dunque. A quale Rango?
+2067|Partecipa Tamama, dunque. A quale Rango?
+2068|Partecipa Giroro, dunque. A quale Rango?
+2069|Partecipa Giroro, dunque. A quale Rango?
+2070|Partecipa Kururu, dunque. A quale Rango?
+2071|Partecipa Kururu, dunque. A quale Rango?
+2072|Partecipa Dororo, dunque. A quale Rango?
+2073|Partecipa Dororo, dunque. A quale Rango?
+2075|Confermate Keroro al Rango 1?
+2076|Confermate Keroro al Rango 2?
+2077|Confermate Keroro al Rango 3?
+2078|Confermate Keroro al Rango 4?
+2079|Confermate Keroro al Rango 5?
+2080|Confermate Keroro al Rango Extra?
+2081|Confermate Tamama al Rango 1?
+2082|Confermate Tamama al Rango 2?
+2083|Confermate Tamama al Rango 3?
+2084|Confermate Tamama al Rango 4?
+2085|Confermate Tamama al Rango 5?
+2086|Confermate Tamama al Rango Extra?
+2087|Confermate Giroro al Rango 1?
+2088|Confermate Giroro al Rango 2?
+2089|Confermate Giroro al Rango 3?
+2090|Confermate Giroro al Rango 4?
+2091|Confermate Giroro al Rango 5?
+2092|Confermate Giroro al Rango Extra?
+2093|Confermate Kururu al Rango 1?
+2094|Confermate Kururu al Rango 2?
+2095|Confermate Kururu al Rango 3?
+2096|Confermate Kururu al Rango 4?
+2097|Confermate Kururu al Rango 5?
+2098|Confermate Kururu al Rango Extra?
+2099|Confermate Dororo al Rango 1?
+2100|Confermate Dororo al Rango 2?
+2101|Confermate Dororo al Rango 3?
+2102|Confermate Dororo al Rango 4?
+2103|Confermate Dororo al Rango 5?
+2104|Confermate Dororo al Rango Extra?
+2199|Chi resterà in piedi, Keroro o lo sfidante?! Chi sarà?!
+2202|Sergente Keroro passa il primo turno! Ma la strada è ancora lunga!
+2204|Sergente Keroro passa il secondo turno! Ora si fa dura!
+2206|Oooh! Sergente Keroro passa il terzo turno!
+2208|Sergente Keroro passa il quarto!
+2212|Sergente Keroro conquista il Rango 1!
+2213|A Keroro va/<1>!
+2215|A Keroro vanno 2000 Gold!
+2216|Sergente Keroro conquista il Rango 2!
+2217|A Keroro vanno 5000 Gold!
+2218|Sergente Keroro conquista il Rango 3!
+2219|A Keroro vanno 8000 Gold!
+2220|Sergente Keroro conquista il Rango 4!
+2221|A Keroro vanno 12000 Gold!
+2222|Sergente Keroro conquista il Rango 5!
+2223|A Keroro vanno 20000 Gold!
+2224|Sergente Keroro conquista il Rango Extra!
+2225|A Keroro vanno/3 <1>!
+2226|A Keroro vanno 50000 Gold!
+2227|SOLDATO TAMAMA!!
+2228|Chi resterà in piedi, Tamama o lo sfidante?! Chi sarà?!
+2229|Soldato Tamama passa il primo turno! Ma la strada è ancora lunga!
+2230|Soldato Tamama passa il secondo turno! Ora si fa dura!
+2231|Oooh! Soldato Tamama passa il terzo turno!
+2232|Soldato Tamama passa il quarto!
+2233|Soldato Tamama conquista il Rango 1!
+2234|A Tamama va/<1>!
+2235|A Tamama vanno 2000 Gold!
+2236|Soldato Tamama conquista il Rango 2!
+2237|A Tamama vanno 5000 Gold!
+2238|Soldato Tamama conquista il Rango 3!
+2239|A Tamama vanno 8000 Gold!
+2240|Soldato Tamama conquista il Rango 4!
+2241|A Tamama vanno 12000 Gold!
+2242|Soldato Tamama conquista il Rango 5!
+2243|A Tamama vanno 20000 Gold!
+2244|Soldato Tamama conquista il Rango Extra!
+2245|A Tamama vanno/3 <1>!
+2246|A Tamama vanno 50000 Gold!
+2247|CAPORALE GIRORO!!
+2248|Chi resterà in piedi, Giroro o lo sfidante?! Chi sarà?!
+2249|Caporale Giroro passa il primo turno! Ma la strada è ancora lunga!
+2250|Caporale Giroro passa il secondo turno! Ora si fa dura!
+2251|Oooh! Caporale Giroro passa il terzo turno!
+2252|Caporale Giroro passa il quarto!
+2253|Caporale Giroro conquista il Rango 1!
+2254|A Giroro va/<1>!
+2255|A Giroro vanno 2000 Gold!
+2256|Caporale Giroro conquista il Rango 2!
+2257|A Giroro vanno 5000 Gold!
+2258|Caporale Giroro conquista il Rango 3!
+2259|A Giroro vanno 8000 Gold!
+2260|Caporale Giroro conquista il Rango 4!
+2261|A Giroro vanno 12000 Gold!
+2262|Caporale Giroro conquista il Rango 5!
+2263|A Giroro vanno 20000 Gold!
+2264|Caporale Giroro conquista il Rango Extra!
+2265|A Giroro vanno/3 <1>!
+2266|A Giroro vanno 50000 Gold!
+2267|MARESCIALLO KURURU!!
+2268|Chi resterà in piedi, Kururu o lo sfidante?! Chi sarà?!
+2269|Maresciallo Kururu passa il primo turno! Ma la strada è ancora lunga!
+2270|Maresciallo Kururu passa il secondo turno! Ora si fa dura!
+2271|Oooh! Maresciallo Kururu passa il terzo turno!
+2272|Maresciallo Kururu passa il quarto!
+2273|Maresciallo Kururu conquista il Rango 1!
+2274|A Kururu va/<1>!
+2275|A Kururu vanno 2000 Gold!
+2276|Maresciallo Kururu conquista il Rango 2!
+2277|A Kururu vanno 5000 Gold!
+2278|Maresciallo Kururu conquista il Rango 3!
+2279|A Kururu vanno 8000 Gold!
+2280|Maresciallo Kururu conquista il Rango 4!
+2281|A Kururu vanno 12000 Gold!
+2282|Maresciallo Kururu conquista il Rango 5!
+2283|A Kururu vanno 20000 Gold!
+2284|Maresciallo Kururu conquista il Rango Extra!
+2285|A Kururu vanno/3 <1>!
+2286|A Kururu vanno 50000 Gold!
+2287|APPUNTATO DORORO!!
+2288|Chi resterà in piedi, Dororo o lo sfidante?! Chi sarà?!
+2289|Appuntato Dororo passa il primo turno! Ma la strada è ancora lunga!
+2290|Appuntato Dororo passa il secondo turno! Ora si fa dura!
+2291|Oooh! Appuntato Dororo passa il terzo turno!
+2292|Appuntato Dororo passa il quarto!
+2293|Appuntato Dororo conquista il Rango 1!
+2294|A Dororo va/<1>!
+2295|A Dororo vanno 2000 Gold!
+2296|Appuntato Dororo conquista il Rango 2!
+2297|A Dororo vanno 5000 Gold!
+2298|Appuntato Dororo conquista il Rango 3!
+2299|A Dororo vanno 8000 Gold!
+2300|Appuntato Dororo conquista il Rango 4!
+2301|A Dororo vanno 12000 Gold!
+2302|Appuntato Dororo conquista il Rango 5!
+2303|A Dororo vanno 20000 Gold!
+2304|Appuntato Dororo conquista il Rango Extra!
+2305|A Dororo vanno/3 <1>!
+2306|A Dororo vanno 50000 Gold!

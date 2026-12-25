@@ -1,0 +1,480 @@
+4470|Oh, a guardare bene... non hai le KeroCa!
+4471|Allora non si può giocare... Cercherò qualcun altro.
+4472|Certo che ultimamente la schiena mi dà dei problemi...
+4473|Ah... Ahiahiahi...
+4474|Ahiahi... Ho perso io, eh...?
+4475|Però ho ammazzato un po' il tempo. Grazie!
+4476|Oh, ho perso io, eh?
+4477|Oh, ma guarda, ho vinto! Ho ammazzato un po' il tempo. Grazie!
+4478|Ahi...! Uffa, alla mia età non dovrei scatenarmi così...
+4479|B-Benvenuti... Sono 100 Gold... Ch-Che prurito...!
+4480|Riposato be... ne...? Uh!
+4481|Pare che i soldi non bastino... Uh... I... I piedi... Che prurito...!
+4482|Capisco. Ciao! Gnnn...! Il p-piede d'atleta... Che prurito...!
+4483|Benvenuti! Sono 100 Gold a notte.
+4484|Ehi, allora? Vi siete riposati? Fate attenzione!
+4485|Ahi... Pare che i soldi non bastino. Tornate un'altra volta!
+4486|Capisco. Allora tornate!
+4487|Uff... Con queste spalle a pezzi, che strazio...
+4488|Aaah... Benvenuti... Mettetevi comodi...
+4489|Oh? Il piccolo Vinter? Quanto tempo!
+4490|Il solito, vero?
+4491|GERO!? Il solito?!
+4492|Vinter non è come Fuyuki... Ha un'aria così adulta...
+4493|No, oggi niente. Sono solo di passaggio!
+4494|E poi, sergente, adulto io? Ma no, figurati!
+4495|Infatti! Il piccolo Vinter quando viene qui...
+4496|...beve solo l'aranciata!
+4497|S-Signora!
+4498|Ah ah, e che male c'è? Allora, che si dice oggi?
+4499|Ecco, vede......
+4500|Una maledizione, eh...? Al giorno d'oggi esistono ancora...?
+4501|Piuttosto, c'è qualche posto dov'è successo qualcosa di strano?
+4502|Mmh... Qualcosa di strano no, ma un posto sempre strano ce l'ho.
+4503|Eh? Dove?!
+4504|Ma sì, la villa dei fantasmi!
+4505|Non sarà quella che sta poco lontano da qui...?
+4506|Quella! È vecchia e pericolosa, l'ho detto mille volte...
+4507|...ma voi bambini volete sempre andarci!
+4508|A proposito, dicono che ultimamente chi ci va si fa sempre male.
+4509|E dire che è ancora poco! Quella volta che non tornavi più...
+4510|...ti cercò tutta la città!
+4511|Dicevano che ti avevano rapito gli spiriti! Che trambusto!
+4512|Q-Quella storia non c'entra!
+4513|La villa dei fantasmi! Grazie, signora!
+4514|Figurati! Se ti serve altro, torna pure!
+4515|Chissà com'è? Di colpo le spalle non mi fanno più male...
+4516|Ah, benvenuti! Mettetevi comodi!
+4517|Benvenuti! Mettetevi comodi!
+4518|Mal di schiena e di spalle... Ormai sarò vecchia anch'io...
+4519|E dire che mi credevo ancora in piena forma...
+4520|A quelli della città sono passati insonnia e piede d'atleta...
+4521|Perché solo a me non passa il male a schiena e spalle?
+4522|Trovati i risparmi segreti!
+4523|Ah...!
+4524|E allora?
+4525|N-No! Niente! Ragazzi, avete un momento?
+4526|Dei risparmi segreti... E per cinque anni non mi hai detto nulla!
+4527|Ho fatto male a non dirtelo, ma n-non era con cattive intenzioni!
+4528|Lo so. Anzi, io lo sapevo e sono stata zitta: ho sbagliato pure io.
+4529|Eh? Te n'eri accorta?
+4530|Ma certo! Ti conosco. Certe cose le capisco al volo!
+4531|Li hai messi da parte con fatica. Spendili per te!
+4532|Cara... Grazie!
+4533|E grazie a voi per avermelo detto!
+4534|Se vi va, prendete questi. Ne ho comprati un po' troppi...
+4535|Sono solo avanzi, eh!
+4536|Che c'è? Uff... Che fiacca... Non ho voglia nemmeno di cucinare...
+4537|Che si fa per cena stasera...? Che dilemma...
+4538|Mio marito è proprio negato a nascondere le cose!
+4539|E-Ehi... Mi fa male il collo e non riesco a muoverlo...
+4540|Avrò dormito storto... Ahiahi...
+4541|Il collo va meglio! Allora avevo dormito storto.
+4542|E così mia moglie sapeva tutto... A lei non posso nascondere niente.
+4543|Ah... Ragazzi, quella cosa... acqua in bocca, eh?
+4544|Ultimamente sbatto sempre il mignolo nello spigolo del comò...
+4545|Ma com'è possibile...? E dire che ci sto attento...
+4546|Senti, giovanotto, non sbatto più il mignolo nel comò!
+4547|Tu che ne pensi? Certo che ne succedono di cose strane...
+4548|Che cucino oggi? Sono indeciso...
+4549|Ultimamente mi fa male la schiena... Sarò alla frutta...?
+4550|Sentite, se vi va, vi prendereste questa?
+4551|Alla mia età, certe cose, sapete...
+4552|La ricetta da sola serve a poco, prendete anche questi.
+4553|A voi giovani queste cose piacciono, vero?
+4554|Fatene tanti e mangiatene tanti!
+4555|Allora, gli hamburger? Li mangiate?
+4556|Aaah... Che fiacca...
+4557|Dovrei sbrigarmi a costruire quella cosa... Perché sono così fiacco...?
+4558|Bene! Ora sto meglio! Devo sbrigarmi a costruire quella cosa!
+4559|Mh? Vi state chiedendo perché sono in un posto simile, eh?
+4560|Va bene, ve lo dico. Non vi spaventate, eh?
+4561|A me piace l'artigianato, e quello che facevo...
+4562|...venivo a venderlo qui, per guadagnare qualcosina.
+4563|E ho incontrato il vecchio. "Ti aiuto io, sta' da me...
+4564|...e perfeziona la tua arte", mi ha detto. Allora? Forte, eh?
+4565|Sono forte, eh?
+4566|Caporale! Inseguiamo subito quella donna!
+4567|Tamama! Inseguiamo subito quella donna!
+4568|Uaaah! Si respira ancora benissimo! La benedizione è fantastica!
+4569|Allora, plotone Keroro! All'assalto del mare maledettooo!
+4570|O nostri salvatori, stavolta saremo noi a salvare voi.
+4571|Script dopo lo scontro con Ilinx.
+4572|C-Che succede?!
+4573|C-Che cos'è quello?!
+4574|TAMAAAA!!
+4575|SERGENTE!? RAGAZZI!? Dove siete?!
+4576|La corrente li ha trascinati via. Spero che stiano bene...
+4577|OH OH OH OH! Voi, quello rosso e quello nero!
+4578|Vi conviene preoccuparvi per voi stessi, sapete?
+4579|Tu... Allora era opera tua!
+4580|Come hai osato, col mio sergente!
+4581|E poi, tu non sai nuotare! Com'è che stai benissimo, EH?!
+4582|Con la magia di Mimicry, sott'acqua sto come un pesce!
+4583|Non andrà come l'altra volta! Questa sarà la vostra tomba!
+4584|Tsk, sono servita solo a guadagnare tempo! Che rabbia...
+4585|Io, battuta da due soltanto...
+4586|E va bene! Conto sulle mie sorelle!
+4587|Fermati, tu!
+4588|Le sorelle? Che cosa vuol dire?
+4589|Non lo so. Ma inseguiamola prima di perderla!
+4590|Ce la siamo vista brutta...
+4591|Strano... Eppure abbiamo/<1>...
+4592|Speriamo che stiano bene anche Giroro e Tamama...
+4593|I loro segnali vitali sono normali. Staranno bene.
+4594|Allora andiamo avanti e intanto cerchiamoli!
+4595|Script dopo lo scontro con Mimicry.
+4596|Gero! Ma quello è...
+4597|Un forziere, proprio quando Tamama e Giroro non ci sono! Che fortuna!
+4598|La mia parte cresce da sola! E pare pure pieno di roba rara!
+4599|C-CHE SUCCEDE!? GEROOO?!
+4600|CAPITANO!? VINTER!?
+4601|Tsk... Era una trappola. Guarda là.
+4602|Ma che tontoloniii~ Un forziere così è sospettissimo, no?
+4603|Quella è...
+4604|Nel gioco di squadra non ci battono, perciò ci dividono.
+4605|Quello giallo l'ha capito! I tipi così non mi dispiacciono!
+4606|E quindi voi due adesso sparirete qui!
+4607|Ku ku ku~ Chissà se è così facile farci sparire.
+4608|Eh eh! Basta fare il duro! Su, si comincia!!
+4609|Ma siete proprio duri a morire!
+4610|Potrei dire lo stesso di te. Ku ku ku~
+4611|IO che non riesco nemmeno a tenervi occupati...
+4612|E allora pazienza! Aspettami, sorellina!
+4613|Ferma lì!
+4614|Tsk... Che rottura, tocca inseguirla...
+4615|L'abbiamo persa di vista...
+4616|Ku ku ku~! Mi sa che si riuniscono per attaccare il capo.
+4617|Non è il momento di ridere! Riuniamoci subito anche noi!
+4618|Che figura... Scusami, Vinter.
+4619|Ma no! Un forziere così bello l'avrei aperto anch'io!
+4620|Se dici così mi consoli!
+4621|Su, sergente, cerchiamo gli altri!
+4622|Collega allo scontro con Alea.
+4623|Script dopo Alea.
+4624|Mappa finita!
+4625|Grrr! Quella dov'è andata a finire?!
+4626|Avranno un piano. Raggiungiamo subito Keroro e gli altri!
+4627|Guarda, sergente! Che sta facendo quella signora?
+4628|Gero!? M-Ma quella è...!
+4629|Ma guarda, siete solo in due? Allora è andato tutto secondo i piani.
+4630|Eh eh, brave le mie sorelline! I nemici fastidiosi vanno divisi.
+4631|E di forza del mondo, in questo mare, ne ho raccolta abbastanza.
+4632|Con permesso, dunque, io vado...
+4633|Stava di nuovo versando la forza del mondo nell'arma leggendaria...
+4634|Non sarà mica per questo che la città di Vinter è maledetta...
+4635|Allora la maledizione l'ha fatta lei?!
+4636|Maledizione? Ma guarda, può avere anche questi effetti...
+4637|Non era mia intenzione coinvolgere chi non c'entra...
+4638|La prossima volta starò più attenta. Con permesso...
+4639|Un momento!
+4640|Ridia agli abitanti del porto la forza che ha rubato!
+4641|Ma guarda, non l'ho mica rubata a loro...
+4642|Se proprio insistete, allora non ho scelta.
+4643|Questa forza non ve la cedo!
+4644|Sergente, tutto bene?!
+4645|Tanto dovevamo dividervi: bastava fare così fin dall'inizio.
+4646|Scappa... Vinter...
+4647|Il sergente non si tocca! Dovrai vedertela con me!
+4648|Coinvolgere chi non c'entra non è nelle mie intenzioni...
+4649|Le minacce non mi fanno paura!
+4650|Non saprò combattere, ma proteggere il sergente sì...
+4651|Vinter...
+4652|Capisco. Allora non ho scelta.
+4653|C... CHE COSA!?
+4654|Scusa l'attesa, Vinter! Il tuo coraggio l'abbiamo visto!
+4655|Ragazzi! State tutti bene!
+4656|Al resto pensiamo noi!
+4657|Arrivare all'ultimo secondo! Tutto calcolato. Ku ku ku~
+4658|Il plotone Keroro è qui!
+4659|Ma guarda, Mimicry e l'altra hanno fallito. Uffa!
+4660|S-Se il capitano resta a terra... l'atmosfera si smonta!
+4661|Il gran finale spetta al capitano! Plotone Keroro, caricaaa!
+4662|Mh? E quel disco che cos'è...?
+4663|Ho capito. Mi sa che la maledizione è spezzata.
+4664|Davvero? Evviva!
+4665|Torniamo in città a controllare!
+4666|Io... che perdo...
+4667|Resisti, sorella!
+4668|Adesso ci sono solo loro! Tutte e tre insieme li stendiamo!
+4669|No. Ora la cosa più importante è una sola...
+4670|GEROO! Ci hanno rubato di nuovo la forza del mondo!
+4671|Dannazione! Troppo tardi!
+4672|Sergente, sta bene?!
+4673|Ah, meno male! State tutti bene!
+4674|Da sola, dunque, io...
+4675|Scusami, sorella!
+4676|Sorellina, allora uniamo le forze tutte e tre e facciamoli...!
+4677|Uscire dal dungeon?
+4678|Questa è l'Isola Mistica. Chi non ha il permesso se ne vada.
+4679|Se insistete, mi metto a cantare, eh?
+4680|...Oh, ma quello è <1>!/Scusatemi!
+4681|Avete il permesso della principessa. Prego, passate!
+4682|Che isola colorata! Sembra il paese delle fiabe!
+4683|Pare di stare in villeggiatura!
+4684|Uaaah! Che bello! Che bello! Non sapevo che ci fosse un posto così!
+4685|Allora chiediamo subito di/<1>.
+4686|Raccogliamo notizie su/<1>!
+4687|Facciamoci dire dalle sirene di/<1>!
+4688|Dobbiamo raccogliere notizie su/<1>.
+4689|Beh, informarsi su <1>/non fa mai male.
+4690|Per prima cosa chiediamo di/<1>.
+4691|Benvenuti all'Isola Mistica!
+4692|Era proprio da tanto che non veniva gente di un'altra razza.
+4693|Se avete il permesso della principessa non ci sono problemi...
+4694|...ma non rovinate l'isola, per favore.
+4695|Se si riduce anche peggio di così, per l'isola è la fine...
+4696|Ho saputo che avete abbattuto il mostro della giungla!
+4697|Grazie di cuore!
+4698|Ora posso stare di guardia tranquilla.
+4699|Per ora nulla di strano. Anche questo è merito vostro!
+4700|......Vi do un consiglio: non avvicinatevi alla giungla.
+4701|È un posto pericoloso anche per noi...
+4702|......Non andate vicino alla giungla.
+4703|......Il mostro... l'avete abbattuto...?/......Grazie...
+4704|......Disturbate la guardia....../Non parlatemi......
+4705|Mh? Avete finito? Allora salite a bordo?
+4706|Ah, no? Allora, quando avete finito, fammi un fischio.
+4707|Eh? L'Erba Sirena?
+4708|Mmh... Purtroppo da queste parti ormai...
+4709|Se ce n'è ancora, sarà nella giungla a nord.
+4710|Però ultimamente i mostri la divorano e ce n'è sempre meno.
+4711|Magari non ce n'è più neanche là...
+4712|Mh, dunque <1>/si trova nella giungla.
+4713|Allora, plotone Keroro in azione!
+4714|L'Erba Sirena forse si trova nella giungla a nord.
+4715|Però... ci sono mostri pericolosi. Non ve lo consiglio...
+4716|Meno male che avete trovato l'Erba Sirena!
+4717|Però siete tutti interi! Come mai?
+4718|Eh? Avete sconfitto quel mostro? Accidenti...
+4719|Ah... No, volevo dire... Vi ringrazio!
+4720|Quel mostro era un problema anche per noi...
+4721|Grazie di cuore!
+4722|Buongiorno! Che bel tempo anche oggi!
+4723|Ho saputo che Momoel vi ha dato il permesso!
+4724|Per fare amicizia, vi regalo questa!
+4725|È un nostro piatto tradizionale: ci si sente più leggeri!
+4726|Non so se vi piacerà, ma assaggiatela almeno una volta~
+4727|La Zuppa Densa è il nostro piatto tipico: ci si sente più leggeri!
+4728|Benvenutiii! Sono 120 Gold a notteee!
+4729|Dormire col rumore delle onde... Vi è piaciutooo?
+4730|È bellissimo, veeero? Allora buon viaggiooo!
+4731|Mi sa che i soldi non bastanooo...
+4732|Uh? Sicuriii? Allora mi raccomando, risparmiate le forze!
+4733|Benvenutiii! Guardate con calma!
+4734|Gerooo... Quante volte ancora dobbiamo cadere...?
+4735|Tamaaa... Cadere e ricadere comincia a stancare...
+4736|Ugh... Non possiamo perdere tempo in un posto simile...
+4737|Tsk... Che rottura di vento...
+4738|La natura è temibile. Ma non mi arrenderò.
+4739|Da qui comincia la Terra delle Prove! Senza permesso non si passa!
+4740|Se poi ci lasciate la pelle, sono grane per noi!
+4741|Da qui comincia la Terra delle Prove! ...Oh, avete il permesso?
+4742|Se avete tanta voglia di morire, passate pure!
+4743|Eh eh... Ogni elfo maschio ci passa... Tranquilli.
+4744|Capirete la prova quando ci sarete. Se morite, raccolgo io le ossa!
+4745|Oh... Avete superato la prova... Mica male!
+4746|Aaah... Volo via~... Volo via~... Aaah...
+4747|M-MARESCIALLO KURURU!
+4748|...M-Ma che roba è? Che vento...
+4749|Che vento forte! Sergente, dobbiamo passare di qui?
+4750|Se no non possiamo andare avanti.
+4751|Tieni duro, soldato Tamama!
+4752|Sììì!
+4753|Hanno detto che la prova l'avremmo capita sul posto, però...
+4754|Occhi aperti. Può accadere di tutto in ogni momento...
+4755|Mi sa che la prova è quella.
+4756|N-N-Non mi dire... che dobbiamo combattere con QUELLO?!
+4757|E tutti gli elfi combattono con un coso così? Però!
+4758|Ora capisco perché papà dice di non farsi mai nemici gli elfi!
+4759|GRUUUAAAAHH!!
+4760|Principessa Summer! Sta' indietro!
+4761|Però, mica male, voi!
+4762|P-Per noi questo è... una bazzecola.
+4763|Con <1>/si chiama l'Uccello Sacro?
+4764|Proviamo subito!
+4765|Suonato <1>!
+4766|Pare contento anche l'Uccello Sacro!
+4767|Uccello Sacro, grazie!
+4768|Plotone Keroro, verso l'ultimo equipaggiamento leggendario!
+4769|Alla Città degli Studi in un volo solo!
+4770|KYAAAAH!!
+4771|Kuuu ku ku ku...
+4772|Uaaah, che bel posto! Finalmente siamo usciti dalla foresta!
+4773|Chiediamo agli elfi dell'Uccello Sacro.
+4774|Sì, il capo del villaggio sono io. Volete vedere l'Uccello Sacro?
+4775|E per questo avete attraversato tutta la foresta...? Va bene!
+4776|In via eccezionale vi permetto di entrare nella Valle del Vento!
+4777|Gero! Grazie mille!
+4778|Superate la prova degli elfi e prendete/<1>.
+4779|Allora l'Uccello Sacro vi presterà il suo aiuto.
+4780|Che rarità. Degli umani che arrivano fin qui!
+4781|Questo è il nido dell'Uccello Sacro. Attenti a non calpestarlo.
+4782|E poi... ve lo dico, per ogni evenienza: se siete stanchi...
+4783|...bevete l'acqua della fonte. Vi rimette in sesto!
+4784|Questo è il nido dell'Uccello Sacro. Non calpestatelo.
+4785|E poi... se siete stanchi, bevete l'acqua della fonte.
+4786|Vi rimette in sesto!
+4787|Benvenuti! Se vi piace qualcosa, ditemelo!
+4788|Oh, facce nuove! Avete attraversato quella foresta?
+4789|Davvero? Siete in gamba! Benvenuti!
+4790|Qui è bello e tranquillo. Riposatevi quanto volete.
+4791|Vedo che il capo vi ha dato il permesso. In bocca al lupo per la prova!
+4792|La Valle del Vento è a nord di qui.
+4793|Ciao!
+4794|Eh eh, in bocca al lupo per la prova!
+4795|Non pensavo che altri, oltre a noi elfi, potessero superarla!
+4796|Portate rispetto all'Uccello Sacro, eh?
+4797|Attraversare quella foresta... Siete gente dalla mente fina.
+4798|Andate alla Valle del Vento, superate la prova e prendete/<1>.
+4799|Allora l'Uccello Sacro sarà la vostra forza.
+4800|La Valle del Vento è a nord di qui.
+4801|Superate la prova e prendete/<1>.
+4802|Ah, avete ottenuto/<1>!
+4803|Non solo cervello, ma pure muscoli! Siete davvero in gamba.
+4804|Questo? È il nido degli Uccelli Sacri.
+4805|Ogni tanto vengono a trovarci, sapete?
+4806|Magari li incontrate anche voi!
+4807|Pare che ora tra gli umani vadano di moda le KeroCa.
+4808|Senti, ti va una sfida tre contro tre con me?
+4809|Voglio vedere quanto valgo. Dai, dimmi di sì!
+4810|Peccato. Quando ti va, giochiamo!
+4811|Oh? Ma tu non hai le KeroCa! Scusami.
+4812|Oh? Ma allora sono scarsa? Mmh... Ero sicura di me... Peccato.
+4813|Oh? Ma allora sono forte? Scusami!
+4814|Eh? Avete attraversato quella foresta? Accidenti!
+4815|Il capo? È quello davanti all'albero.
+4816|Allora farete la prova...
+4817|Anch'io da piccolo morivo dalla voglia di avere/<1>...
+4818|...a ogni costo.
+4819|Mh? Ah, <1>/può averlo solo chi...
+4820|...supera la prova.
+4821|Per questo è il sogno di tutti i bambini.
+4822|Ah, da uno che l'ha fatta: non prendete la prova alla leggera.
+4823|Affrontatela solo se siete pronti, o ci rimetterete la vita.
+4824|Da uno che l'ha fatta: non prendete la prova alla leggera.
+4825|Ah, avete superato la prova! Congratulazioni!
+4826|Superare quella prova... Siete proprio forti!
+4827|Eh eh, che c'è?
+4828|2 <1>/8 <2>
+4829|3 <1>/9 <2>
+4830|Da quale comincio...?
+4831|Eh? Me li avete portati voi? Ma no, non posso...
+4832|Davvero va bene? Oh, grazie!
+4833|2 <1>/8 <2>
+4834|3 <1>/9 <2>
+4835|Per ringraziarvi, accettate questo?
+4836|Mi avete proprio salvata! Grazie!
+4837|Senti, tu la sai fare la torta alla panna e fragole?
+4838|Eh? No? Allora te lo insegno, solo per te!
+4839|La ricetta da sola non basta: ti do anche questi!
+4840|Così la puoi fare!
+4841|È buonissima! Ti consiglio di farla al più presto!
+4842|Allora? La fai la torta con le fragole?
+4843|Certo che qui gli elfi sono tutti gentili. Si sta proprio bene!
+4844|Piuttosto
+4845|Con 6 di <1>/vi do 1800 Gold.
+4846|Con 6 di <1>/vi do 2400 Gold.
+4847|Ottenuti 2400 Gold!
+4848|Uaaah! Non ci credo, la nebbia se ne va!
+4849|La Foresta degli Elfi... Che mistero...
+4850|Su, andiamo avanti!
+4851|Gero, si ricomincia da capo?
+4852|Chi non ha ingegno mostri la forza!
+4853|Questo è il luogo sacro degli elfi e dell'Uccello Sacro.
+4854|Chi non ha ingegno se ne vada!
+4855|Gero... Vorremmo vedere l'Uccello Sacro...
+4856|Mh... Allora... Vedete quei due elfi là in fondo?
+4857|Uno sorveglia l'uscita giusta, l'altro quella sbagliata.
+4858|Interrogateli e scoprite qual è l'uscita giusta.
+4859|Uno è sincero e non mente mai. L'altro è bugiardo e mente sempre.
+4860|Pensate bene a quale domanda vi svelerà l'uscita giusta.
+4861|Si dà un sacco di arie! Indoviniamo e passiamo in un attimo!
+4862|Se indovinate, le uscite sono altre due. Spremetevi le meningi!
+4863|Ehm... Vi serve qualcosa?
+4864|Quale direbbe lui che è l'uscita giusta? La sinistra, ovvio.
+4865|Se la mia uscita è quella giusta? Certo, è quella vera.
+4866|L'elfo all'entrata antipatico?! Ma è il mio idolo! Come osi?!
+4867|Uno così buono tra gli elfi non c'è! È davvero il migliore!
+4868|Che resti tra noi: sarà il prossimo capo e ha pure un fan club!
+4869|Mh? Ti serve qualcosa?
+4870|Quale direbbe lei che è l'uscita giusta? La sinistra, naturalmente.
+4871|Se la mia uscita è quella giusta? Beh, certo.
+4872|Se l'elfo all'entrata è antipatico? Altroché! Lo detesto!
+4873|Là in fondo uno sorveglia l'uscita giusta, l'altro quella sbagliata.
+4874|Onore a chi ha ingegno!
+4875|Ce l'abbiamo fattaaa! Avanti così, indoviniamo anche la prossima!
+4876|Oh, pare che si ricominci finché non s'indovina.
+4877|E-Ecco la seconda porta!
+4878|Bene! Indoviniamo e passiamo in un lampo!
+4879|Stavolta ci sono tre uscite e tre elfi!
+4880|Davanti all'uscita giusta c'è l'elfo sincero.
+4881|Il sincero dice sempre il vero, il bugiardo mente sempre.
+4882|E poi c'è un terzo elfo, quello lunatico: fate attenzione!
+4883|Il lunatico risponde a caso, come gli gira.
+4884|Ascoltate bene tutti e tre e trovate l'uscita giusta!
+4885|Io? No, no! Io non sono l'elfa bugiarda!
+4886|Io? Sì, sono io l'elfa lunatica!
+4887|Io? Non sono l'elfa sincera!
+4888|Io? Eh eh... Mi hai scoperta! Sì, l'elfa sincera sono io!
+4889|Sì, l'elfa lunatica sono io! ...Uh? O ero la bugiarda?
+4890|L'elfo sincero sta davanti all'uscita giusta.
+4891|Finché non scegliamo la porta giusta, da qui non si esce.
+4892|Evviva! Abbiamo passato tutte le porte!
+4893|Questa è l'ultima porta! Su, mettiamocela tutta!
+4894|Non chiedo di meglio!
+4895|Quattro uscite e quattro elfi~ Chi sta davanti a quella giusta?
+4896|Il sincero è uno solo, e dietro di lui c'è l'uscita giusta~
+4897|Io sono l'elfo sincero!
+4898|L'elfo più a destra è quello sincero.
+4899|Ai miei lati, due bugiardi!
+4900|Accanto a me c'è un bugiardo.
+4901|Geroo! Indoviniamo anche la prossima!
+4902|Capitano, sbrigatevi a parlare al mio vero corpo!
+4903|Capitano, vi arrendete?
+4904|Basta così, capitano... Finiamola con questa lite inutile.
+4905|Meno male... Allora ci aiuti!
+4906|Però sia chiaro! La mia sfiducia in voi non è svanita!
+4907|Dororo si unisce alla squadra!
+4908|Capitano, sono a vostra disposizione quando volete.
+4909|Ehi, ehi! Ma non dovevate chiedere in giro?
+4910|È questa la Città degli Studi... Però, è bella sviluppata!
+4911|Su, raccogliamo notizie sull'equipaggiamento leggendario!
+4912|Eeeh? Intanto io ho fame...
+4913|Pensi solo a ingozzarti di dolci! Per questo resti un soldato semplice!
+4914|Tsk, quello rosso e le sue prediche. Che barba.
+4915|Sta' zitto e lucidati i fucili.
+4916|COSA?! Prova a ripeterlo, disgraziato!
+4917|Ti sei offeso? Sei già rosso di tuo, non si capisce se sei arrabbiato.
+4918|Il Daruma rosso e il maniaco del curry si scannano! Che spettacolo!
+4919|EH?!
+4920|RAZZA DI...!
+4921|BASTAAA! SILENZIOOO! Obbedite agli ordini del capitano!
+4922|Se obbedire o no lo decido io.
+4923|Io cercherò a modo mio.
+4924|Pure io! Vi saluto!
+4925|Ehi, ehi! Ma che vi prende, così di colpo? Siete strani!
+4926|L'unione del mio plotone, in fondo, è sempre stata tutta qui...
+4927|.........E adesso che pensi di fare?
+4928|Continuo a cercare l'equipaggiamento, è ovvio!
+4929|Su, chiediamo in giro! Avanti con le domande!
+4930|......Hmpf. Ah, sei tu, Keroro. Torna a dormire alla locanda!
+4931|All'equipaggiamento ci penso io. Tu torna a dormire alla locanda!
+4932|Ad aspettare te, si fa notte!
+4933|<1>: cedilo a me!
+4934|Hmpf! Se lo vuoi tanto, battimi e prenditelo!
+4935|A chi scoppia più palloncini!
+4936|Bisogna scoppiare i palloncini sparsi in giro...
+4937|...e conta il tempo che ci metti a scoppiarli tutti.
+4938|Vinci se resti entro 13 secondi.
+4939|Cominciare la sfida dei palloncini con Giroro?
+4940|Vuoi così tanto/<1>?
+4941|E va bene! Fatti sotto quante volte vuoi!
+4942|Non chiedo di meglio!
+4943|Hmpf! E credi di avermi battuto con così poco?!
+4944|Allora ti seguirò per vedere che fine fai!
+4945|Giroro si unisce alla squadra!
+4946|Tu... Un capitano ridotto in questo stato?!
+4947|Ti faccio vedere io come si combatte!
+4948|Tutto fumo e niente arrosto. Ripresentati un'altra volta.
+4949|Per ora studiamo un piano!

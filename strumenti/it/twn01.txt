@@ -1,0 +1,85 @@
+#Field/Script/Twn_01/Idx_00/Event.dat
+342|Se volete passare, mostrateci il lasciapassare.
+493|Gero? Lasciapassare?
+703|È il permesso che occorre per varcare i posti di blocco.
+829|Non ce l'abbiamo mica!
+1013|In alternativa potete sempre pagare il pedaggio.
+1324|Ah, così si ragiona! Caporale Giroro, paghi subito il pedaggio!
+1614|E perché dovrei pagare io?! Usa i fondi per l'invasione!
+1764|Eh, questo mese siamo al verde...
+1863|Perché tu compri troppi Gunpla!
+2031|I soldi ce li ho io, sergente!
+2233|Gero... Soldato Tamama, e questi da dove escono...?
+2313|È la paghetta che mi ha dato Momocchi!
+2417|Sul serio...? Certo che te la passi sempre bene...
+2547|E questa cartaccia?
+2659|Come, non bastano ancora? Ma questa è una rapina bella e buona!
+2851|Da queste parti i soldi si chiamano Gold.
+3013|E cos'è questa valuta da videogioco stravista?
+3243|E quanti di questi Gold vorreste per farci passare?
+3433|Un milione di Gold. Così è stabilito...
+3637|Alt, alt! Ma il portafoglio non ha neanche tutte quelle cifre!
+3917|Che ti devo dire, l'hanno deciso i capi. Non te la prendere con me.
+4187|Certo, il tesoro sepolto al valico varrebbe altrettanto...
+4390|Gero? Caccia al tesoro... Non puzza di missioncina da gioco di ruolo?
+4592|Ehi, sergente! Queste cose non si dicono!
+4892|Non v'è scelta. Per tornare nel nostro mondo...
+5108|...ci tocca cercare il tesoro di codesto valico.
+5194|Pare proprio di sì.
+5330|Un tesoro sepolto! Che divertente!
+5446|Bene, plotone Keroro!
+5573|Verso il valico, avantiii!
+5880|Ah, ancora voi? Trovato il tesoro?
+6054|Ah ah ah! Come se un tesoro sepolto si trovasse così facilm...
+6210|E questo che cos'è, secondo lei?!
+6569|Q-Questo bagliore dorato... È proprio il tesoro!
+6697|Però! Tanto di cappello! L'avete trovato davvero!
+6921|Prego, passate pure a testa alta!
+7018|Ah, già! Ho una cosa per voi.
+7496|È una mappa: inserendo un codice appare il punto dove c'è un tesoro.
+7826|Però i codici non si trovano soltanto in questo mondo.
+8102|Se sentite o leggete qualcosa che vi puzza di codice, provatelo.
+8440|A proposito, si dice che nel prezioso libretto che avete...
+8616|...ci sia scritto il primo codice.
+8940|Avete capito, no? Il libretto da leggere prima di giocare.
+9112|Leggetelo subito e fate una prova!
+9217|Gero... Vuol dire che tocca leggere il manuale...?
+9373|Se in cambio danno un tesoro, tanto vale provare, no?
+9513|Allora buon viaggio!
+9780|Gero? Ma quella era Moa...
+9907|Grrr! Quellaaa! Che ci fa da queste parti?!
+10073|Moa dovrebbe essere alla base...
+10265|Eppure sembrava proprio lei...
+10445|Di sicuro trama qualcosa per attirare la sua attenzione!
+10629|Forza, tiriamo dritto!
+10846|Avete l'aria di chi ha bisogno. Volete comprare qualcosa?
+11245|Per passare: un milione di Gold...
+11437|...oppure il tesoro sepolto del valico.
+11764|Ah, già che ci siete, prendete questo. Più avanti vi sarà utile.
+12159|Sono certo che voi troverete...
+12395|...il tesoro indicato da quella mappa. Conto su di voi!
+12838|L'hanno deciso in alto, noi non possiamo farci niente. Ci dispiace.
+13111|Mai avrei detto che lo trovaste... Che sorpresa!
+13277|Ah, se siete in viaggio, occhio al veleno.
+13451|Se siete in viaggio, occhio al veleno.
+13695|Da avvelenati compare un'icona sopra la barra dei PV.
+13921|Ed è veleno, eh: i PV calano col passare del tempo.
+14005|Si cura con magie e oggetti, ma certe abilità lo prevengono.
+14363|Altrimenti passa da solo col tempo o alla fine dello scontro.
+14561|Allora buon viaggio, e prudenza!
+#Field/Script/Twn_01/Idx_01/Event.dat
+206|KYAAAAAH!!
+257|Ah! Ma quella è...!
+449|Aiuto! Qualcuno mi salvi!! ...cioè, tipo, spacciata?
+682|È proprio Moa! Arrivo a salvarti!
+1150|Signori, vi ringrazio per avermi salvata!
+1300|Moa! Sei ferita?!
+1398|Oh, zietto... Ci siamo già incontrati?
+1752|Vendo merce qui nei dintorni. Il mio nome è Moano.
+1990|Moano? Non sei Moa? Ma sei uguale sputata...
+2162|È la copia spiccicata di quella lì!
+2457|Si dice che al mondo ognuno abbia tre sosia.
+2577|Vero, zietto?
+2744|Casa mia è poco più avanti.
+2939|Vorrei sdebitarmi. Vi va di fermarvi un poco da me?
+3131|Su su, andiamo! ...cioè, tipo, tutti sulla stessa barca?

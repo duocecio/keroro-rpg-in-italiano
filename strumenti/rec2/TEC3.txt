@@ -1,0 +1,25 @@
+0|Microwave|Emette onde elettromagnetiche a raffica.
+1|Maximum Voice|Trasforma la voce in energia e la lancia.
+2|Pleasant Noise|Un suono fastidioso che stordisce.
+3|Energy Ball|Crea una sfera di energia che colpisce tutt'intorno.
+4|Pugno Volante|Spara un pugno a razzo. [Samurai]
+5|Pioggia di Soldi|Aumenta i Gold del nemico. Vale una volta. [Samurai]
+6|A-Gush|Tre colonne d'acqua davanti a sé. [Pirata]
+7|S-Blast|Lancia missili che salgono pian piano. [Pirata]
+8|Picker Hat|Lancia il cappello e ruba un oggetto. [Cavaliere]
+9|Heal|Magia: ridà il 30% dei PV.
+10|Dug Blast|Magia: fa eruttare rocce dal terreno.
+11|Bless Force|Magia: aumenta l'Attacco dei compagni.
+12|Bolla Bomba|Magia: lancia una bolla d'acqua che scoppia al contatto.
+13|Heal All|Magia: ridà il 40% dei PV a tutti.
+14|Saint Resurrect|Magia: rianima un compagno con molti PV.
+15|Bless Wall|Magia: aumenta la Difesa dei compagni.
+16|Wind Shoot|Magia: lancia tre lame di vento.
+17|Saint Heal|Magia: ridà il 70% dei PV.
+18|Venom Gusher|Magia: fa uscire fumo velenoso dal terreno.
+19|Hell Burst|Magia: lancia una fonte di calore che esplode. [Samurai]
+20|Chrono Solid|Magia: gela l'aria in un'ampia zona. [Pirata]
+21|Grav Grave|Magia: schiaccia tutto con la gravità. [Cavaliere]
+22|Dynas Volt|Magia: una nube scaglia molti fulmini. [Cavaliere]
+23|I-Nation|Magia: chiama il fulmine del giudizio.
+24|Spazio Kururu|Super mossa: crea uno spazio assurdo. Può succedere di tutto.

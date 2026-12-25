@@ -1,0 +1,14 @@
+5486|Indegno d'esser capitano!
+5577|Allora proviamo ad accendere con/<1>, signorsì!
+6033|Quel monte ha l'aria pericolosa.../Sergente, stia in guardia!
+6123|Le usi bene e raggiunga il laboratorio del maresciallo Kururu!
+6127|Capisco che con tutti questi colpi di scena sia confuso.
+6143|Dev'essere da qualche parte nel castello.
+6145|Chi l'avrebbe detto: la reliquia e/la cerimonia di Sannojo...
+6168|...e voilà!
+6246|Per prima cosa, per/<1>...
+6248|Con questo slancio, vada a cercare/<1>!
+6254|Sergente, per prima cosa chieda di/<1>.
+6255|Per prima cosa, sull'isola chieda di/<1>.
+6359|Con <1>/chiama l'Uccello Sacro! Che comodo!
+6422|A questo punto resta una cosa sola...

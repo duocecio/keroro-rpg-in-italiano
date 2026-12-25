@@ -1,0 +1,102 @@
+0|Ed ecco a voi: <p>/contro <e>!/Chi la spunterà?!
+1|Vincerò io, o vincerai tu?!/Non lo so neanch'io, signori!/A chi andrà la vittoria?!
+2|La sfida ha inizio! È rovente!/Chi stringerà in pugno la vittoria?!
+3|<p> contro <e>!/A chi andrà la vittoriaaaa?!
+4|<a> va a segno!/Che male! Che male tremendo!
+5|<a> colpisce!/<d>, tutto bene?!
+6|Oooh! <a> attacca/con tutto il fuoco che ha nel cuore!
+7|<a> attacca!/<d> sarà ancora in piedi?!
+8|L'attacco di <a>/contro <d>/è superefficaceee!!
+9|Oooh! L'attacco di <a>/sembra fare solo il solletico!
+10|<a>!/Sbagliare proprio adesso... Speriamo/di non doverlo rimpiangere...
+11|<d>!/Che schivata magistrale!/E adesso parte il contrattacco!
+12|<a>!/Un errore che non t'aspetti!
+13|<a>!/Attacco a vuotooo!?
+14|Ma... ma... <a>/ha mancato il bersaglio!!
+15|Oh no, <a>!/<u> va a vuoto!
+16|<a> sbaglia!/Come andrà a finire questa sfida?!
+17|Oooh! <l>/crolla proprio qui!/Vince <w>!!
+18|Ecco... È ufficiale!/La vittoria va a <w>!
+19|A mettere il punto finale/a questa sfida infuocata/è stato <w>!!
+20|<l>, che sconfitta inattesa!/E pensare che poteva farcela.../Ci rifaremo la prossima volta!
+21|Ma questo è...!?/<a>/ci mette l'anima! A segno!
+22|<a> ci mette l'anima!/Proprio adesso! E ora/come andrà a finire?!
+23|Mai abbassare la guardia!/Ecco il colpo che lo dimostra!
+24|Ahia, ahia, ahia! Questo sì che/è un colpo doloroso!/Io non lo vorrei prendereee!!
+25|Colpo doloroso di <a>!/Però <d>/sembra quasi non sentirlo!
+26|<p>!/Getta la spugna sul più bello!/Un finale davvero fiacco!!
+27|Che bella ritirata!/Ma nel cuore arde ancora la fiamma!/Non vediamo l'ora della rivincita!!
+28|Si arrende! Chi l'avrebbe detto!/Che finale deludente!/Speriamo nella prossima!
+29|Ma questo è...! Sarà il colpo/che deciderà il destino dei due?!/Non staccate gli occhi!
+30|Questi danni.../peseranno più avanti!?
+31|Oooh! Ha usato <u>!/E adesso che ne sarà/di questa sfida?!
+32|Ma questa è... una cura!/E adesso che succede?!
+33|Oooh! Se fa così,/non resta che aspettarci grandi cose!/Come andrà a finire?!
+34|E recupera tutto in un colpo!/Come finirà questa sfida...?/Non lo so neanch'io!
+35|Ma questo è...! <d>/finisce avvelenato! E adesso?!
+36|<d>/finisce avvelenato!/Ce la farà?!
+37|Il veleno lavora piano piano!/Cambierà le sorti della sfida?!
+38|Le forze calano/un pochino alla volta.../Andrà tutto bene?
+39|È dura...!/Fino a quando resisterà?
+40|<a>!/Ecco che usa <u>!!
+41|A sorpresa, <u>!/E adesso come va a finire?!
+42|<u>!/Ecco <u>!/Come finirà questa sfida?!
+43|<a>!/Attacca, ma il colpo torna indietro!
+44|Un attacco che rimbalza.../Una bella seccatura, non c'è che dire!
+45|Un avversario seccante.../Che cosa farà adesso <a>?
+46|Oooh! Il riflesso è svanito!/È il momento giustooo!
+47|Il riflesso è svanito!/Un'occasione da non perdere!
+48|<a>:/l'Attacco sale!
+49|Con l'Attacco più alto/è il momento di darci dentro!
+50|Forza, <a>!/Qui bisogna chiudere in fretta!
+51|<d>:/l'Attacco scende!?/E adesso che farà?!
+52|Ma come! <d>:/l'Attacco scende!?/Oh... e adesso che succede?!
+53|<d>:/gli hanno abbassato l'Attacco!/Si mette male! Come reagirà?!
+54|Ma questo è...! <a>:/la Velocità sale!
+55|<a>/diventa ancora più forte!/Che velocità! Che velocità!!
+56|La Velocità scende!/E adesso?! Avrà un piano?!
+57|<d> riuscirà/a stare dietro alla velocità/di <a>?
+58|<a> usa/<u>!/Vorrà ribaltare tutto in un colpo?!
+59|<a>:/i colpi critici aumentano!?/Che occasione! Bisogna approfittarne!
+60|<d>:/i colpi critici calano!/Ahi ahi, qui si mette maluccio!
+61|<d>:/sarà una sfida dura.../Ma non è ancora finita!
+62|Ma questo è...! <a>/si chiude in difesa!/Che avrà in mente?!
+63|<a>/abbassa la Difesa di <d>!/Che avrà in mente?!
+64|Ma come! <d>/non si muove più, come se il tempo/si fosse fermato! Tutto bene?!
+65|<a>,/ma che cattiveria!/Usare proprio <u>!
+66|<a>/non può muoversi!/Che occasione per <d>!
+67|<a>/vorrebbe muoversi, ma non può!/Che supplizio!
+68|<a>/si muove di nuovo!/E adesso parte il contrattacco!
+69|Finalmente libero!/<a>: comincia/la furiosa rimonta?!
+70|Usa <u>!/<d>/finirà in confusione?!
+71|È... è confuso!?/E adesso che cosa succede?!
+72|Non capisce più niente/e si colpisce da solo!?/Che male tremendo!
+73|Colpirsi da soli...!!/Questa sì che è una sorpresa!
+74|La confusione è passata!/È il momento di fargliela pagare!
+75|La confusione è passata!?/Comincia adesso la riscossa?!
+76|U-u-usa <u>!/Che ne sarà/di <d>?!
+77|Finalmente può usare/di nuovo gli oggetti!/E adesso come combatterà?!
+78|S-Sacrifica persino sé stesso...!/Quanto ci tiene a questa sfida!/Ora deve vincere per forza!
+79|M-Ma che cosa ha usato!/Usare una roba del genere!/Ma che gli passa per la testa?!
+80|<a>,/ma che cattiveria!/Usare proprio <u>!
+81|Ma guarda! <a>/si purifica da solo!
+82|Cancellare gli effetti/di <d>... Bella pensata!
+83|Oh, <a>/usa <u>! E adesso/<d> come attaccherà?!
+84|Oooh! <a>/si chiude in difesa!
+85|<a> abbassa la Difesa/di <d>!/Vuole chiudere in fretta?!
+86|Con la Difesa abbassata,/<a> fa quel che vuole!/<d>, e adesso?!
+87|Chiedo umilmente scusa!/Che questo basti a farmi perdonare!
+88|Scusate! Mi ero montato la testa!/Per ora ho soltanto questo.../Vi prego di perdonarmi!
+89|Oooh! L'attacco di <a>/è superefficace!
+90|L'attacco di <a>/coglie il punto vitale!/Che male tremendooo!!
+91|Un attacco superefficace!/Questo non lo vorrei/prendere proprioooo!
+92|<a>/attacca con la pignoleria/di chi cerca il pelo nell'uovo!
+93|Oooh! L'attacco di <a>/non è molto efficace!/Qui si mette male!!
+94|L'attacco di <a>/contro <d>/non è molto efficace!
+95|<d>/sembra quasi non sentire/i colpi di <a>!
+96|Danni enormi! Chi se l'aspettava!/Colpo critico superefficace!/Brrr... Che paura...
+97|Ma come! Un colpo del genere/fa troppo male! <d>,/tutto bene?!
+98|Che male... Ma che male!/<a>, un attacco così.../Tanto di cappello!
+99|L'attacco di <a>/sembra fare solo il solletico!
+100|<a>, bel colpo.../Peccato che <d>/lo senta appena!
+101|Oooh! <a>!/Che attacco tagliente!/Però sembra fare solo il solletico!

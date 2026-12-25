@@ -1,0 +1,390 @@
+330|Segui la strada accanto alla locanda e ci arrivi subito.
+331|Aaah, il mare è sempre il mare...
+332|Uff... Potessi dimenticarmi dei banditi e basta...
+333|...e invece non posso permettermelo.
+334|Devo uscire a pescare prima che arrivino...!
+335|Devo uscire a pescare prima che arrivino i banditi...!
+336|Ho da fare, non posso darti retta. Scusa, eh! Ciao!
+337|Oh, siete voi che avete sconfitto i banditi?
+338|L'ho raccolto poco fa laggiù. Tenetelo voi!
+339|Aaah... Potersi guardare il mare in pace... Che felicità!
+340|Voi... quelli di prima...
+341|Che insistenti! Se volete una nave, chiedete al sindaco.
+342|Io devo uscire a pescare! Su, siete d'impiccio, sparite!
+343|Dannazione, che fame...
+344|UOOOOH! Finalmente si mangia come si deve!
+345|Ehi, sfida KeroCa uno contro uno?
+346|Beh, capita. Allora quando vi fa comodo, eh?
+347|Oh... Ma voi le KeroCa non ce le avete...
+348|No, niente. Fate finta che non abbia detto nulla.
+349|Accidenti... Lo sapevo che dovevo giocare quell'altra...
+350|Beh, ormai ho perso, pazienza.
+351|Oh! Ho vinto io! Bella partita, dai!
+352|Grazie!
+353|Miao!
+354|Il gatto ti guarda: sembra volere/<1>.
+355|Miaaao~
+356|Miao...
+357|Il gatto ci è rimasto male. Dargli/<1>?
+358|Miao!
+359|Errore (livello del flag)
+360|Da grande farò il pescatore come il mio papà!
+361|...O almeno così pensavo. Ma se bisogna pagare i banditi...
+362|...non mi va mica tanto...
+363|Uuuh... Che fame...
+364|Ho fame...
+365|Eh? Il pesce appeso...? Quello non si può mangiare...
+366|È per i banditi... L'ha detto la mamma...
+367|Grazie di aver battuto i banditi, signore!
+368|Adesso mangeremo tanta pappa!
+369|E tu chi sei? Uno di loro?
+370|...No, eh? Scusa se ho dubitato di te. Ciao!
+371|Siete voi che li avete sconfitti?
+372|Grazie! Ora si può uscire a pescare senza pensieri!
+373|Anche oggi si tira su roba grossa!
+374|Che sorpresa vedervi anche qui! Come va il viaggio?
+375|VOI...! C-Che c'è? Non basta ancora?
+376|Io sono un uomo nuovo. Lavoro qui, faccio il pescatore.
+377|E non mi intralciate.
+378|Sto lavorando, non mi intralciate.
+379|Bauuu!
+380|Mai viste le vostre facce. Non sarete mica dei banditi...?
+381|Ah, no? Allora scusate tanto.
+382|Adesso il paese è ridotto così, ma...
+383|...prima dei banditi era proprio un bel posto.
+384|Si pescava di tutto e si divideva tra tutti...
+385|...Senti, prendi questa. È la ricetta del mio piatto forte.
+386|Chissà quando potrò rifarlo. Se la tenete voi...
+387|...almeno serve.
+388|E anche questi.
+389|Vi darei di più, ma per ora accontentatevi.
+390|Ho sentito che avete battuto i banditi!
+391|Grazie!
+392|Non è granché, ma vi do la ricetta del mio piatto forte.
+393|Provate a farlo almeno una volta.
+394|È così buono che vi leccherete i baffi, garantito!
+395|Oh, siete voi. Allora, lo fate lo sgombro al miso?
+396|Certo che questo paese è proprio desolato...
+397|Mi sa che qui non troverò quello che cerco.
+398|Comunque...
+399|Con 6 di <1>/vi do 300 Gold.
+400|Ottenuti 300 Gold!
+401|Signori!
+402|La nave vi aspetta qui.
+403|Quando siete pronti, ditemelo.
+404|Sai come si danno gli ordini in battaglia?
+405|Se nel menu Tecnica scegli la mossa di un compagno...
+406|...gli ordini di usare proprio quella.
+407|Insomma, con gli ordini giusti la battaglia va in discesa!
+408|Allora in bocca al lupo!
+409|Benvenuti! Guardate pure tutto.
+410|Benvenutiii!
+411|Oh! Benvenuti! Su, su, guardate senza complimenti!
+412|...Benvenuti. 40 Gold a notte.
+413|...Grazie tante.
+414|Se non avete soldi, aria!
+415|A me non importa, ma se crollate sono affari vostri.
+416|Oh! Benvenuti! Sono 40 Gold a notte!
+417|Grazie! E riguardatevi, mi raccomando!
+418|Beh, capita di essere a corto. Vi aspetto la prossima volta.
+419|Come, non restate? E allora riguardatevi!
+420|Benvenuti! Spero che troviate quel che fa per voi.
+421|Dannazione... Perché devono rubarci il pesce che peschiamo noi...?
+422|Uff... Che fame... Voglio andarmene da questo paese...
+423|Ma che dici? È il posto dove sei nato e cresciuto!
+424|E la fame ce l'abbiamo tutti. Adesso tieni duro.
+425|Invece di lamentarti...
+426|...pensa a come cacciare quei banditi!
+427|Lo sai pure tu che così non si va avanti, no?
+428|Sì, lo so, però... Uff...
+429|Finalmente si pesca senza pensare ai banditi.
+430|Però il mal di mare... Uff...
+431|Ma che dici? Quello si vince con la forza di volontà!
+432|Uff...
+433|Che uomo senza spina dorsale... Senza di me saresti perduto!
+434|Ora si può lavorare in pace, senza pensare a quelli.
+435|Mmh... E con questa fanno cinque, questo mese... Maledetti banditi!
+436|Noi ci ammazziamo di pesca e loro si portano via tutto!
+437|Da quando sono sindaco... Oh, vi serve qualcosa?
+438|Vorremmo prendere in prestito una nave!
+439|Oh, una nave? Quindi siete dei viaggiatori.
+440|Ma se presto una nave da pesca, si prende meno pesce...
+441|...e chissà che cosa ci fanno i banditi.
+442|......Gero? Non sarà mica che...
+443|...per la nave tocca battere i banditi? Che missione da GDR...
+444|Lo pensi, ma non lo dica, sergente! Se la goda, piuttosto!
+445|Sono in difficoltà. Perché non dargli una mano?
+446|Oooh! Allora ci pensate voi ai banditi?!
+447|In cambio, una volta sconfitti, ci prestereste una nave?
+448|Prestarvela? Ma ve la regalo con tutto il cuore!
+449|Ci regala una nave?! Che generoso, signor sindaco!
+450|E va bene! Plotone Keroro, a caccia di banditi!!
+451|Signori! Grazie infinite! Avete sconfitto i banditi!
+452|Sono già venuti a restituire tutto quello che avevano rubato.
+453|E la nave, signor sindaco?
+454|È già pronta. Quando la volete, ditemelo.
+455|Evviva!
+456|Allora, appena siamo pronti, si salpa.
+457|I banditi hanno il covo sui monti a nord-est.
+458|Conto su di voi!
+459|Finalmente vivremo in pace. Grazie!
+460|Oh? Ma voi siete il signor Keroro e i suoi!
+461|Grazie a voi viviamo tranquilli ogni giorno.
+462|Vi siamo davvero gra... AHI...!
+463|Uuuh...
+464|Ah, scusate... Ho la schiena un po' malandata.
+465|Come vedete, non riesco nemmeno a camminare... Che vergogna.
+466|Volevo preparare una medicina per la schiena...
+467|...ma ho finito gli ingredienti.
+468|Eh? Quali ingredienti?
+469|7 di <1>/e 3 di <2>.
+470|4 di <1>.
+471|Ma alla mia età non ce la faccio ad andarli a prendere...
+472|Ah, che brutta cosa la vecchiaia...
+473|Perdonate lo stato in cui sono. Riposatevi pure dal viaggio.
+474|4 di <1>.../Mmh... Non sarà facile...
+475|Oh? Signor Keroro, che cosa... Q-Quelli sono forse...!
+476|7 <1>/3 <2>
+477|4 <1>
+478|Consegnati gli oggetti!
+479|Ah... Lo sapevo! Me li state regalando?
+480|Prima il paese e adesso anche questo...
+481|Vi ringrazio. Allora provo subito...
+482|Oooh...! Si muove... Si muove...! Guardate, sono guarito!
+483|Avete avuto compassione di un povero vecchio...
+484|Vi ringrazio davvero, di tutto cuore...
+485|Se vi va, prendete questo.
+486|Signor Keroro, venite a trovarci quando volete...
+487|...sarete accolti a braccia aperte!
+488|Miaooo...
+489|Miao
+490|Non è che in battaglia vi prende la paura?
+491|Quando siete impauriti appare un'icona sulla barra dei PV...
+492|...e i CC massimi scendono a 1!
+493|Si cura con magie e oggetti, ma certe abilità la prevengono.
+494|Altrimenti passa da sola col tempo o a fine scontro.
+495|E voi chi siete? Come osate entrare fin qua?!
+496|Lo sapete chi sono io? Il capo dei banditi che comandano qui!
+497|Allora siete voi che tormentate il paese dei pescatori!
+498|Ora assaggerete la mia giustizia!
+499|Basta! Basta! Mi arrendo! Lascio in pace i pescatori!
+500|Cambio vita e mi trovo un lavoro onesto! Pietà!
+501|È la vostra parola d'onore?
+502|Sì, sì, lo giuro! E restituisco tutto quello che ho rubato!
+503|Se sei davvero pentito, per stavolta ti grazio!
+504|Ora quel paese avrà pace.
+505|Allora torniamo dai pescatori a prenderci la nave!
+506|Finalmente ti sei svegliato!
+507|Sergente, meno male!
+508|Avevo paura che non aprisse più gli occhi!
+509|Gero? Siamo salvi?
+510|Ci ha salvati questo signore.
+511|Ehilà! Io sono Capitan Frog!
+512|Di gente come voi, che cade da lassù, ne arriva spesso.
+513|Così ogni tanto pattuglio il mare.
+514|La nave è a pezzi, ma noi siamo ancora vivi.
+515|La nave è diventata/<1>!
+516|Siete caduti da lassù e siete tutti interi!
+517|Io non sono superstizioso, ma ringraziate il dio del mare.
+518|Sarà merito della nostra condotta esemplare!
+519|Se lo dice da solo...
+520|Bene, siamo quasi in porto. Ciurma, prepararsi all'attracco!
+521|Signorsì, capitano!
+522|Ma non sentite qualcosa? Sembra una donna che canta...
+523|Male! È il canto delle sirene!
+524|Gero? Le sirene? E sarebbero?
+525|Donne pesce con una voce splendida.
+526|Quindi canta una sirena! In effetti, che bella voce!
+527|Però questa canzone è meglio non ascoltarla troppo.
+528|Chi si lascia incantare affonda o si perde, e ci resta secco.
+529|GERO! Si muore?! AAAH! E dirmelo prima, no?!
+530|Il timone non va! E io che volevo morire sulla terraferma! UAAAH!
+531|Roba da non credere! Neanche un graffio alla nave!
+532|Mi tocca offrire da bere alle sirene!
+533|Che fortuna, eh, Capitano? Allora noi andiamo!
+534|A est, verso il vulcano sottomarino! Plotone Keroro, avantiii!
+535|Più avanti c'è la cascata... Quindi il vulcano è qui sotto.
+536|Ma se è sottomarino sta sul fondale. Come ci arriviamo?
+537|Ah, c'è un ottimo sistema per andare a fondo e non tornare su.
+538|Prima si lega un peso ai piedi del sergente, così...
+539|Bene, poi si incatenano gli altri al sergente...
+540|Gero? Ho un presentimento DAVVERO pessimo...
+541|Ecco, siamo pronti!
+542|Allora statemi bene! Ci si rivede! Adiós, amigos!
+543|GERO! Ma che faaa?! GEROOO!
+544|Capitano, è vero che così non tornano più su...
+545|...ma non è il metodo per buttare a mare i condannati?
+546|Aaah, fare del bene al prossimo è proprio bello! Eh?
+547|Ku ku ku... Centrata la nave del Capitano, come da calcoli.
+548|Non c'era un modo più normale?!
+549|Io sto bene, ma il metodo è stato alquanto rude.
+550|M-Meno male... Siamo vivi...
+551|Ehm... Non state dimenticando qualcuno...?
+552|Qui, qui! Dentro la botte! Tiratemi fuori!
+553|Ma allora vi piace proprio piovere dal cielo!
+554|Oh, il nostro Capitano! Che incontro commovente!
+555|Eh già, quanto tempo! Benvenuto a bordo, sergente!
+556|Bene, la ronda di oggi è finita. Rotta per il porto!
+557|...Allora, sergente, perché siete piovuti di nuovo dal cielo?
+558|Ecco! Proprio quello! Vede, è andata così e cosà...
+559|COSA!? Quella piratessa! Vi mette ancora i bastoni tra le ruote?
+560|...E va bene! Ehi, Vinter!
+561|Sììì! Che c'è, Capitano?
+562|Gero... F-Fuyuki...? ...O il suo sosia?
+563|Uaaah! Che rana rara! Posso toccarla?
+564|G-Gero gero gero gero!! Mi fa il solletico!
+565|Ah ah ah! Scusa, sergente. Lui si chiama Vinter.
+566|L'ho salvato da una nave arenata e si è piantato qui.
+567|Perché sulla sua nave si vedono un sacco di cose strane!
+568|Navi fantasma, meduse giganti, e poi i fuochi di Sant'Elmo...
+569|Stessa faccia, stessi gusti...
+570|Ecco, è fatto così. È giovane, ma ne sa parecchie.
+571|Ti sarà utile, sergente. Portatelo come guida.
+572|Il porto dove andiamo è la mia città!
+573|Vi guido io!
+574|Gero... È gentile proprio come Fuyuki.
+575|Vinter, contiamo su di te!
+576|Brava, <1>!/Il mare è bello calmo.
+577|Di solito qui è troppo pericoloso avvicinarsi.
+578|Ci siamo quasi: il segnale viene proprio da qua sotto.
+579|Bene, sergente, vai! Noi ti aspettiamo qui.
+580|Per tornare in città basta dirlo.
+581|Allora, Vinter, andiamo insieme!
+582|Sì!
+583|Sergente, il covo dei pirati è a sud-est della Città della Gioia. Si salpa?
+584|Ora il mare resterà tranquillo per un po'.
+585|Però quella donna non mi piace... Statevi attenti.
+586|Allora, sergente, si salpa?
+587|Oh, arrivi a proposito!
+588|Sergente, di punto in bianco, ti insegno un piatto! Da veri marinai!
+589|Con questo, nessun viaggio fa più paura!
+590|È un piatto portafortuna: una ricetta da marinai migliorata da me!
+591|Su, sergente, prendi!
+592|E già che ci siamo, pure questi!
+593|È la mia ricetta segreta. Gustatela con calma!
+594|Una maledizione... Che rogna. Occhi aperti, sergente!
+595|Allora, si salpa?
+596|Ehi, sergente! Se hai bisogno, chiedi, eh?
+597|Conta pure su di me.
+598|Bene! Ciurma! Si salpaaa!!
+599|Me la sono vista brutta, ma vi siete ripresi la nave.
+600|Grazie davvero. Vi siamo grati.
+601|Ehi, l'avventura va bene, ma non esagerate.
+602|Questa è la nave del nostro Capitan Frog.
+603|Grazie per aver ripreso la nave del Capitano!
+604|Urp... N-Nulla... da... segna... lare...!
+605|...Ma non è che sei un marinaio e soffri il mal di mare?
+606|Uuuh... Che vergogna, ma... è così... Urp...!
+607|Ti capisco...
+608|Però, se stai così male, non è meglio che scendi?
+609|N-Neanche per sogno!
+610|Sono qui... perché ammiro il Capitano... Urp...
+611|Anch'io... un giorno... sarò un gran capitano come lui...!
+612|Per questo... io resisterò...!
+613|Ah, ecco! Allora faccio il tifo per te!
+614|Grazie... Però... mi sa che... sono al limite... URRP...!!
+615|GEROOO!?
+616|Uff... Uff...
+617|Che esperienza orribile...
+618|Scusa...
+619|Però d'ora in poi mi impegnerò per meritarmi il tuo tifo!
+620|Urp... Nulla da... segna... lare...!
+621|Ah! Ma sei tu...!!
+622|Quanto tempo! Grazie a te non soffro più il mal di mare!
+623|...Ma allora tu sei il marinaio di quella volta?
+624|Sì!
+625|Il tuo incoraggiamento mi ha aiutato a farcela!
+626|Ah, ecco! Sono felice di esserti stato utile!
+627|Grazie davvero! Ciao!
+628|Nulla da segnalare!
+629|Gah ah ah! Nulla da segnalare! Dormite tranquilli!
+630|...Ma voi non sarete mica...!!
+631|Siete voi che vi siete ripresi la nave?
+632|Grazie! Quella volta non sapevamo più che pesci prendere!
+633|Oooh!? Ma siete quelli che il Capitano ha salvato!
+634|Anzi, i salvati siamo noi. Grazie per la nave!
+635|Ehilà! Allora? Il Capitano è un grande, no?
+636|Aiuta e accoglie chiunque, anche gli sconosciuti...
+637|...e se un compagno è nei guai si fa in quattro...
+638|Aaah! Pure io che sono un uomo quasi mi innamoro!!
+639|Allora? È un grande, il Capitano, no?
+640|Ops...! Non le hai? Scusa se l'ho dato per scontato.
+641|Ehi! Ce le hai le KeroCa, no? Facciamo uno scambio!
+642|La mia comune/<1>...
+643|...per 3 di <1>. Che ne dici?
+644|Oh! Avevo paura che dicessi di no!
+645|1 <1>/3 <2>
+646|Scambiate.
+647|Grazie!
+648|Peccato. Se cambi idea, facciamo lo scambio!
+649|Eh? Non ce l'hai? Ah, già...
+650|Sarebbe stato troppo bello...
+651|Uff... Che faccio...
+652|Il Capitano mi aveva chiesto/<1> e l'ho finito...
+653|Che faccio...
+654|Ecco! Non è che avete/5 di <1>?
+655|Se li avete, dateli a me! Vi prego! In ginocchio!
+656|Dati 5 di <1>.
+657|Oooh! Grazie!! Se vi va, prendete questo!
+658|Mi avete proprio salvato! Grazie! Ciao!
+659|Ah... Scusate. Serviranno anche a voi.
+660|Fate finta di niente. Ciao!
+661|Ehi, compagni! Ci date dentro con le KeroCa?!
+662|Eh eh~ Il Capitano è sempre così AF-FA-SCI-NAN-TE~
+663|Oh? E voi che avete da guardare?!
+664|Che sguardi sfacciati... Lo so che sono bella, ma...!
+665|Oh, bella, poi...! Aaah! E dire che io ho occhi solo per il Capitano!
+666|No, no, no
+667|Chiaro? Voi non vi intromettete nella mia storia d'amore!
+668|Se avete capito, sparite!
+669|Uff... Il Capitano mi noterà mai...?
+670|(...Che brivido. Sarà una mia impressione?)
+671|Senti, se usi tanto una tecnica, diventa più potente!
+672|Quindi più la usi e più fa male.
+673|Allora? Le mie perle di saggezza valgono oro, no?
+674|Vinter!
+675|Ah! Tamama! E pure il sergente e gli altri! È successo qualcosa?
+676|Vinter, vedi...
+677|...E quindi vorremmo che andassi a trovare Momoel.
+678|È giù di morale? Mi preoccupa...
+679|Sì, va bene! Anch'io avevo voglia di vederla.
+680|Evviva! Grazie, Vinter!
+681|Però devo prepararmi. Voi andate avanti!
+682|Va bene!
+683|Allora torniamo da Momocchi!
+684|Vinter! Quanto tempo! Stai bene?
+685|Sergente... Arrivi a proposito! Ti prego, dammi una mano!
+686|Gero? Che succede?
+687|Se posso, ti aiuto volentieri!
+688|Sai... Stavo facendo una commissione per il Capitano...
+689|...e i pirati mi hanno rubato il pacco...
+690|GERO!? È terribile...! Andiamo subito a riprenderlo!
+691|Ci andrei anche adesso, però...
+692|...hanno detto che se lo rivoglio devo portare lì il Capitano.
+693|E lui mi aveva detto di non perderlo, che era importante...
+694|Che faccio, sergente...?
+695|Tranquillo, Vinter! Ci siamo qui noi!
+696|Io e il sergente li ridurremo in poltiglia!
+697|Ai vili bisogna impartire una bella lezione.
+698|A proposito, mi servivano giusto delle cavie...
+699|Ragazzi... Grazie!
+700|Ehi, Vinter.
+701|Perché non ne parli col Capitano e gli chiedi aiuto?
+702|Secondo me è la cosa migliore.
+703|No! Se lo faccio...
+704|...non potrò più restare sulla sua nave...
+705|E poi non voglio dargli problemi...
+706|Sì, però...
+707|Giroro, stavolta ce la vediamo noi!
+708|Plotone Keroro, in azione!
+709|Sergente, ma dov'è che dobbiamo andare?
+710|GERO!? V-Vinteeer...
+711|I pirati hanno detto che aspettano nella villa dei fantasmi.
+712|Allora, da capo... Plotone Keroro, in azione!
+713|Una maledizione... Chissà da cosa dipende.
+714|Il mare maledetto è un posto spaventoso...
+715|Ma con <1>/non c'è pericolo, vero?
+716|Momoel ci presta il tesoro delle sirene! È proprio una brava persona.
+717|Ah, ma più che una persona... è una sirena, no?
+718|Dobbiamo trovare subito la causa della maledizione.
+719|Devo prima prepararmi.

@@ -1,0 +1,330 @@
+0|Gero? Che posto è questo? È parecchio buio...
+1|È la Valle della Notte Eterna: buia anche di giorno.
+2|Così non ci viene nessuno. È il posto ideale per i ninja.
+3|Usate questa per farvi luce.
+4|<1>: ricevuto!
+5|Oltre questa valle c'è il villaggio dei ninja. Presto!
+6|Geroo! È questo il villaggio dei ninja?!
+7|La reliquia sarà nella villa del capo. Presto!
+8|Ah, Oyuki! Il capo... Il capo...!!
+9|Che gli è successo?!
+10|È ferito gravemente! Al suo posto c'è un nuovo capo, ma...
+11|...fa del male alla gente anche quando non serve! È un pazzo!
+12|Con un capo così, il villaggio è spacciato...
+13|Ecco perché hanno assalito il Villaggio Biancaneve...
+14|Andrò a dire in faccia al nuovo capo di restituire la reliquia!
+15|Su, andiamo!
+16|Questa è la villa del capo.
+17|È qui il responsabile di tutto? Su, dategli una bella lezione.
+18|Per essere un moccioso, si dà un sacco di arie...
+19|Sono pur sempre un dio! Darmi delle arie fa parte del mestiere.
+20|Avere un dio dalla nostra parte mi fa sentire al sicuro!
+21|Beh, è una faccenda vostra. Io non muoverò un dito.
+22|Gero? Eh no, così non vale!
+23|Mai utile quando serve.
+24|Ku ku ku~ Gli dèi sono fatti così.
+25|No, va bene. Non voglio l'aiuto del Dio.
+26|È il mio villaggio. Ai nostri guai rimediamo noi.
+27|Ben detto, Oyuki! Così parla una vera ninja!
+28|La villa è piena di passaggi segreti e di marchingegni.
+29|Se notate qualcosa di strano, esaminatelo.
+30|Vicino ai punti sospetti appare un'icona in alto a destra.
+31|Grazie davvero, a tutti voi!
+32|Con l'aiuto del Dio della Montagna...
+33|...ricostruiremo il villaggio!
+34|La reliquia portatela pure. So che non ne farete cattivo uso.
+35|Se però doveste usarla per il male...
+36|...vi colpirò col castigo divino anche in capo al mondo. Siete avvisati!
+37|Ehm... A me la roba maledetta fa una paura matta...
+38|Allora faccio in modo che non si possa equipaggiare.
+39|Così non rischiamo di metterla per sbaglio, no?
+40|Allora anch'io vi do questo, per ringraziarvi...
+41|Oyuki vi dà/<1>!
+42|Ma tutti questi doni...
+43|Beh, prendere non fa mai male, no?
+44|Prima o poi ve lo rendo utile io.
+45|Allora, vogliamo andare?
+46|La terraferma finisce qui. Adesso tocca attraversare il mare.
+47|C'è un paese sulla costa a sud-est. Magari lì ci prestano una nave.
+48|Il mare? Che bello! Presto, sergente, andiamo!
+49|Che c'è, sergente? Non si avvicini troppo, è pericoloso!
+50|Questo pozzo mi puzza di sospetto...
+51|Davvero? A me sembra un pozzo normale...
+52|Gero? Mi pare che là in fondo brilli qualcosa...
+53|SCIVOL!
+54|KYAAAAAAH!!
+55|SERGENTEEE!!
+56|E il mondo fu avvolto dalle tenebre...
+57|Del sergente non si seppe mai più nulla...
+58|Game Over...
+59|FERMI TUTTIII!
+60|Sono ancora vivo! Non mi faccia finire la storia così!
+61|Oh, sergente. È vivo?
+62|Ero un po' in ansia per le sorti di quest'avventura...
+63|Ah, meno male. Ora sono più tranquillo.
+64|Bene, sergente, continui a mettercela tutta!
+65|Che forte, sergente! A fortuna sfacciata è il migliore dell'universo!
+66|Pare che qua sotto ci sia un passaggio segreto.
+67|Pazienza. Scendiamo anche noi.
+68|Oyuki, se vai dal capo fai molta attenzione, eh?
+69|E questo usalo in caso di bisogno. Non si sa mai...
+70|Grazie di tutto. Il villaggio è tornato com'era.
+71|Finché il capo non guarisce, ci daremo una mano a vicenda!
+72|E aiuteremo anche a ricostruire il Villaggio Biancaneve.
+73|Quindi state tranquilli.
+74|Alla ricostruzione pensiamo noi!
+75|Anche il Villaggio Biancaneve è stato ricostruito.
+76|D'ora in poi vogliamo aiutarci a vicenda.
+77|Un viaggiatore! Che rarità.
+78|Questo è il villaggio dei ninja. Fa' come a casa tua.
+79|Roba da matti! Ma cosa gli è preso al capo?!
+80|Con quei metodi, altro che feriti, qui ci scappa il morto.
+81|Ma che cosa avrà in testa? Era meglio quello di prima.
+82|Aaah, meno male che è tornato il vecchio capo. Ora sì che si lavora!
+83|Se siamo tornati alla vita di prima è merito vostro.
+84|Grazie
+85|Ehi, tu! Non battere la fiacca, lavora!
+86|Aaah...! Abbia pietà...
+87|Mah... Appena mi giro, batte la fiacca...
+88|Uffa! Ho capito! Tieni, prendi questo e sparisci!
+89|Non disturbare il mio allenamento!
+90|Ehi, signori! Facciamo una sfida KeroCa 3 contro 3?
+91|Però non si usano gli oggetti, eh!
+92|Allora?
+93|Ah, no? Allora un'altra volta!
+94|Signori, voi...! No, niente. Ciao!
+95|Uffa, siete forti! Giochiamo ancora, eh?
+96|Ho vinto io! Siete proprio scarsi, che sorpresa!
+97|Cocò... Coccodè...!
+98|Con l'aiuto del Dio della Montagna...
+99|...aiuteremo il Villaggio Biancaneve a rinascere!
+100|Mi fido di voi, ma non usate male la reliquia!
+101|Cococò... Coccodè!
+102|Perché mi tocca fare queste cose...?
+103|Mh? Si vede che non siete abituati a viaggiare.
+104|Dai, vi spiego le statistiche.
+105|Sono quattro: Attacco, Difesa, Velocità e Fortuna.
+106|Con più Attacco fate più danni ai nemici.
+107|Con più Difesa subite meno danni dai nemici.
+108|Con più Velocità i nemici faticano a pararsi.
+109|Con più Fortuna succedono tante belle cose.
+110|Beh, io ne so fin qui.
+111|Buon viaggio e in bocca al lupo!
+112|Ehi! I compagni che agiscono da soli seguono il menu Strategia.
+113|Lì scegli le azioni di base e quelle prioritarie...
+114|...e loro fanno come dici tu. Lo sapevi?
+115|Le strategie si aggiungono scambiando i Punti Grado...
+116|...al Negozio Punti.
+117|Se ti interessa, vai a dare un'occhiata.
+118|Senti, in battaglia non ti capita mai di svenire?
+119|Quando svieni non puoi fare più nulla.
+120|Passa dopo un po' o alla fine dello scontro...
+121|...ma stare fermi è una bella scocciatura, no?
+122|Però se premi a raffica la croce direzionale passa prima!
+123|Con 6 di <1>/vi do 600 Gold.
+124|Con 6 di <1>/vi do 3000 Gold.
+125|Scegli cosa consegnare.
+126|Ottenuti 600 Gold!
+127|Ottenuti 3000 Gold!
+128|Benvenuti! Dei viaggiatori, che rarità! Guardate pure.
+129|Lo sapete che certi attacchi hanno un elemento?
+130|Se colpisci il nemico con l'elemento a cui è debole...
+131|...il numero diventa rosso e il danno è maggiore!
+132|E se con R guardi i parametri del nemico...
+133|...vedi l'effetto degli elementi che hai già usato su di lui.
+134|Benvenuti! Mh? Facce nuove. Sono 30 Gold a notte.
+135|Avete dormito bene? Allora buon viaggio!
+136|Non avete abbastanza soldi. Mi dispiace, ma dovete andare.
+137|Oh? Tutto a posto? Se lo dite voi...
+138|Meglio preparare un po' di tutto, per sicurezza...
+139|Ma cosa compro...?
+140|Benvenuti! Ecco le nostre armi migliori. Guardate con calma.
+141|Benvenuti! Spero che troviate qualcosa di vostro gusto.
+142|Benvenuti! In viaggio servono gli oggetti giusti, no?
+143|Errore (flag di ricerca)
+144|Trovata un'erba!
+145|Non c'era niente.
+146|Oh... Avete trovato questo posto. Niente male, viandanti.
+147|Spiacente, ma qui non c'è nulla. Andate pure via... Mh?
+148|Ma tu sei Oyuki?
+149|Sì, nonnino!
+150|Senti, il capo è qui, vero? È ferito, no?
+151|Sì.
+152|Ma per prudenza resta nascosto finché le ferite non guariscono.
+153|Se è al sicuro, sono tranquilla. Allora noi andiamo!
+154|Mh
+155|A proposito, ho sentito...
+156|...che vai dal nuovo capo. Sta' attenta, Oyuki!
+157|Con quel capo, sta' molto attenta!
+158|Oh, avete cacciato quel capo? Bravissimi! Ora sono tranquillo.
+159|Ma voi siete...!
+160|Oyuki e gli altri mi hanno detto tutto. Vi sono debitore.
+161|E grazie anche per esservi presi cura di Oyuki.
+162|È un posto buio, ma riposatevi pure dalle fatiche del viaggio.
+163|Qui sarete sempre i benvenuti.
+164|Oh, bravi, avete trovato il passaggio sotterraneo!
+165|Come premio, tenete questo.
+166|E già che ci sono, pure questo.
+167|<1> e/<2>
+168|Allora? La fate la zuppa di miso?
+169|La zuppa di miso a colazione è indispensabile!
+170|...E......t......u......tto......./b......uio......... ETCIÙ!
+171|Gero? Mi è parso di sentire uno starnuto...
+172|Controlliamo se c'è qualcuno!
+173|Tama? Una torta alle fragole!? D-Dov'è?!
+174|Cerchiamo in questa stanza!
+175|n......o......n....../......m......i......v......
+176|...C'è qualcuno?
+177|...Nessuna presenza. Ma allora quella voce...
+178|Per sicurezza, perlustriamo la stanza.
+179|Kuuu ku ku ku~ Mi sa che qui c'è qualcuno.
+180|Mi sa che questa stanza va controllata.
+181|q........u.......i......./......d......e......n......
+182|Odo delle voci. Esaminiamo a fondo questa stanza.
+183|Lei è il nuovo capo, vero?!
+184|Esatto! Io sono il nuovo capo e...
+185|Non erano questi i patti!!
+186|Hiii!
+187|Voleva solo la reliquia, senza far danni! L'aveva promesso!
+188|Come ha potuto fare una cosa simile?! Non la perdono!!
+189|HIIII! M-Ma... quella promessa l'aveva fatta il capo di prima...
+190|Niente ma e niente se! Mi renda la reliquia! Subito! ORA!!
+191|Hiii!!
+192|Ma guarda! Abbiamo ospiti? Benvenuti!
+193|Ah! Madamigella Alea! Giusto in tempo!
+194|Q-Questi qui vogliono riprendersi la reliquia!
+195|Ma guarda, che guaio.
+196|...Eh? No, le dicevo che la reliquia...
+197|No, deve cacciarli via! Se no se la riprendono!
+198|Ah, voleva dire questo! Poteva spiegarsi subito...
+199|Ha l'aria da boss, ma mi manda in confusione...
+200|Heh... In battaglia vince chi colpisce per primo! Sei mi...
+201|Ma che...?! Perché dal soffitto è caduto un catino?!
+202|Ma guarda! Lì, per puro caso, c'era una trappola col catino.
+203|Ma che storia è?! Ce n'è più di uno?!
+204|Ma guarda! Per puro caso, lì ce n'erano altre tre.
+205|CASO UN CORNO!!
+206|Mmh... Pare che quella ragazza possa manovrare la fortuna.
+207|Può succedere di tutto. Questo è un guaio...
+208|E allora ci dia una mano, signor Dio!
+209|Il plotone Keroro non arretra davanti a una che ha solo fortuna!
+210|Che grande, sergente! È fantastico!
+211|Plotone Keroro, carica!
+212|Ma guarda! Ho perso.
+213|Altro che "ma guarda, ho perso"!
+214|Donna, preparati! Non te ne andrai liscia!
+215|Ma guarda! Per puro caso si è alzato il vento! Aaah~
+216|Madamigella Alea! Aspetti! Non mi lasci qui!
+217|Non ci scappi! Restituisci la reliquia!!
+218|HIIII! Mi ha solo ingannato col suo potere sulla fortuna!
+219|Scusate! Vi rendo la reliquia! Prendetela pure!
+220|<1>: ottenuto! È uno/dei tre equipaggiamenti leggendari!
+221|È questo l'equipaggiamento leggendario? Me lo provo un po'!
+222|Tamama indossa <1>!
+223|M-Mi è sembrato di sentire una musichetta inquietante...
+224|Ho controllato: se lo indossa chi non è compatibile...
+225|...resta maledetto. Chissà che succederà... Ku ku ku~
+226|Kururu, certe cose me le deve dire PRIMA!
+227|Maresciallo Kururu, lei lo sapeva e ha taciuto apposta, vero?
+228|Che tipo impossibile. Lascia che ti tolga io la maledizione.
+229|Ah... Scusa, scusa. Mi sa che adesso sei ancora più maledetto.
+230|COSA?! Ehi, tu! Che mi hai fatto, EH?!
+231|Stavo solo scherzando. Con te ci si diverte proprio.
+232|Ecco, ora sei a posto.
+233|La maledizione di Tamama è svanita!
+234|Bene, io comincio a essere stanco. Signori, si torna a casa.
+235|Ah! Quello è...
+236|C'era quasi! Peccato, sergente. Le è scappato!
+237|Siamo giunti tardi...
+238|Mmh... Quel mostro era al servizio dei pirati.
+239|Avranno messo i mostri nei canali per coprirsi le spalle.
+240|Mi sa che abbiamo a che fare con gente tosta. Ku ku ku~
+241|Mh? Ma quella...!
+242|Il capo dei pirati è una donna...? E quel bracciale!
+243|I pirati, dopo un assalto, non si fanno vedere per un po'...
+244|...quindi ora siamo al sicuro. Bravo il mio bodyguard, zietto!
+245|Gero? Il lavoro è già finito? Allora...
+246|Sì. Potete usare liberamente la nave del Capitano.
+247|Geroo! Così la ricerca può continuare!
+248|Però il debito del Capitano non è affatto cancellato!
+249|Gli concedo solo una proroga. Riferiteglielo!
+250|...cioè, tipo, rateizzazione?
+251|Capitano! Il capo di quei pirati pareva una donna.
+252|E portava lo stesso bracciale...
+253|...di Alea, quella del villaggio dei ninja!
+254|Alea cercava gli equipaggiamenti leggendari. Forse anche costei...
+255|Mh... Alea e quella piratessa potrebbero essere in combutta.
+256|Beh, per ora riportiamo la nave al Capitano!
+257|Il Capitano farà i salti di gioia!
+258|Però, comoda la benedizione delle sirene! Si respira pure sott'acqua!
+259|La diamo solo a persone speciali. Voi ci avete salvate.
+260|E scusate se vi ho scambiati per compagni della piratessa.
+261|Per farmi perdonare, prendete questo.
+262|<1>: ottenuto!
+263|Aggiunto il supporto di Momoel!
+264|L'importante è esserci chiariti!
+265|Una piratessa comparsa da poco continua ad assalire la città.
+266|Cantavo proprio per tenere lontane le loro navi...
+267|Ma nella confusione di prima i pirati hanno rubato...
+268|...la pistola leggendaria, la reliquia di noi sirene.
+269|Una pistola leggendaria!
+270|Per caso codesta piratessa portava un bracciale come questo?
+271|Sì! Sì! Proprio quello!
+272|Senza volerlo, siamo arrivati alla piratessa e a un pezzo leggendario!
+273|Certo che è identica alla nostra Momocchi!
+274|E poi questa Momocchi ha la coda proprio come me!
+275|Oh, è vero! La coda~ La codaaa~ Abbiamo la codaaa~
+276|Anche la sosia di Momoka va d'amore e d'accordo con Tamama.
+277|La codaaa~ La cooodaaa~ Ooo...
+278|Sergente, tutto bene?! Le è volata via l'anima!
+279|...Eh? M-Me la sono vista brutta!
+280|P-Per un attimo ho visto davanti a me una fabbrica di Gunpla!
+281|Meno male che non era una luce.
+282|Ma voi e i pirati da dove siete passati per arrivare in città?
+283|In questa baia possono entrare solo le sirene.
+284|Forse anche i pirati passano dalla grotta dove siamo finiti noi.
+285|Se gli estranei entrano liberamente, la nostra pace è finita...
+286|Soldato Tamama, facciamoci in quattro per la signorina Momoel!
+287|Che forte, sergente! Proteggeremo noi le sirene!
+288|Davvero?! Vi prego!
+289|Allora torniamo subito alla grotta a dare la caccia ai pirati!
+290|Geroo! È questo il villaggio dei ninja?!
+291|Sembra più che altro un villaggio di pescatori...
+292|Uffa! Questo non è il villaggio dei ninja!
+293|Quello è nel bosco vicino alla Valle della Notte Eterna!
+294|Uffa! Vi ho detto che non è questo!
+295|Presto!
+296|Geroo! È questa la villa del capo?!
+297|...Ma se siamo all'aperto!
+298|Uh? E io... che ci faccio qui?
+299|Sergente, si riprenda!
+300|Ma si può sapere che combini?
+301|Riprenditi, capo~
+302|Capitano...
+303|La villa del capo è al centro del villaggio dei ninja.
+304|Sergente, questa gag comincia a stancare...
+305|Ehi, Keroro! Quanto ancora vuoi giocare?!
+306|Kuuu ku ku. Tu non ti stanchi mai, eh, capo?
+307|Non c'è tempo per i giochi, capitano!
+308|Un villaggio di pescatori! Mmh, che buona l'aria di mare!
+309|Sergente, qui troveremo una nave per attraversare il mare!
+310|Vado a chiedere! Ehm, scusiii!
+311|Eh? Una nave? Qui abbiamo ben altro a cui pensare!
+312|Siete d'impiccio! Su, sparite!
+313|Uno chiede con gentilezza e tu mi prendi in giro, EH?!
+314|Su, su, Tamama, calmati...
+315|Pazienza. Proviamo altrove.
+316|Volete salire a bordo?
+317|Allora saliamo subito sulla nave!
+318|Verso il mare aperto! Avantiii!
+319|Gero!? E q-questo che ci fa qui?
+320|È vero! Che viva qui?
+321|È strano. Questo dovrebbe essere il mondo del gioco.
+322|Si sarà infilato nel teletrasporto insieme a noi.
+323|Ora che ci penso, io e Tamama...
+324|...facevamo l'okonomiyaki spaziale FX Special e ci è scappato!
+325|Forse è proprio quello, sergente!
+326|Gero! Caso risolto! Allora andiamo!
+327|Questo è il paese dei pescatori.
+328|La casa del sindaco è vicino all'emporio.
+329|È quella col recinto e il cane davanti alla porta.

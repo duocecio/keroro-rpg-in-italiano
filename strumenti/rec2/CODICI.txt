@@ -1,0 +1,81 @@
+0|Combo Beginner|Combo di almeno 25 colpi. Il minimo indispensabile: è solo il primo passo!
+1|Combo User|Combo di almeno 50 colpi. Sei quasi a metà: ora si comincia sul serio!
+2|Combo Master|Combo di almeno 100 colpi. Affinati ancora e punta alla combo suprema!
+3|Cacciatesori|Hai trovato tutti i tesori di Keparou! Sei tu il cacciatore leggendario!
+4|Wonder Chef|Sai tutto della cucina. Nessuno shogun può trattenersi dal gridare "buono!".
+5|Kero-monking|Bestiario completo! Conosci ogni mostro come il palmo della tua mano.
+6|CollezionistaKC|Hai tutte le KeroCa, raccolte con ogni mezzo. Sei un modello per i collezionisti.
+7|Equilibrista|Tutti i compagni allo stesso livello: vi aiutate a vicenda come veri avventurieri.
+8|Berserk|256 battaglie vinte a "Unknown". Neanche il Re Demone se l'aspettava.
+9|Sergente|Sergente pigro che adora giochi e Gunpla. Al momento giusto è affidabile! Forse...
+10|Samurai|Costume della zona samurai. Spada in pugno, i cattivi li taglia in due!
+11|Re dei Pirati|Costume della zona pirati. Teschio al vento: si sente un gran pirata!
+12|Eroe|Costume della zona cavalieri. Guidato dalla leggenda, ora si alza in piedi...
+13|Livello 25|Sei arrivato al livello 25! Sei solo all'inizio: combatti e punta più in alto!
+14|Livello 50|Sei arrivato al livello 50! Ormai sai combattere, ma occhio: il mondo è pieno di nemici tosti!
+15|Livello 100|Sei arrivato al livello 100! Non lasci scampo: sembri un dio della guerra.
+16|Livello 125|Sei arrivato al livello 125! Per crescere ancora, alza la difficoltà!
+17|Livello 150|Sei arrivato al livello 150! Per andare oltre servono impegno e ingegno!
+18|Livello 175|Sei arrivato al livello 175! Il tuo stile da maestro incanta tutti.
+19|Livello 200|Sei arrivato al livello 200! Sei il numero uno! Ma i nemici non saranno troppo facili?
+20|Un Solo Cuore|La fiducia è tornata: tutto il plotone si rialza unito contro il nemico!
+21|Migliore Amico|Per aiutare un amico passa nel fuoco, nell'acqua e pure nelle trappole dei pirati!
+22|Re Palloncini|Tempo record a Scoppiapalloncini. I bambini lo guardano ammirati.
+23|Hustler|Ha battuto i campioni dell'arena. La sua forza ricorda certi colossi muscolosi.
+24|Duel King|Ha battuto i Quattro Re delle KeroCa. Ma nel mondo ci sarà qualcuno di più forte?
+25|Soldato|Doppia personalità, ama i dolci e il sergente. È carino, ma se si arrabbia...
+26|Ashigaru|Costume della zona samurai. Agile, con la lunga lancia fa strage di nemici!
+27|Distruttore|Costume della zona pirati. Un suo colpo manda in pezzi qualunque cosa.
+28|Combattente|Costume della zona cavalieri. Contro i nemici forti non sta più nella pelle.
+29|Livello 25|Sei arrivato al livello 25! Sei solo all'inizio: combatti e punta più in alto!
+30|Livello 50|Sei arrivato al livello 50! Ormai sai combattere, ma occhio: il mondo è pieno di nemici tosti!
+31|Livello 100|Sei arrivato al livello 100! Non lasci scampo: sembri un dio della guerra.
+32|Livello 125|Sei arrivato al livello 125! Per crescere ancora, alza la difficoltà!
+33|Livello 150|Sei arrivato al livello 150! Per andare oltre servono impegno e ingegno!
+34|Livello 175|Sei arrivato al livello 175! Il tuo stile da maestro incanta tutti.
+35|Livello 200|Sei arrivato al livello 200! Sei il numero uno! Ma i nemici non saranno troppo facili?
+36|Un Solo Cuore|La fiducia è tornata: tutto il plotone si rialza unito contro il nemico!
+37|Cupido|Aiuta un'amica innamorata creando l'occasione. Il resto tocca a lei.
+38|Grappler|Ha battuto i campioni dell'arena. Si è risvegliata la sua vera forza di lottatore.
+39|Caporale|Con le armi da fuoco non ha rivali, ma è una testa dura. Fin troppo serio.
+40|Ronin|Costume della zona samurai. L'aria di chi è uscito vivo da mille battaglie.
+41|Re Cannoniere|Costume della zona pirati. Cento colpi, cento centri: nessuno gli sfugge.
+42|Soldato Pesante|Costume della zona cavalieri. Corazza spessa e armi potenti: non arretra mai.
+43|Livello 25|Sei arrivato al livello 25! Sei solo all'inizio: combatti e punta più in alto!
+44|Livello 50|Sei arrivato al livello 50! Ormai sai combattere, ma occhio: il mondo è pieno di nemici tosti!
+45|Livello 100|Sei arrivato al livello 100! Non lasci scampo: sembri un dio della guerra.
+46|Livello 125|Sei arrivato al livello 125! Per crescere ancora, alza la difficoltà!
+47|Livello 150|Sei arrivato al livello 150! Per andare oltre servono impegno e ingegno!
+48|Livello 175|Sei arrivato al livello 175! Il tuo stile da maestro incanta tutti.
+49|Livello 200|Sei arrivato al livello 200! Sei il numero uno! Ma i nemici non saranno troppo facili?
+50|Un Solo Cuore|La fiducia è tornata: tutto il plotone si rialza unito contro il nemico!
+51|Cavaliere Rosso|Ha la fiducia della principessa. Le promesse le mantiene a costo della vita.
+52|Berserker|Ha battuto i campioni dell'arena. Ha gettato la ragione: combatte d'istinto.
+53|Maresciallo|Adora dare fastidio alla gente. Ma inventa strane macchine: è un genio.
+54|Medicastro|Costume della zona samurai. Più che curare, sa fare il curry.
+55|Re degli Abissi|Costume della zona pirati. Esplora e dà supporto dal fondo del mare.
+56|Prestigiatore|Costume della zona cavalieri. Sembra un mago, ma fa solo giochi di prestigio.
+57|Livello 25|Sei arrivato al livello 25! Sei solo all'inizio: combatti e punta più in alto!
+58|Livello 50|Sei arrivato al livello 50! Ormai sai combattere, ma occhio: il mondo è pieno di nemici tosti!
+59|Livello 100|Sei arrivato al livello 100! Non lasci scampo: sembri un dio della guerra.
+60|Livello 125|Sei arrivato al livello 125! Per crescere ancora, alza la difficoltà!
+61|Livello 150|Sei arrivato al livello 150! Per andare oltre servono impegno e ingegno!
+62|Livello 175|Sei arrivato al livello 175! Il tuo stile da maestro incanta tutti.
+63|Livello 200|Sei arrivato al livello 200! Sei il numero uno! Ma i nemici non saranno troppo facili?
+64|Un Solo Cuore|La fiducia è tornata: tutto il plotone si rialza unito contro il nemico!
+65|Amici per Onda|Ci si capisce senza parole. Con un amico così, forse riesce persino a parlare...
+66|Battle Master|Ha battuto i campioni dell'arena. Ha sia la forza sia la strategia.
+67|Appuntato|Buono, ama la natura di Pekopon. Si nota poco: lo dimenticano o lo ignorano.
+68|Capo Ninja|Costume della zona samurai. Si fa notare molto più del solito.
+69|Pirata dei Cieli|Costume della zona pirati. Perlustra dall'alto e fa da esca.
+70|Assassino|Costume della zona cavalieri. Si nasconde nel buio e colpisce il male.
+71|Livello 25|Sei arrivato al livello 25! Sei solo all'inizio: combatti e punta più in alto!
+72|Livello 50|Sei arrivato al livello 50! Ormai sai combattere, ma occhio: il mondo è pieno di nemici tosti!
+73|Livello 100|Sei arrivato al livello 100! Non lasci scampo: sembri un dio della guerra.
+74|Livello 125|Sei arrivato al livello 125! Per crescere ancora, alza la difficoltà!
+75|Livello 150|Sei arrivato al livello 150! Per andare oltre servono impegno e ingegno!
+76|Livello 175|Sei arrivato al livello 175! Il tuo stile da maestro incanta tutti.
+77|Livello 200|Sei arrivato al livello 200! Sei il numero uno! Ma i nemici non saranno troppo facili?
+78|Un Solo Cuore|La fiducia è tornata: tutto il plotone si rialza unito contro il nemico!
+79|Cuori Uniti|Due cuori in sintonia si capiscono senza parole. Tanto più se si vogliono bene.
+80|Acrobata|Ha battuto i campioni dell'arena. Così veloce che nessuno lo prende.

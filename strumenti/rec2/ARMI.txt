@@ -1,0 +1,160 @@
+0|Bastone|Arma dal nobile lignaggio: pare che un eroe la impugnasse alla partenza.
+1|Katana|La spada più amata e diffusa nella zona dei samurai.
+2|Lama Nera|Spada magnetica: la sua forza allevia mal di schiena e di spalle.
+3|Dotanuki|Famosa perché spacca persino gli elmi dei generali.
+4|Falx|Spada dalla lama ricurva come una falce.
+5|Sciabola Marina|Temprata nell'acqua di mare, non arrugginisce. Ha il potere dell'acqua.
+6|Lama Cristallo|Spada trasparente ricavata dal cristallo. [Velocità un po' su]
+7|Spada d'Acqua|Lunga spada benedetta dallo spirito dell'acqua. [Acqua: danni un po' ridotti]
+8|Spada Lunga|"Ogni spada comincia e finisce con la spada lunga." [Difesa un po' su]
+9|Spada a Vapore|Spada in stile steampunk, imponente e sempre calda.
+10|Spada Platino|Splendida spada di platino, dal taglio perfetto. [Fortuna un po' su]
+11|Spada di Vento|Spada magica avvolta dal vento, a tre velocità. [Velocità un po' su]
+12|Talwar|Di acciaio wootz, maneggevole: i nomadi la portano per difesa.
+13|Spada Ghiaccio|Tutta di ghiaccio: a tenerla troppo vengono i geloni. [Difesa un po' giù]
+14|Yatsurugi|La spada più famosa del mondo, forgiata dal fabbro Yatsurugi.
+15|Spada Mithril|Lunga spada di mithril. Costa troppo e resta sempre a prendere polvere.
+16|Lama d'Aria|Spada magica con la lama di vento compresso.
+17|Scimitarra|Spada a mezzaluna amata dai pirati. [Velocità un po' su]
+18|Aquagram|Spada azzurra abitata dallo spirito dell'acqua. Sceglie lei il padrone.
+19|Laevateinn|Copia della spada divina che distrusse il mondo. L'originale non esiste più.
+20|Excalibur|Una delle armi leggendarie che sigillarono il Re Demone. [Più PV]
+21|Flamberga|Spada benedetta dal fuoco, a forma di fiamma. [Fuoco: danni un po' ridotti]
+22|Serpe di Terra|Spada a serpente: si piega e sferza come una frusta. [Veleno meno probabile]
+23|Katana Pesce|Strana katana a forma di pesce, fatta da un cuoco di sushi. [Molti più PV]
+24|Dymlos|C'è inciso "Swordian Dymlos". Ha il potere del fuoco. [Fuoco: danni un po' ridotti]
+25|Seiryu|La spada suprema del dio azzurro, signore dell'acqua. [Acqua: danni un po' ridotti]
+26|Sciabola Moai|Ha la forza dei moai, ma in cambio sacrifica i CC. [Velocità giù]
+27|Lama Terrestre|Assorbe la forza della terra e si ripara da sola. [Terra: danni un po' ridotti]
+28|Spada Replica|Copia della spada leggendaria: un ricordino del Negozio Punti.
+29|Sciabola Proton|Spada laser montata anche sulla Power Suit di Natsumi.
+30|Vatras|Spada di un'altra dimensione, amata da un principe e dalla sua cavaliera alata.
+31|Spada di Luce|Leggendaria spada che rischiara il buio: colpisce alla velocità della luce.
+32|Bende|Fasciatura per proteggere le mani, in speciale materiale keroniano.
+33|Bracciali Pelle|Bracciali leggeri, amati da chi va a incontrare il più forte.
+34|Bracciali Ninja|Leggeri e robusti, specialità del villaggio ninja. [Velocità un po' su]
+35|Bracciali Ferro|Bracciali di piastre di ferro, regolati per i lottatori.
+36|Pugno a Catena|Tirapugni di catena, leggerissimo e robusto.
+37|Artigli Crist.|Artigli trasparenti ricavati dal cristallo. [Velocità un po' su]
+38|Pugno Marino|Tirapugni di un raro minerale degli abissi. [Acqua: danni un po' ridotti]
+39|Uncino Pirata|L'uncino preferito da tanti capitani pirata. [Fortuna un po' giù]
+40|Pugno a Vapore|Tirapugni in stile steampunk, imponente e sempre caldo.
+41|Pugno Platino|Tirapugni di platino: bello e potente. [Fortuna un po' su]
+42|Pugno di Vento|Tirapugni magico avvolto dal vento, a tre velocità. [Velocità un po' su]
+43|Pugno Ghiaccio|Tutto di ghiaccio: a tenerlo troppo vengono i geloni. [Difesa un po' giù]
+44|Pugno da Guerra|Fatto solo per combattere i mostri. Mai puntarlo sulle persone! [Difesa giù]
+45|Shell Bullet|Robusto tirapugni ricavato dal guscio di un paguro corazzato. [Difesa su]
+46|Bracciali Guerr.|Bracciali di un maestro, pieni della sua volontà. [Paura meno probabile]
+47|Pugno d'Ottone|Sembra oro, ma è ottone. Ci cascano tutti.
+48|Bracciali Vento|Stringendo il cristallo, il vento avvolge le mani di chi li porta.
+49|Pugno Mithril|Tirapugni di mithril. Caro e invenduto: pochi negozi lo tengono.
+50|Pugno Audace|Basta indossarlo per sentire il coraggio salire dal cuore. [PV un po' su]
+51|Pugno Trivella|La sua trivella spacca le rocce e, si dice, il cielo. [Pietra meno probabile]
+52|Hercules|Una delle armi leggendarie che sigillarono il Re Demone. [Più PV]
+53|Bracciali Talpa|Bracciali speciali per scavare buche. [Terra: danni un po' ridotti]
+54|Artigli Elettr.|La corrente stimola le mani e accresce la forza. [Paralisi meno probabile]
+55|Zanne di Fuoco|Potente tirapugni col potere del drago di fuoco, sempre in fiamme.
+56|Kaiser Geass|L'arma di un ragazzo che lottò tra enormi rovine per salvare la sorella.
+57|Byakko|I bracciali supremi del dio bianco, signore del nulla. [KO meno probabile]
+58|Artigli Moai|Hanno la forza dei moai, ma in cambio sacrificano i CC. [Velocità giù]
+59|Pugno Rovente|La superficie, a migliaia di gradi, brucia sempre. [Fuoco: danni un po' ridotti]
+60|Pugno Ora Ora|A ogni pugno viene voglia di gridare "ORA ORA!" e di mettersi in posa...
+61|Mano di Dio|Abbaglia, tira pugni a raffica e ha una potenza divina.
+62|Pugno di Ferro|Premio del torneo di lotta della Mishima Zaibatsu. No, non è di ferro.
+63|Pugno Cosmico|Dicono che permetta di tirare pugni veloci come meteore.
+64|Fionda|Lancia palline con la forza dell'elastico. Per autodifesa.
+65|Archibugio|Fucile amato da sempre nella zona dei samurai. Non se ne fanno più.
+66|Schioppo|Ha preso il posto dell'archibugio: un fucile dal prezzo onesto.
+67|Fucile Caccia|Il preferito dei cacciatori: maneggevole e perfetto per la caccia.
+68|Derringer|Pistolina che sta nel palmo della mano, ma potente e pratica.
+69|Trador|Fucile speciale di una piccola tribù. Per usarlo serve la mano giusta.
+70|Fucile Crist.|Trasparente, di cristallo: bello ma fragile. [Velocità un po' su]
+71|Pistola Aqua|Abitata dallo spirito dell'acqua, si lega al cuore. [Acqua: danni un po' ridotti]
+72|Railgun|Spara plasma ad alta velocità. È un prototipo: poca potenza. [Velocità un po' giù]
+73|Fucile Platino|Così ben decorato che spesso finisce in vetrina. [Fortuna un po' su]
+74|Fucile Tempesta|Fucile magico che spara vento. Mai più ricaricare! [Velocità un po' su]
+75|Fucile Deserto|Compatta la sabbia e la spara. E di sabbia ce n'è all'infinito.
+76|Garand|Il fucile che si sta diffondendo tra la fanteria.
+77|Susanoo|Fucile da esorcista che scaccia il male. Leggero e pratico.
+78|Hokage|Piccolo fucile da ninja: spara proiettili di fuoco. [Velocità su]
+79|Fucile Mithril|Caro e difficile da curare, ma molto potente.
+80|Fucile Sisma|Spara con un rombo di terremoto. Potenza enorme.
+81|Scorpion|Per soldati speciali. Rinculo tremendo: non è per tutti. [Velocità giù]
+82|Petronel|Leggero e a lunga gittata, amato dalla cavalleria. [Velocità su]
+83|Fenrir|Fucile vivente che ruggisce. Va nutrito tre volte al giorno.
+84|Ragnarok|Una delle armi leggendarie che sigillarono il Re Demone. [Più PV]
+85|Vulture|Il fucile da caccia migliorato: più forte e più maneggevole.
+86|Moschetto|Un tempo era l'arma ufficiale della marina. Ora lo usano in pochi.
+87|Fucile Flare|Grande fucile carico della forza del sole. Radioattivo: pericoloso!
+88|Element Barrel|Potente fucile di un sicario infallibile. [Danni magici molto su]
+89|Suzaku|Il fucile supremo del dio rosso, signore del fuoco. [Fuoco: danni un po' ridotti]
+90|Fucile Moai|Ha la forza dei moai, ma in cambio sacrifica i CC. [Velocità giù]
+91|Fucile Ghiaccio|Fucile magico che spara ghiaccio. Un po' lento a raffica.
+92|Guncon|Si ricarica sparando fuori dallo schermo.
+93|Big Magnum|Canna larga e guscio duro. Anche i proiettili sono extra large.
+94|DG-X|Coppia di potenti pistole usate da un guerriero bianco di un altro mondo.
+95|Kerberos|Fucile spinto al limite della raffica. La potenza, però, è quel che è.
+96|Vinile|Il nostalgico suono analogico scalda il cuore.
+97|Disco Legno|Disco di Giove. In mano ai puri di cuore mostra la sua vera forza.
+98|Disco Pietra|Disco di pietra dall'antico potere, ormai perduto.
+99|Disco Raze|Contiene un'onda sonora che distrugge le cose. E dà fastidio. [Difesa un po' giù]
+100|Disco Fiamma|Disco con un leone rosso, col potere del fuoco.
+101|ROM Folle|Disco dal ritmo che scuote l'anima, pieno di cuori. [Danni magici un po' su]
+102|ROM Cristallo|Disco trasparente di cristallo, con l'adesivo "Fragile". [Velocità un po' su]
+103|ROM Freezer|Dati del colosso che protegge i ghiacci. [Acqua: danni un po' ridotti]
+104|ROM Flare|Disco carico della forza del sole. Radioattivo: pericoloso!
+105|Disco a Vapore|Disco in stile steampunk, imponente e sempre caldo.
+106|Disco Platino|Disco di platino dal bordo affilato: attenti alle dita. [Fortuna un po' su]
+107|Disco di Vento|Disco magico avvolto dal vento, a tre velocità. [Velocità un po' su]
+108|Disco Ghiaccio|Tutto di ghiaccio: a tenerlo troppo vengono i geloni. [Difesa un po' giù]
+109|ROM Beta|Versione migliorata della ROM Alfa. Ancora da mettere a punto.
+110|Disco Ambra|Strano disco d'ambra dal ritmo antico. [Danni magici su]
+111|Disco Mithril|Disco di mithril. Chi lo sa usare è più raro del mithril.
+112|Disco Terra|Esiste dalla nascita di questo pianeta. Ha il potere della terra.
+113|ROM Poseidon|Disco giunto da una cometa enorme. Ha il potere di un dio. [Danni magici su]
+114|ROM Duello|Contiene la memoria di mille duellanti. È sempre il tuo turno! [Fortuna un po' su]
+115|ROM Master|Versione definitiva della ROM Beta: sangue, sudore e lacrime.
+116|Aegis|Una delle armi leggendarie che sigillarono il Re Demone. [Più PV]
+117|ROM Ciclone|Ha registrato una tempesta e può scatenarla. [Vento: danni un po' ridotti]
+118|Disco Lotta|Contiene un programma da battaglia: sveglia i geni. [Paura meno probabile]
+119|Disco Servitore|Lo abita uno spirito che solo i puri vedono. [Danni magici molto su]
+120|Angel Halo|Arma sacra che una sacerdotessa impugnò per salvare il mondo.
+121|Genbu|Il disco supremo del dio nero, signore della terra. [Terra: danni un po' ridotti]
+122|ROM Moai|Ha la forza dei moai, ma in cambio sacrifica i CC. [Velocità giù]
+123|Disco Segreto|Gli scontri dei maestri della storia. Riassunto in sole tre ore.
+124|ROM Alfa|Disco speciale fatto per i test.
+125|Disco Tesoro|Singolo di debutto dell'idol spaziale Sumomo. Prezzo spaziale.
+126|IM@S|Produci idol dalle mille personalità! [Molti più PV]
+127|Disco Infinito|Il suo suono supercool stimola il cervello e libera forza infinita.
+128|Shinobigatana|La spada ninja di Dororo. In questo mondo è meno potente.
+129|Tanto|Katana corta e comoda, molto usata per difendersi.
+130|Kodachi|Un celebre ninja combatteva con due di queste.
+131|Tsuchigumo|Piccola katana che sigillò un demone. [Terra: danni un po' ridotti]
+132|Higonokami|Piccola ma affilata. Si piega e sta in tasca.
+133|Lama Pirata|Spadino amato dai pirati: comodo da usare a bordo.
+134|Daga Cristallo|Coltello trasparente ricavato dal cristallo. [Velocità un po' su]
+135|Coltello Aqua|Coltello magico con la lama d'acqua. [Acqua: danni un po' ridotti]
+136|Coltello Vapore|Coltello in stile steampunk, imponente e sempre caldo.
+137|Daga Platino|Così decorata da valere come opera d'arte. [Fortuna un po' su]
+138|Daga di Vento|Daga magica avvolta dal vento, a tre velocità. [Velocità un po' su]
+139|Lama Deserto|Lama di sabbia compressa: se si rompe si riforma subito.
+140|Cardo|Coltello a un taglio di una piccola tribù. Piccolo e comodo.
+141|Hyoketsumaru|Strana katana che emana gelo e ghiaccia tutto ciò che tocca.
+142|Lama Mithril|Coltello di mithril, molto richiesto dai collezionisti.
+143|Stiletto d'Aria|Coltello con la lama di vento. È cortissimo. [Difesa un po' giù]
+144|Daga di Marte|Coltello giunto da una stella. Lo abita il dio del fuoco.
+145|Daga d'Ottone|Sembra d'oro, ma è d'ottone. Fa molta scena.
+146|Lama di Tuono|Lama magica avvolta dai fulmini, tutta a zigzag.
+147|Lama Assassina|Coltello affilato di un sicario, leggero e pratico. [Fortuna un po' giù]
+148|Amanomurakumo|Una delle armi leggendarie che sigillarono il Re Demone. [Più PV]
+149|Lama Ardente|Coltello magico di fuoco. A usarlo troppo si scioglie il manico.
+150|Kazemaru|Kodachi magica, resa più forte dal potere del vento.
+151|Shishimaru|Spada magica e intelligente. Chissà perché, adora i chikuwa. [Danni magici molto su]
+152|Chizakura|Katana di una ragazza vissuta da ninja. La lama è rossa come il sangue.
+153|Kirin|La katana suprema del dio giallo, signore del tuono. [Vento: danni un po' ridotti]
+154|Katana Moai|Ha la forza dei moai, ma in cambio sacrifica i CC. [Velocità giù]
+155|Spada Azoth|Potente spada magica con inciso "Azoth" sull'impugnatura.
+156|Prog Knife|Coltello usato da un certo automa: taglia con una forza speciale.
+157|Zantetsuken|Taglia in due anche il ferro. Non c'è nulla che non possa tagliare.
+158|Rekkimaru|Katana di un ninja cacciatore di demoni, col potere di Fuma.
+159|Ryuseimaru|Si maneggia alla velocità di una meteora. Una lama leggendaria.

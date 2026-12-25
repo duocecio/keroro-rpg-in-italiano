@@ -1,0 +1,153 @@
+#Cerchi magici
+I <red>cerchi magici</> hanno tre effetti: salvare, salvare e guarire, teletrasportare./Usali senza risparmio e l'avventura sarà più facile!
+#Tipi di cerchi
+<blue>Cerchio verde</>/Permette di salvare la partita.//<blue>Cerchio blu</>/Basta salirci sopra per recuperare tutto. Permette anche di salvare.
+<blue>Cerchio arancione</>/Porta fuori dal dungeon.//<blue>Cerchio viola</>/Teletrasporta in un altro punto della mappa.
+#Salvare sulla mappa
+Sulla mappa del mondo si può salvare dalla voce Sistema del menu.//Ma attenzione: a bordo di un mezzo non si può!
+#Accerchiamento
+Quando incontri i nemici, a volte spuntano da entrambi i lati: è l'<red>accerchiamento</>.
+#Squadra
+Nel menu Squadra scegli chi combatte. I tre a sinistra vanno in battaglia; i due a destra restano a guardare e ricevono metà dell'esperienza.
+Il personaggio in cima a sinistra è quello che controlli tu a inizio battaglia.
+#Visuale
+Puoi cambiare la visuale dalle Opzioni, oppure premendo <pad_r> mentre il menu di battaglia è aperto.//Le <red>visuali</> sono quattro:
+<blue>Bersaglio</>/Inquadra chi controlli e il nemico preso di mira.//<blue>Nemici</>/Inquadra chi controlli e tutti i nemici.
+<blue>Squadra</>/Inquadra tutti i compagni.//<blue>Tutti</>/Inquadra tutti i personaggi.
+#Difficoltà
+Si cambia dalle Opzioni, nel menu Sistema. Ci sono tre <red>difficoltà</>: facile, normale e difficile, con nemici via via più forti. Andando avanti nella storia potrebbero spuntarne di peggiori...
+#Modalità di controllo
+Premendo <pad_sl> nel menu principale o in battaglia cambi la <red>modalità di controllo</>. I personaggi che non controlli tu sono in Automatico.
+#Tipi di controllo
+<blue>Manuale</>/Controlli ogni azione del personaggio.//<blue>Semiautomatico</>/Controlli tu, ma quando attacchi la distanza dal nemico si regola da sola.
+<blue>Automatico</>/Il personaggio combatte da solo, seguendo la strategia scelta nel menu Strategia.
+#Muoversi in lotta
+<blue>Movimento</>/Con <arrow_r> vai a destra, con <arrow_l> a sinistra./<blue>Salto</>/In Semiautomatico premi <pad_y>+<arrow_u>, in Manuale basta <arrow_u>.
+#Fuggire
+Per fuggire vai verso il bordo dello schermo e continua a correre verso l'esterno: sulla testa appare la barra di fuga. Quando è piena, sei in salvo.
+Attenzione: da certe battaglie non si può fuggire!
+#Attacco base
+Con <pad_a> attacchi i nemici. Insieme a <arrow_d> o <arrow_u> fai attacchi bassi o montanti.
+#Combo
+Premendo a tempo i tasti di attacco e delle tecniche, i colpi si legano tra loro: è una <red>combo</>. Attacca a tutto spiano e punta a combo lunghissime!
+#Chain Capacity (CC)
+@GUIDE_CC
+La Chain Capacity (CC) serve per tante azioni diverse. Finché hai CC puoi legare un'azione all'altra.
+I CC tornano da soli quando non fai azioni che li consumano./Attenzione: durante lo scatto e altre azioni speciali non tornano!
+#Guardia
+Con <pad_y> pari gli attacchi e subisci meno danni./La guardia non consuma CC: prendi l'abitudine di usarla spesso!
+#Guardia perfetta
+Se pari proprio nell'istante in cui arriva il colpo, subisci ancora meno danni e ti rimetti subito in movimento.
+#Scatto
+In guardia, premi due volte di fila <arrow_l> o <arrow_r> per fare uno <red>scatto</>. Mentre scatti sei invulnerabile per un breve momento.
+#Cambio bersaglio
+Con <pad_r> cambi il nemico preso di mira. Mira bene e la battaglia sarà più facile!
+#Dati dei nemici
+Tenendo premuto <pad_r> vedi i dati del nemico. Con <arrow_lr> passi agli altri nemici. Se premi <pad_a> mentre guardi i dati, torni in battaglia con quel nemico come bersaglio.
+#Cambio personaggio
+Con il menu di battaglia aperto premi <pad_l> per cambiare il personaggio che controlli. Provali tutti!
+#Tecniche
+Con <pad_b> usi le potenti tecniche assegnate nel menu Tecnica. Puoi legarle agli attacchi base e tra loro: crea la tua serie di colpi personale!
+#Secondo set
+Nel menu Tecnica c'è un secondo set: ora puoi assegnare 8 tecniche. Con <arrow_lr> passi dal set 1 al set 2 e viceversa.
+Nel menu principale, con <pad_st> cambi il modo di comando, cioè i tasti per usare le tecniche del set 2.
+#Modi di comando
+<blue>Modo A</>/È quello iniziale./Le tecniche del set 1 si usano con <pad_b>, quelle del set 2 con <pad_a>.
+<blue>Modo B</>/Le tecniche del set 1 si usano con <pad_b>, quelle del set 2 con <pad_l>+<pad_b>./Però BR e super mosse passano da <pad_l> a <pad_st>.
+#Tecniche in aria
+Certe tecniche si possono usare anche in aria. Le riconosci dall'icona <fly> in basso a destra nella descrizione.
+#Esperienza tecniche
+Usando una tecnica un certo numero di volte, la sua potenza aumenta. Usale spesso per affinarle!
+#Ordini ai compagni
+In battaglia, scegliendo dal menu la tecnica di un compagno, gli ordini di usarla. Con gli ordini giusti la vittoria è più vicina!
+#Supporto
+Tocca i pannelli dello schermo inferiore per chiamare i supporti. Prima di combattere, scegli quali portare nel menu Supporto.
+Ogni supporto consuma una quantità fissa di BT: tieni d'occhio quelli che ti restano.//Il BT si vede nella barra grande in basso a destra nel menu principale.
+In battaglia si vede invece nella barretta rosa a destra dei CC.
+#Elementi
+Certi attacchi hanno un elemento. Se colpisci un nemico nel suo punto debole, il numero dei danni diventa rosso ed è più alto del solito.
+Guardando i dati del nemico con <pad_r> vedi l'effetto degli elementi con cui l'hai già colpito.
+#Icone elementi
+Gli elementi sono indicati da icone:/<reg_fire> fuoco/<reg_ice> acqua/<reg_stone> terra/<reg_wind> vento
+#Effetto elementi
+L'effetto è indicato dal segno in basso a destra dell'icona. Se non c'è alcun segno, l'effetto è normale.//I segni sono nella pagina dopo.
+<reg_01> Danni x1.5/<reg_02> Danni x1.25/<reg_03> Danni x0.75/<reg_04> Danni x0.5
+#Barra BR
+@GUIDE_BR
+La barra BR si riempie colpendo e sconfiggendo i nemici e con tante altre azioni in battaglia.
+#Blazing Rise
+A barra BR piena, con <pad_l> attivi la <red>BR (Blazing Rise)</>. Durante la BR, tra le altre cose, i CC non calano. Usa le tecniche senza risparmio e lega un colpo dopo l'altro!
+#Super mossa
+Durante la BR, con <pad_l> scateni la <red>super mossa</>. È potentissima, ma non si può ripetere subito: tienila per il momento giusto!
+#Nome in codice
+Si sceglie nel menu Equipaggiamento e cambia le statistiche. Se ne ottengono con le battaglie, gli eventi e i minigiochi.
+#Tecniche cosplay
+Quando ottieni un cosplay impari le sue tecniche. Da lì in poi, salendo di livello, ne impari di nuove.
+#Cosplay in viaggio
+Scegliendo un nome in codice con effetto cosplay, il personaggio porta il costume anche sulla mappa.
+#Guardian
+Un Guardian migliora le statistiche di chi lo porta o gli dà abilità speciali.
+#Abilità
+Alcune sono legate ai Guardian, altre le imparano i personaggi. Ognuna ha un effetto diverso.
+#Abilità dei Guardian
+Sono le abilità che i Guardian hanno fin dall'inizio. Alcuni ne hanno fino a tre.
+#Abilità personali
+Sono le abilità che i personaggi imparano salendo di livello, al massimo tre. Quasi tutte sono diverse da quelle dei Guardian.
+#Caratteristiche
+Ogni personaggio, quando è lui a camminare sulla mappa, ha un <blue>pregio</> e un <blue>difetto</>.//I dettagli sono nelle pagine seguenti.
+<red>Keroro</>/<blue>Pregio</>/Quando la fortuna cambia, è più facile che diventi almeno discreta./<blue>Difetto</>/Camminando la squadra subisce più danni.
+<red>Tamama</>/<blue>Pregio</>/I nemici lasciano gli ingredienti un po' più spesso./<blue>Difetto</>/Si guadagnano un po' meno soldi.
+<red>Giroro</>/<blue>Pregio</>/Si guadagna un po' più esperienza./<blue>Difetto</>/In battaglia la Difesa di tutti cala un po'.
+<red>Kururu</>/<blue>Pregio</>/Si vedono gli oggetti nascosti nelle città./<blue>Difetto</>/Si cammina un po' più piano.
+<red>Dororo</>/<blue>Pregio</>/Si cammina un po' più in fretta./<blue>Difetto</>/Si finisce accerchiati più spesso.
+#Statistiche
+<blue>Attacco alto</>/Fai più danni ai nemici.//<blue>Difesa alta</>/Subisci meno danni dai nemici.
+<blue>Velocità alta</>/I nemici parano meno i tuoi colpi.//<blue>Buona fortuna</>/Succedono tante cose belle.
+#Fortuna
+Con una buona fortuna è più facile fare danni enormi e rubare oggetti ai nemici. E comprando KeroCa escono più carte rare.
+La fortuna cambia in tante occasioni: dopo una battaglia, dormendo in locanda...
+#Livelli di fortuna
+La fortuna ha otto livelli, dal migliore al peggiore:/<red>大大吉</> Eccezionale  <red>大吉</> Ottima/<red>中吉</> Buona       <red>吉</> Discreta/<red>末吉</> Così così   <red>微凶</> Scarsa/<red>凶</> Cattiva       <red>大凶</> Pessima
+#Statistiche in lotta
+Certe tecniche e magie cambiano per un po' le statistiche. Accanto al volto di chi ne subisce l'effetto compare l'icona corrispondente.
+#Tipi di effetto
+<icon02_01> Attacco su/<icon02_02> Attacco giù/<icon02_03> Difesa su/<icon02_04> Difesa giù/<icon02_05> Velocità su/<icon02_06> Velocità giù
+#Veleno
+È uno <blue>stato anomalo</>.//Col <red>veleno</> appare l'icona <icon01_01> sopra la barra dei PV, che calano da soli col passare del tempo.
+Passa a fine battaglia o col tempo, ma anche con magie e oggetti. Certe abilità lo impediscono.
+#Paralisi
+È uno <blue>stato anomalo</>.//Con la <red>paralisi</> appare l'icona <icon01_03> sopra la barra dei PV: ogni tanto ti blocchi e non puoi agire.
+Passa a fine battaglia o col tempo, ma anche con magie e oggetti. Certe abilità la impediscono.
+#Paura
+È uno <blue>stato anomalo</>.//Con la <red>paura</> appare l'icona <icon01_02> sopra la barra dei PV e i CC massimi scendono a 1.
+Passa a fine battaglia o col tempo, ma anche con magie e oggetti. Certe abilità la impediscono.
+#Pietra
+È uno <blue>stato anomalo</>.//Con la <red>pietra</> appare l'icona <icon01_04> sopra la barra dei PV e non puoi agire. Se tutta la squadra è di pietra, è Game Over.
+Passa a fine battaglia, ma anche con magie e oggetti. Certe abilità la impediscono.
+#Stordimento
+Con lo <red>stordimento</> non puoi fare nulla. Passa dopo un po' o a fine battaglia. Se premi <arrow> all'impazzata passa prima.
+#KO
+Con i PV a 0 sei <red>KO</> e non puoi fare nulla. Ti rialzi a fine battaglia, oppure con magie e oggetti.
+#Strategia
+Nel menu Strategia scegli l'azione base e le azioni prioritarie: così i compagni in Automatico si comportano come vuoi tu.
+#Strategia nei dettagli
+<blue>Azione base</>/Ce ne sono cinque. Chi è in Automatico la segue sempre.//<blue>Azioni prioritarie</>/Quando si verifica una certa condizione, vengono prima dell'azione base.
+Se ne possono scegliere fino a cinque: quelle più in alto vengono usate più spesso./Altre strategie si ottengono al negozio dei Punti Grado.
+#Formazione
+Nel menu Strategia decidi le posizioni di partenza in battaglia. Chi combatte in Automatico cerca di mantenere la formazione.
+#Cucina
+Con la ricetta e tutti gli ingredienti puoi cucinare un piatto, che si mangia subito e ha vari effetti. Dopo aver mangiato, bisogna combattere almeno una volta prima di mangiare ancora.
+Il curry però si può mangiare quante volte vuoi: fanne una scorpacciata e fai crescere le statistiche!
+#Effetti dei piatti
+I piatti sono di tre tipi, con effetti diversi.//I dettagli sono nelle pagine seguenti.
+<blue>Piatto principale</>/Ridà PV o alza una statistica per qualche battaglia. Accanto alla statistica compaiono <main_dish> e il numero di battaglie rimaste.
+Si può avere un solo aumento alla volta: se mangi un altro piatto dello stesso tipo, il nuovo effetto sostituisce il vecchio.
+<blue>Dolce</>/Riempie la barra BR.//<blue>Curry</>/Fa crescere le statistiche per sempre.
+#Punti Grado
+I <red>Punti Grado</> sono il voto al tuo modo di combattere. Se combatti bene ne ottieni tanti: per esempio mettendo a segno molti colpi di fila o vincendo in fretta.
+Puoi scambiarli con strategie e oggetti al negozio dei Punti Grado.
+#Ottenere Punti Grado
+Si ottengono in molti modi: colpendo, parando, sconfiggendo i nemici... Combatti con abilità e fanne una bella scorta!
+#Bestiario
+Raccoglie tutti i mostri affrontati finora, con gli oggetti che lasciano e altro.//Accanto a certe voci appare <mania>.
+Quei dati compaiono solo combattendo a una difficoltà che si sblocca in un certo modo.

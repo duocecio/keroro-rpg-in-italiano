@@ -1,0 +1,176 @@
+#Field/Script/Fld_00/Idx_00/Event.dat
+1559|Si vede il cratere sottomarino.
+1740|Si vede il cratere sottomarino.
+1873|Gero... Di tuffi in mare ne ho abbastanza...
+2975|Mh? Nebbia... Meglio rallentare un po'.
+3326|Gero? Ma la nebbia in mare fa così paura? Non si vede un tubo! Brrr!
+3686|Senti, capo. Sto studiando la mappa del Re Demone...
+3884|...e pare ci sia un dirupo in mezzo al mare.
+4048|Gero? Un dirupo in mezzo al mare? E come sarebbe?
+4184|Boh, se c'è disegnato, vorrà dire che c'è.
+4406|Gero? La nebbia si è alzata di colpo! Che fortuna!
+4640|Fortuna mica tanto. È da un po' che il timone non risponde...
+4876|Cosa?! Il timone non va?! E perché non l'hai detto prima?!
+5080|Sergente... Quello, quello... Guardi là!
+5262|Eccolo, il dirupo di cui parlava Kururu! Anzi, scusate...
+5490|Che ci fa una cascata in mezzo al mare?! Qui vale proprio tutto!
+5592|Tenetevi forte! Gero!
+5684|GEEEROOOOOOOO...
+6267|Geroo! Che panorama mozzafiato dal dorso dell'Uccello Sacro!
+6403|Ah! Mi è venuta una bella idea!
+6510|Quale, sergente?
+6733|Visto che ci siamo, perché non rivediamo i posti dove siamo stati?
+6879|Grande, sergente! Ottima idea!
+7039|Fermo lì! Non abbiamo tempo per certe comodità!
+7301|Mentre noi parliamo, Natsumi potrebbe essere nei guai...
+7521|Tranquillo! Ti pare che Natsumi si faccia battere da dei mostri?
+7617|B-Beh, in effetti...
+7842|E poi ripercorrere il viaggio prima del boss finale...
+7974|...è un classico dei giochi di ruolo!
+8122|Questo non si può dire, sergente.
+8273|Allora, prima tappa: Royal City! Si parte!
+8493|Eccoci a Royal City!
+8652|Vista da quassù è piccina piccina!
+8760|Le persone sembrano spazzatura!
+8921|La principessa Summer non è ancora arrivata, pare.
+9073|Spero che rientri sana e salva...
+9248|Con la principessa c'è messer Rain.
+9350|Giungeranno di certo a Royal City sani e salvi.
+9426|Hm... Già.
+9633|Quell'uomo la proteggerebbe a costo della vita.
+9755|...Principessa Summer...
+9894|...Uffa! Voi adulti vi fate subito malinconici. Che barba!
+10152|Ma sergente, lei non ha la stessa età di Giroro e Dororo?
+10296|Eh!? Ma io, vede, sono quella cosa lì...
+10492|Corpo da adulto! Cuore da bambino! Signorsì!
+10566|E non è un male...?
+10699|Dunque, dove si va adesso?
+10909|Alla Baia delle Sirene, dove c'è Momocchi!
+10983|Perché no!
+11190|Allora, rotta per la Baia delle Sirene!!
+11274|Evviva!!
+11435|Anzi, prima potremmo passare alla carovana di Moanne...
+11585|GRAAAH!! QUELLAAA!!
+11761|Si è attaccata alle celluline cerebrali del sergente!!
+11877|La odio!! La detesto!!
+12113|Tamama... Non è che mi hai appena dato dello scemo?
+12429|Se l'è sognato, sergente! Su, prossima tappa!
+12529|G-Gero...
+12785|Uh? Ero sicuro che fosse da queste parti...
+13015|La gente di Moanne è nomade.
+13238|Non si fermano in un luogo: girano il mondo intero.
+13370|Gero? Davvero? Che peccato...
+13646|HAI VISTO, EH?! Ho vinto io!!
+13808|Ma cosa avrà mai vinto, il soldato Tamama?
+14160|Su, sergente! Stavolta si va alla Baia delle Sirene!
+14545|Eccoci alla Baia delle Sirene!
+14844|Ma la città è sott'acqua. Da qui non si vede.
+14970|Che peccato...
+15003|Ah! Quella laggiù non è Momocchi?!
+15181|Pare che stia cantando.
+15453|G-Gero... Con quel canto affonderà un'altra nave...
+15761|Nei paraggi non ce ne sono. Per ora non c'è pericolo.
+16019|Certo che affondare ogni nave che si avvicina...
+16185|Una voce proprio diabolica.
+16261|Non è vero!
+16382|Il canto delle sirene è bellissimo...
+16574|...e purifica il cuore di chi lo ascolta!
+16646|KYEEEEEH!!
+16767|Visto? Piace anche all'Uccello!
+16856|Però...
+16963|...la gelosia del soldato Tamama non l'ha purificata affatto...
+17107|Uh? Che c'è, sergente?
+17245|Se mi fissa così, divento rosso!
+17399|Andiamo avanti, va'...
+17742|Se non erro, qui abbiamo conosciuto Moana!
+17888|QUELLAAA!!
+18093|Fa la scontrosa apposta per farsi notare dal sergente!
+18255|Che bassezza!!
+18412|Moana ci ha dato una bella mano...
+18568|...e anche il Capitano!
+18780|Già. Di uomini così schietti e generosi ce ne sono pochi.
+19096|Però quando ci ha legato i pesi e buttati in mare...
+19262|...credevo di lasciarci le penne.
+19531|La prossima volta vorrei risalire la cascata in modo normale...
+19645|Kuuu ku ku ku
+19816|Capo, se ricapita l'occasione...
+20058|...ci penso io, in modo sicuro ed eccitante. Stai tranquillo.
+20200|E-Eccitante, dici...
+20239|Che hai intenzione di fare?
+20383|Lo vedrai al momento giusto. Kuuu ku ku ku
+20647|Altro che tranquillo! Ho un pessimo presentimento...
+20923|Orsù, ora andiamo al Villaggio Biancaneve!
+21450|Coi tre equipaggiamenti leggendari,/il plotone fa rotta verso il castello.
+21880|Alla vigilia dello scontro finale, sui volti di chi solca il cielo...
+22164|...si legge una determinazione mai vista prima!
+22440|Quando questa battaglia sarà finita... mi sposo...
+22557|Alt! Alt! Ma che cosa mi fate dire?!
+22947|È ciò che nei film dicono i comprimari poco prima dello scontro finale...
+23205|...e di morire! Signor Narratore!! Ha esagerato col pathos!
+23397|Mi scusi, la battaglia finale mi prende la mano...
+23655|Se battiamo il Re Demone, si torna finalmente a casa!
+23913|Tuttavia, un Re Demone sarà di certo un osso duro.
+24099|Un Re Demone così? Io lo sistemo in quattro e quattr'otto!
+24233|E io allora in tre e tre sei!
+24413|E io allora, alla grande: SBADABAAAM! ...Così!
+24665|Piantala! In uno spazio così stretto! Vuoi ammazzarci?!
+24789|Gero!?
+25043|Te l'avevo detto!
+25132|Che cattivo, Keroro...
+25217|MA CHE FATE, OH?!
+25298|.........../Roba da matti!
+25566|Gero... La nebbia si è infittita...
+25688|Ku ku ku~ Tutto previsto.
+25831|Bene, capo. Avanti così, dritti dal Capitano.
+26132|Finalmente si vede! AH! Ma quella è...!
+26462|Esatto! La cascata assurda in mezzo al mare da cui siamo caduti!
+26708|Stavolta è la rivincita! Maresciallo Kururu, tiri fuori quel che sa!
+26872|Bene, è tutto pronto. Ku ku ku~
+27074|G-Gero? Non somiglia per niente a quello che avevo chiesto...
+27232|Eh... Può anche darsi. Però intanto, su, venite tutti qua.
+27359|"Può darsi", "però intanto"...
+27663|Quante parole sospette in fila. Ho un brutto presentimento...
+27813|Ku ku ku~ Che intuito. Ecco qua... Clic!
+28113|E questa sarebbe la rivincitaaa!? TAMAAA...
+28702|Bene, più o meno siamo sul posto. Sergente, infilatevi qui dentro.
+28850|Gero? Non vorrà mica buttarci a fondo...
+29050|Ma no, tranquillo! Fidati di me... Dai!
+29160|G-Gero... E va bene...
+29609|Ecco, dentro tutti e cinque! Ciurma, siamo pronti?!
+29923|La nuova arma creata per questo giorno... il Cannone Keron!
+30133|Gero!? Il Cannone... Keron? Ho un presentimento orribile!
+30335|Capitano? Ehi, capitano!? Ci faccia uscire di qui!
+30556|Cannone Keron carico!
+30606|Tutto in regola!
+30695|FUOCOOO!!
+30750|GEROOOOOOO!!
+31029|Aaah, fare del bene al prossimo è proprio bello!
+31394|Keroro! Vuoi salire sulla nave altrui senza permesso?
+31738|Se vuoi salirci, prima chiedi al proprietario.
+32002|Gero? Il mare si sta agitando...
+32235|Ehi, sergente! Qui è pericoloso!
+32431|Se non volete affondare, è meglio tornare indietro.
+32589|Gero!? S-Subito! Dietrofront!
+32965|Il prossimo equipaggiamento è in mezzo al mare, pare.
+33143|Andiamo a trovare il Capitano!
+33413|A-Ah... Il Capitano è sempre il solito pazzo...
+33691|Altezza, punto di caduta, velocità: tutto come da calcoli. Ku ku ku~
+33846|GEROO! E perché solo Kururu è atterrato su un'amaca?!
+34200|Beh, il cannone e il lancio li ho progettati e ordinati io.
+34506|Allora è stato tutto un piano di Kururu!
+34756|Se dovevamo finire così, potevi almeno avvisare!
+35238|Se avvisavo, chi ci saliva? Il progresso esige sacrifici.
+35640|Visto che nessuno lo dice: la nave è diretta dalla principessa Summer.
+35844|Cosa...? La principessa Summer?
+36061|Già. Il radar ha captato qualcosa da quelle parti.
+36241|Per ora ho messo la rotta per Vacance City.
+36459|A-Ah, sì? Beh, rivederla dopo tanto non sarà male.
+36725|Allora, plotone Keroro, a Royal City!
+37063|D'ora in poi, premendo Y sulla mappa del mondo...
+37289|...potrà salire e scendere dall'Uccello Sacro.
+37573|Attenzione però: sopra i monti e il mare non si può scendere.
+37793|C'è scritto: "In riparazione".
+38350|Di nuovo verso quel castello! Plotone Keroro, avantiii!
+39789|Nel titolo ora c'è la voce Collezione.
+39935|Aggiunta la difficoltà Mania.
+40214|La Gilda dei Mercanti vi permette di entrare nelle Miniere Mohiya.

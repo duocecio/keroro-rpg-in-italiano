@@ -1,0 +1,393 @@
+2307|E dobbiamo attraversare questo deserto?
+2308|Ma voi ce la fate? Non mi sembrate fatti per il secco...
+2309|Infatti. Per noi keroniani seccarsi è questione di vita o di morte...
+2310|Allora facciamo rifornimento d'acqua nelle oasi lungo la strada.
+2311|In alto a sinistra c'è la barra dell'idratazione. Tienila d'occhio.
+2312|Quando cala, fermati a un'oasi per riempirla.
+2313|E occhio ai mostri che tendono trappole ai viaggiatori.
+2314|Trappole, eh? Ricevuto! Allora, avantiii!
+2315|Gero... Sono salvo?
+2316|Trascinarti fin qui è stata una faticaccia! Sta' più attento!
+2317|È questa Royal City? È grande per davvero!
+2318|Gero? Che cos'è questo cartello?
+2319|M-Ma questa è Natsumi...! Che ci fa il suo ritratto qui?!
+2320|C'è scritto qualcosa.
+2321|Vediamo... "La principessa del regno, Sua Altezza Summer, è scomparsa..."
+2322|"...A chi la troverà andrà una ricompensa di un milione di Gold."
+2323|Natsumi è scomparsa?! Non posso stare qui con le mani in mano!
+2324|No, guarda, non è Natsumi. È la principessa di questo regno.
+2325|M-Ma... le somiglia troppo per essere un'estranea...
+2326|Mentre io ero via, la principessa...! Come ho potuto permetterlo!
+2327|Di sicuro l'hanno rapita quelli là!
+2328|Cosa? La principessa è stata rapita?
+2329|Rain, sta' calmo.
+2330|Sono calmissimo, Kel. Non c'è bisogno che me lo dica.
+2331|Forte! La spada di quel ragazzo ha parlato!
+2332|Scusi, da quel che dice... per caso conosce la principessa?
+2333|Heh... E se anche fosse?
+2334|Adesso non ho tempo per parlare con voi.
+2335|Prima andiamo al corpo di guardia a sentire i dettagli.
+2336|Giusto, Kel. Su, andiamo.
+2337|Però, quante arie. Che antipatico.
+2338|Quello sa qualcosa del rapimento. La principessa e Natsumi...
+2339|...non possono essere due estranee. Keroro, seguiamolo.
+2340|Tama? E quello che cos'è...? C'è una strana macchina!
+2341|Gero? È vero. Andiamo a dare un'occhiata.
+2342|E questa che roba è?
+2343|Signore, giochi anche tu alle KeroCa?
+2344|Alle KeroCa? E che cosa sarebbero...?
+2345|Eh? Non mi dire che non le conosci!
+2346|Le KeroCa sono carte: si comprano lì e si usano per sfidarsi!
+2347|Mi sa che è la prima volta, eh? Tieni, te le regalo!
+2348|Se ti interessa, chiedi pure. Te lo insegno io!
+2349|"La principessa del regno, Sua Altezza Summer, è scomparsa..."
+2350|"La principessa Summer è stata ritrovata a Balorda Town. Ricompensa versata."
+2351|Allooora, la Città degli Studi... Come si fa?
+2352|Gero? In che senso, come si fa?
+2353|Sapete, è tutta circondata da un dirupo.
+2354|Non è un posto a cui ci si avvicina così facilmente.
+2355|Ma... Ma allora è uscita dal castello senza un'idea?!
+2356|Beh, fare la principessa è una noia...
+2357|E poi, per esperienza, se sono nei guai arriva sempre qualcuno!
+2358|Oh, signori! Avete qualche problema?
+2359|Visto? Che vi dicevo?
+2360|M-Ma che colpo di scena è?! Il superpotere della principessa!
+2361|Aaah, la fortuna innata esiste davvero... Una vera principessa!
+2362|Oh, Moanne! Grazie ancora per l'altra volta!
+2363|Quanto tempo, zietto! È successo qualcosa?
+2364|Vorremmo andare alla Città degli Studi, ma non sappiamo come...
+2365|Allora fatevi portare dall'Uccello Sacro!
+2366|Quello che ci ha aiutati alla Torre del Mago!
+2367|L'Uccello Sacro è da sempre amico degli elfi...
+2368|...e vive nel suo nido, in fondo alla Foresta degli Elfi.
+2369|Brava la nostra Moanne! Sai proprio tutto!
+2370|A furia di viaggiare si impara.
+2371|Ma gli estranei non possono entrare lì, se non sbaglio...
+2372|Sì, ma noi nomadi ci tramandiamo una parola d'ordine.
+2373|"ELFOR AI TNAVA"! Ditela all'entrata della foresta.
+2374|La Foresta degli Elfi è a nord di Royal City.
+2375|Allora, zietto, pregherò perché il viaggio vada bene!
+2376|...cioè, tipo, buona strada?
+2377|Ci hai salvati! Stammi bene, Moanne!
+2378|Allora, plotone Keroro, alla Foresta degli Elfi!
+2379|Geeero gero gero gero!
+2380|Per me è un gioco da ragazzi!
+2381|...Ma il mio nome è cambiato!
+2382|Si mette male! Devo rimettere subito a posto la merce!
+2383|Questa è Royal City. Siete qui in vacanza?
+2384|Benvenuto, signor Keroro! Questa è Royal City.
+2385|Da qui si vedono sia il castello sia la fontana. Che bellezza!
+2386|Se ci fosse anche il signor Rain sarebbe perfetto...
+2387|Lei, accanto alla fontana... Aaah... Anche oggi è bellissima...
+2388|Uuuh... Vorrei parlarle, ma non ce la faccio...
+2389|Un premio per chi trova la principessa... Mica male!!
+2390|L'hanno già trovata?! Dannazione... Il premio...!!
+2391|Chi ha salvato la principessa è un eroe?
+2392|Al suo posto dovevo esserci io...!
+2393|Signora, ha sentito? Pare che abbiano rapito la principessa.
+2394|E l'altro giorno quel mago... Che tempi, eh?
+2395|Signora, ha sentito? L'hanno ritrovata sana e salva!
+2396|Signora, signora, ha sentito?
+2397|L'eroe che ha salvato la principessa è qui nel nostro regno!
+2398|Hanno rapito la principessa... Che paura, eh, signora?
+2399|Meno male che la principessa sta bene, eh, signora?
+2400|Chissà com'è l'eroe che l'ha salvata, eh, signora?
+2401|Il signor Rain è tornato! Voglio vederlo subito...!
+2402|Il signor Rain che salva la principessa... Aaah! Che uomo...!
+2403|Chiunque sia l'eroe, il signor Rain è mille volte meglio!
+2404|Il signor Rain primo cavaliere? È ovvio!
+2405|Per qualsiasi cosa, rivolgetevi al corpo di guardia.
+2406|Benvenuti! Prego, passate pure!
+2407|Di qua si va al castello e al corpo di guardia. Niente scherzi, eh?
+2408|Benvenuti! Il signor Rain è in fondo.
+2409|Rapire la principessa... Certo che il premio fa gola...
+2410|Peccato per il premio, ma meno male che sta bene.
+2411|L'eroe che salva la principessa... Che invidia, accidenti!
+2412|La principessa la salvo io! Quindi non mettetevi in mezzo!!
+2413|Anch'io diventerò un cavaliere fortissimo e la proteggerò!
+2414|Sarò un eroe!
+2415|Ma come si fa a diventare eroi?
+2416|È vero che Summer è sparita...?
+2417|Meno male che Summer è tornata!
+2418|Un certo signor Eroe ha salvato il nostro regno!
+2419|Ma chi sarà questo signor Eroe?
+2420|Ehi, signore, giochiamo a KeroCa tre contro tre!
+2421|Uffaaa... Che tirchio... E va bene! Tsk!
+2422|Pronto? Si comincia!
+2423|...Uffa! Signore, ma tu non hai le KeroCa!
+2424|Al giorno d'oggi, senza KeroCa... Sei rimasto indietro!
+2425|Sono carte che mi avanzano, te le do io.
+2426|Però quando te le compri giochiamo, eh!
+2427|Uh? Signore, non le hai ancora comprate?
+2428|Dai, compratele, così giochiamo!
+2429|Uffaaa... Ero sicuro di vincere... Le farò comprare alla mamma...!
+2430|Evviva! Sei una schiappa, signore! Eh eh!
+2431|3 <1>/1 <2>
+2432|C'è qualcuno che fa cambio, mi domando...?
+2433|Giovanotto, se hai 3 di/<1>...
+2434|...le scambi con la mia/<1>?
+2435|Ti ringrazio!
+2436|A stare con voi giovani mi sento un ragazzino anch'io~
+2437|Mah, i giovani d'oggi sono tirchi.
+2438|Facciamo un altro scambio?
+2439|2 <1>/1 <2>
+2440|Giovanotto, se hai 2 di/<1>...
+2441|...le scambi con/<1>?
+2442|Sono tutte e due carte comuni, eh. Allora? Si fa?
+2443|1 <1>/2 <2>
+2444|Bene, anche oggi vado a giocare coi bambini.
+2445|Anche oggi vado a giocare coi bambini.
+2446|Gli faccio vedere chi sono io~
+2447|Ehi, lei... Ha un momento? Sì, sì, proprio lei, il signore verde!
+2448|Dice a me?
+2449|Sì, a lei. Le leggo la morte in faccia.
+2450|Morirà presto.
+2451|GERO!? N-No...! Che ne sarà di me?!
+2452|Stia tranquillo. È ancora in tempo.
+2453|Acquisti questo vaso portafortuna e questa sfera di cristallo.
+2454|Così il peggio sarà di sicuro evitato.
+2455|Oooh! Allora li voglio assolutamente!
+2456|Tanto per sapere, quanto costano?
+2457|999999 Gold.
+2458|GEROO!? È... È caro! Non si può avere uno sconto?
+2459|Allora facciamo 99999 Gold?
+2460|È caro anche con una cifra in meno! ...Tanto non compro niente!
+2461|Eh già. Era uno scherzo! Senta, e se cambiasse nome?
+2462|Solo per oggi, in offerta speciale, le faccio la consulenza gratis!
+2463|Che lo cambi o no è un altro discorso, ma che nome mi starebbe bene?
+2464|Che ne dice di "Kerol Capel"? Glielo consiglio!
+2465|Bel nome, ma non ho intenzione di cambiarlo.
+2466|Però questo nome mi suona stranamente familiare...
+2467|Sarà un'impressione?
+2468|Di sicuro è perché le sta a pennello.
+2469|E se lo cambiasse davvero? Le si aprirebbe una bella vita!
+2470|Mah... Solo per un momento, allora...
+2471|OOOH! Mi sento scorrere dentro una gran forza!
+2472|Avanti a tutta forza, a tutta birra, a tutto gas! Mi sento così!
+2473|Però, in fondo, io preferisco restare io.
+2474|E dunque noi togliamo il disturbo!
+2475|Capisco. Allora arrivederci.
+2476|Che la fortuna accompagni il suo cammino.
+2477|Ehi, lei, signore con la coda. Ha un momento?
+2478|Sì, sì, proprio lei!
+2479|Lei... deve stare attento a non mangiare troppo!
+2480|Tama? A me niente di strano?
+2481|Ah ah! Beh, succede anche questo.
+2482|Bene, è tutto. Buona strada!
+2483|Ehi, signore rosso, ha un minuto?
+2484|Che c'è? Noi abbiamo fretta...
+2485|Su, su, non le rubo tempo.
+2486|Lei adesso usa armi da fuoco, vero?
+2487|Perché non passa alla spada e si prende un allievo?
+2488|Così avrà davanti un futuro luminoso!
+2489|Ma che storia è? Non ho intenzione di cambiare arma.
+2490|Che peccato! Mmh... Vedo che è deciso.
+2491|È tutto? Allora vado.
+2492|Sì, sì. Arrivederciii!
+2493|Ehi, lei con gli occhiali... Ha un momento?
+2494|Che c'è? Ho da fare. Se vendi roba, prova altrove.
+2495|Non vendo proprio nulla! Sono solo un'indovina.
+2496|Ku ku ku~ Dirlo da soli... Che indovina poco credibile.
+2497|Poco credibile? Che cattiveria...
+2498|...E allora?
+2499|L'hanno mai chiamata "Negromante"?
+2500|Chissà. Tutto qui? Allora me ne vado...
+2501|Ehi, signore azzurro, ha un momento?
+2502|Dite a me?
+2503|Sì, sì, a lei, a lei.
+2504|...Lei, signore azzurro, dice sempre battute agghiaccianti, vero?
+2505|No... Non direi...
+2506|Oh? Strano... Che per una volta abbia sbagliato la predizione...?
+2507|È tutto?
+2508|Sì, scusi se le ho rubato tempo.
+2509|A volte ci si azzecca e a volte no! Le leggo la fortuna?
+2510|Oggi non è una gran giornata.
+2511|Forse è meglio che se ne stia buono buono.
+2512|Oh, qui dice "splendida forma"! Potrebbe capitarle qualcosa di bello!
+2513|Oh, oh... Ma questo... No... Non sarò certo io a dirglielo...
+2514|Vediamo, se c'è una cosa che posso dirle...
+2515|...è "coraggio!", ecco.
+2516|La vita è ancora lunga: non si abbatta!
+2517|Oh, pare che oggi sia nella norma. Non c'è gusto...
+2518|Ah... No, no, niente! Meno male che non è brutta, eh?
+2519|Oh, oh, la fortuna sta girando dalla sua.
+2520|Di questo passo sarà in splendida forma!
+2521|Però, se si monta la testa, rischia lo sgambetto...
+2522|...quindi faccia attenzione!
+2523|Oh, oh, che peccato! Sarà per un'altra volta.
+2524|UAAAH! Sono paralizzaaato! ...Scherzo!
+2525|Signori, state attenti alla paralisi!
+2526|Quando sei paralizzato c'è un'icona sulla barra dei PV.
+2527|E in battaglia ogni tanto ti irrigidisci...
+2528|...e resti bloccato.
+2529|Si cura con magie e oggetti, ma certe abilità la prevengono!
+2530|Vuoi sapere tutto sulle sfide KeroCa?
+2531|Che cosa vuoi sapere?
+2532|Nelle sfide si combatte usando le KeroCa.
+2533|Ce ne sono di due tipi: Carte Personaggio e Carte Oggetto.
+2534|Si combatte usando queste, però...
+2535|...secondo le regole cambia quante ne puoi usare. Stai attento!
+2536|E adesso la cosa più importante...
+2537|Le KeroCa hanno PV, PM e un tipo: Sasso, Carta o Forbici.
+2538|Funziona come la morra cinese, e cambiano i danni che fai.
+2539|Se il tuo tipo vince contro l'altro, fai più danni...
+2540|...se invece perde, ne fai di meno.
+2541|Il tipo si capisce dal disegnino in basso a destra.
+2542|Oltre a PV e PM devi pensare anche al tipo...
+2543|...quindi scegliere la carta è un bel rompicapo!
+2544|Anche una KeroCa debole può vincere, se il tipo è quello giusto!
+2545|E poi, se perdi contro l'avversario...
+2546|...lui ti prende una KeroCa.
+2547|Però, al contrario...
+2548|...se vinci tu, sei tu a prenderne una a lui!
+2549|Si chiama "Perdi KeroCa".
+2550|Ah, già! C'è un'altra cosa importante.
+2551|Nelle sfide ci si può anche arrendere.
+2552|Se in una sfida non vuoi più continuare...
+2553|...premi START e ti arrendi.
+2554|Però, se ti arrendi, per penalità devi dare...
+2555|...una Carta Personaggio all'avversario, senza condizioni.
+2556|E si può fare solo se la resa è ammessa. Ricordatelo!
+2557|Le regole sono tre: uno contro uno, tre contro tre...
+2558|...e a eliminazione.
+2559|Uno contro uno: si gioca con una sola KeroCa.
+2560|Chi finisce per primo i PV o i PM ha perso.
+2561|Tre contro tre: tre KeroCa, un round per ciascuna...
+2562|...e vince chi arriva prima a due vittorie!
+2563|A eliminazione: si va avanti finché uno dei due...
+2564|...resta senza.
+2565|Sono quelli che giocano alle sfide KeroCa.
+2566|Ce ne sono un po' dappertutto. Se ti sembra uno di loro...
+2567|...prova a parlargli.
+2568|Vedrai che lo capirà e sarà lui a sfidarti!
+2569|Il distributore di KeroCa è quello qui accanto a me!
+2570|Ce ne sono in tante città: se li trovi, compra!
+2571|Si dice che in ogni città vendano KeroCa diverse...
+2572|...e magari ne trovi una fortissima!
+2573|È una macchina per sfidare il computer con le KeroCa.
+2574|Provala quando hai una carta nuova o vuoi metterti alla prova!
+2575|È utilissima!
+2576|Puoi decidere le regole e la forza dell'avversario...
+2577|...e se perdi non ti portano via nessuna carta.
+2578|E ovviamente puoi arrenderti! È comodissima!
+2579|Ah, quasi sempre le macchine per far pratica sono nei negozi.
+2580|Dacci un'occhiata!
+2581|Vuoi sapere altro?
+2582|Che cosa vuoi sapere?
+2583|Allora in bocca al lupo, signore!
+2584|Ah... Allora ciao!
+2585|Con 6 di <1>/vi do 450 Gold.
+2586|Ottenuti 450 Gold!
+2587|Capisco. Quindi sono stati quelli della Torre del Mago a...
+2588|Rain! Dove stai andando?!
+2589|È ovvio! Io sono il cavaliere della guardia della principessa.
+2590|Se l'hanno rapita, c'è una sola cosa da fare.
+2591|Mh? Ma voi siete quelli di prima...
+2592|Abbiamo sentito tutto. Vi aiutiamo a salvare la principessa.
+2593|Dopo aver visto quel ritratto, non possiamo restare indifferenti.
+2594|Heh... Non mi serve il vostro aiuto. Da solo sono più che...
+2595|Rain, adesso ogni aiuto, anche piccolo, è il benvenuto.
+2596|La loro forza potrebbe essere preziosa per salvarla.
+2597|......Forse hai ragione, Kel.
+2598|E va bene. Se volete venire, fate come vi pare.
+2599|Prima tappa: il Monte del Tuono, a nord-est di Royal City.
+2600|Oh, ma siete voi! Quanto tempo! State bene?
+2601|Rain, Kel! Preparate un banchetto in onore degli eroi del regno!
+2602|UN BANCHETTO!? Geroo! Che trattamento da VIP! Mi commuovo!
+2603|Non si può, principessa. È orario di lavoro.
+2604|Il lavoro può aspettare!
+2605|Sono venuti a trovarci gli eroi del regno!
+2606|A me sembra solo felice di avere una scusa per non lavorare...
+2607|Ti ringraziamo, ma dobbiamo cercare l'ultimo equipaggiamento...
+2608|Le armi leggendarie... Quelle che sigillano il Re Demone?
+2609|Già. A quanto pare ce n'è una da queste parti.
+2610|Guardate qua: questo è il segnale del radar.
+2611|Queste sono le Rovine degli Dèi, custodite dalla Città degli Studi.
+2612|Le Rovine degli Dèi...?
+2613|Sì. Neppure io ne so molto...
+2614|Comunque vi conviene andare alla Città degli Studi.
+2615|Lì troverete qualche indizio.
+2616|La Città degli Studi... Interessante! Portate anche me!
+2617|EH?! Non se ne parla! Lei ha i suoi doveri!
+2618|Uffa... Da quando è comandante, Rain si è montato la testa...
+2619|E tu e Kel che ci state a fare, scusa? Tranquillo, ci penso io!
+2620|M... M... MA CHE ROBA È?! Principessa Summer?!
+2621|Aaah, perfetto! Pure l'espressione! Che progressi fa il trucco!
+2622|Perché proprio io, il comandante, devo fare una cosa simile?! Principessa?!
+2623|Io vado via, quindi qualcuno deve pur restare al mio posto!
+2624|Ci siete solo tu e Kel. E allora tocca a te, no?
+2625|Io che subisco le angherie di Natsumi ti capisco bene, Rain...
+2626|E dire che sono il più giovane comandante della storia...
+2627|Rain... Conciato così, sei poco convincente.
+2628|P-Perché proprio a me...?!
+2629|Allora ti lascio le consegne! Su, andiamo tutti!
+2630|Ehi, voi! Arrivate proprio al momento giusto!
+2631|Senza tante storie: venite con me!
+2632|Eh!?
+2633|Principessa! No!
+2634|E perché no? Visto che tu mi dici di no...
+2635|...lo sto chiedendo agli eroi di questo regno!
+2636|M-Ma...!
+2637|Ehm... Scusate se vi interrompiamo...
+2638|...ma che è successo?
+2639|Ecco! Aiutatemi voi a fermarla! Vedete...
+2640|...E insomma, sul Monte del Tuono c'è un mostro potentissimo.
+2641|Ci hanno ordinato di abbatterlo. Una compagnia intera: annientata.
+2642|L'ordine c'è, quindi qualcosa dobbiamo pur fare.
+2643|Però, senza possibilità di vincere, non possiamo muoverci.
+2644|Eh, certo. Di vita ce n'è una sola.
+2645|Ma se lo lasciate là, non farà altri danni?
+2646|Chi passa di là è in pericolo!
+2647|E infatti ho detto che vado io ad abbatterlo!
+2648|Io, tu e loro: così ce la facciamo, no?
+2649|No lo stesso! Principessa, lei non capisce!
+2650|Lei è l'unica principessa che questo regno abbia...
+2651|Pensi un po' di più al suo ruolo!
+2652|Se le succedesse qualcosa... io...
+2653|Rain...
+2654|Come dire... Ma noi siamo invisibili? O siamo di troppo?
+2655|P-Principessa Summer...
+2656|Se vuoi, andiamo noi ad abbatterlo al posto vostro. Che ne dici?
+2657|Ehi! Giroro! Ma l'hai sentito quello che ha detto Rain?
+2658|È un mostro pericolosissimo!
+2659|Io in un posto così non ci voglio andare!
+2660|Rain. Principessa Summer.
+2661|Già che ci sono, perché non lasciar fare al sergente e ai suoi?
+2662|Kel! Ma...... No...... Hai ragione......
+2663|...Mi vergogno a chiederlo.
+2664|Potreste abbattere quel mostro al posto dei nostri cavalieri?
+2665|E-Ehi, Rain!
+2666|Principessa, chi comanda deve anche saper aspettare e fidarsi dei suoi.
+2667|Fidarsi...
+2668|E da quando noi saremmo "i suoi"?
+2669|Su, su, capitano.
+2670|Conviene lasciar correre, così andiamo tutti d'accordo.
+2671|......Ho capito. Allora conto su di voi!
+2672|A-Ah... Certo! Lascia fare a noi!
+2673|GERO!? E da quando è deciso che ci andiamo noi...!?
+2674|Giroro vuole solo farsi bello davanti a leiii~
+2675|L'amore è cieco, dicono bene.
+2676|Beh, accettare non ci costa nulla, no?
+2677|È pur sempre la principessa di un gran regno.
+2678|La ricompensa sarà come si deve... no? Kuuu ku ku ku
+2679|Quindi oro e gioielli a volontà... Ricco in un colpo solo...?
+2680|Allora con i Gunpla, altro che High Grade...
+2681|...mi compro tutti i Perfect Grade che voglio!?
+2682|Plotone Keroro! A tutta forza!
+2683|Vi ringrazio per quello che avete fatto!
+2684|Vi ringrazio anch'io. ...Grazie.
+2685|Non è molto, ma accettatelo.
+2686|YAHOO! Ora mi compro tutti i Gunpla che voglio!
+2687|Sergente! E i dolci? Anche i dolci!
+2688|No, principessa Summer. Non possiamo accettare.
+2689|M-Ma cosa dici?! Giroro!
+2690|Infatti! Prendiamoli e basta!
+2691|Principessa Summer, non ho combattuto per i soldi.
+2692|Eh...?
+2693|Oh... E allora perché hai combattuto?
+2694|Per il sorriso della principessa.
+2695|Però.
+2696|Se anche Rain fosse così sincero...
+2697|...Kel, guarda che ti sento.
+2698|Capisco... Grazie, Giroro.
+2699|H-Hmpf...! A-Allora noi andiamo.

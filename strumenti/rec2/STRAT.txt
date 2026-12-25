@@ -1,0 +1,41 @@
+0|Normale|Attacca con decisione, ma cura e fa il resto in modo equilibrato.
+1|A Tutta Forza|Attacca con decisione e, a barra BR piena, usa anche la Blazing Rise.
+2|Difesa|Pensa prima di tutto a proteggere sé stesso.
+3|Supporto|Pensa prima di tutto ad aiutare i compagni, per esempio curandoli.
+4|A Modo Suo|Keroro e gli altri combattono nel loro vero stile.
+5|Colpisci chi è vicino|Attacca i nemici vicini.
+6|Colpisci chi è lontano|Attacca i nemici lontani.
+7|Indebolisci i nemici|Attacca i nemici con più PV.
+8|Riduci i nemici|Attacca i nemici con meno PV.
+9|Abbatti chi vola|Attacca i nemici in volo.
+10|Colpisci la prima fila|Attacca i nemici partiti davanti.
+11|Colpisci l'ultima fila|Attacca i nemici partiti dietro.
+12|Blocca le magie|Attacca i nemici che lanciano magie.
+13|Stesso nemico|Attacca lo stesso nemico del giocatore.
+14|Un altro nemico|Attacca un nemico diverso dal giocatore.
+15|Proteggi i compagni|Attacca i nemici che mirano ai compagni.
+16|Ruba oggetti|Ruba gli oggetti ai nemici.
+17|Usa la Blazing Rise|A barra BR piena usa la Blazing Rise.
+18|Para i colpi|Para gli attacchi dei nemici.
+19|Schiva i colpi|Schiva gli attacchi con uno scatto.
+20|Allontanati|Si allontana dal nemico preso di mira.
+21|Cura leggera|Usa un oggetto che cura pochi PV.
+22|Cura media|Usa un oggetto che cura un po' di PV.
+23|Cura forte|Usa un oggetto che cura molti PV.
+24|Cura il veleno|Usa un oggetto che cura il veleno.
+25|Cura la paralisi|Usa un oggetto che cura la paralisi.
+26|Cura la pietra|Usa un oggetto che cura la pietra.
+27|Cura la paura|Usa un oggetto che cura la paura.
+28|Cura gli stati anomali|Usa un oggetto che cura gli stati anomali.
+29|Rianima con un oggetto|Usa un oggetto che rianima chi è a terra.
+30|Cura stati e KO|Usa oggetti contro stati anomali e KO.
+31|Cura con gli oggetti|Usa oggetti per PV, stati anomali e altro.
+32|Cura sempre|Con meno del 70% dei PV usa tecniche o magie di cura.
+33|Cura il giusto|Con meno del 50% dei PV usa tecniche o magie di cura.
+34|Cura nei guai|Con meno del 25% dei PV usa tecniche o magie di cura.
+35|Tecniche contro stati|Usa tecniche o magie contro gli stati anomali.
+36|Rianima con la magia|Usa una magia che rianima chi è a terra.
+37|Provoca|Provoca i nemici.
+38|Esamina i nemici|Studia i nemici con oggetti o tecniche.
+39|Ritirati se perdi|Con pochi PV si comporta con prudenza.
+40|Lascia fare a me|Resta fermo ad aspettare.

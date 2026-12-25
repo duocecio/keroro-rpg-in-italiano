@@ -1,0 +1,482 @@
+5960|Caspita, che vortice! Meno male che sta bene!
+5961|Ma se non si esce di qui, non si comincia nemmeno!
+5962|E quindi, sergente, per prima cosa cerchiamo l'uscita.
+5963|Sergente, cerchiamo l'uscita! Così non salveremo mai il mondo!
+5964|La codaaa~ La codaaa~ La cooo... Ops! Pericolo, pericolo...
+5965|Per poco non mi incantavo anch'io.
+5966|Scherzi a parte, per la pace di Momoel e delle sirene...
+5967|...torni alla Grotta Marina a dare la caccia ai pirati!
+5968|L'entrata della Grotta Marina è nella baia.
+5969|Ci sono i pirati... Questa grotta è proprio sospetta.
+5970|Li segua di nascosto!
+5971|Oh... Un passaggio segreto proprio lì! Mica male!
+5972|Su, sergente, è il momento! Entri nel covo e li faccia fuori tutti!
+5973|Un relitto come covo! Anche i nemici, però, che ingegno!
+5974|Dunque, da qualche parte ci sarà il capo dei pirati: cerchiamolo!
+5975|Il capo dei pirati è da qualche parte in questo covo...
+5976|...cerchi con attenzione!
+5977|Ha trovato il modo di tornare nel mondo di sopra! Che bello!
+5978|E la nave è salva: meglio di così!
+5979|Allora, dalla Baia delle Sirene, in mare verso est...
+5980|...c'è il vulcano sottomarino. Si parte!
+5981|Capitan Frog ne fa proprio di pazzie!
+5982|Quando l'ha buttata in mare ho temuto il peggio...
+5983|...ma è andata bene. Che sollievo!
+5984|Dunque, per tornare nel mondo di sopra, avanti tutta!
+5985|Per tornare nel mondo di sopra, avanti tutta!
+5986|Moana è salita sull'altura in fondo alla Capitale dell'Acqua: la segua!
+5987|Per sorprendere i pirati, passi dai canali...
+5988|...e punti all'uscita del porto.
+5989|Nei canali si scende dal pozzo sull'altura.
+5990|Un attacco di mostri...! Che sorpresa...
+5991|Però, se attaccano, vuol dire che l'uscita è vicina.
+5992|Avanti tutta, in un colpo solo!
+5993|Se siamo arrivati qui, l'uscita è di sicuro vicina!
+5994|Su, sergente, avanti con grinta!
+5995|Che sole abbagliante! Eh, la superficie è sempre la superficie!
+5996|Siamo usciti, va bene, ma è proprio quando ci si rilassa...
+5997|...che di solito succede il fattaccio.
+5998|Sergente, le conviene tenere gli occhi bene aperti.
+5999|Ed eccoci alla Grotta Marina!
+6000|Dunque, vediamo se c'è qualcosa di sospetto.
+6001|Ma i pirati della Grotta Marina da dove sbucheranno?
+6002|Sergente, per scoprirlo vada alla Grotta Marina!
+6003|Un passaggio segreto nella Grotta Marina... Chi l'avrebbe detto!
+6004|Allora lo attraversi e scopra dov'è il covo dei pirati!
+6005|Il capo dei pirati è da qualche parte nel covo...
+6006|Ah, ecco...! Glielo dico per ogni evenienza...
+6007|Il covo dei pirati sta oltre la Grotta Marina: non lo dimentichi!
+6008|La nave di Capitan Frog è ormeggiata fuori dalla Città della Gioia.
+6009|Appena è pronto, vada alla nave.
+6010|Si dice che ognuno abbia tre sosia, ma chi l'avrebbe detto...
+6011|...incontrare proprio qui Moanne, identica alla piccola Moa!
+6012|Mi sono stupito pure io!
+6013|Dunque, sergente, dalla tenda di Moanne...
+6014|...andando a nord-ovest c'è Vacance City...
+6015|...e ancora più a nord si trova Royal City.
+6016|Dove andare lo decide lei, sergente!
+6017|Dalla tenda di Moanne, a nord-ovest...
+6018|...c'è Vacance City, e ancora più a nord...
+6019|...si trova Royal City.
+6020|Vacance City! Però, è arrivato proprio in un bel posto!
+6021|Vorrei fare il turista anch'io, ma sono in servizio...
+6022|In compenso, sergente, si diverta anche per me!
+6023|Ah, ecco! Quasi lo dimenticavo!
+6024|Finito il giro, vada a Royal City: è a nord di qui.
+6025|Allora buona giornata!
+6026|Uh? Quel ragazzo mi pare di averlo già visto... Sarà un'impressione?
+6027|Beh, lasciamo stare. Lo segua!
+6028|Sarà al corpo di guardia dei cavalieri di Royal City.
+6029|Segua il ragazzo di prima!
+6030|Vuole salvare la principessa! È proprio in gamba, sergente!
+6031|Prima di tutto vada al Monte del Tuono, a nord-est di Royal City.
+6032|Vada al Monte del Tuono, a nord-est di Royal City.
+6033|Ha l'aria di essere un monte pericoloso... Stia in guardia, sergente!
+6034|Per prima cosa ce la metta tutta per valicare il Monte del Tuono!
+6035|Ma perché le storie d'amore altrui sono sempre così agrodolci?
+6036|A guardarli mi batte il cuore più che a loro...
+6037|Lasciamo stare. Oltre il Monte del Tuono...
+6038|...c'è una città chiamata Balorda Town...
+6039|...arrivi fin là. Forza!
+6040|Per prima cosa punti a Balorda Town. Forza!
+6041|Certo che la principessa Summer è proprio identica a Natsumi!
+6042|E per giunta ha la spada leggendaria: che coincidenza tremenda!
+6043|Dunque, per entrare nei volontari serve l'uovo...
+6044|...dell'Uccello Sacro, che vive sul Monte del Sole.
+6045|Il Monte del Sole è a sud-est di Balorda Town.
+6046|In bocca al lupo per l'esame: non si faccia bocciare!
+6047|Dopo i pirati, i maghi! Sergente, lei non si ferma mai!
+6048|Il mago sta nella Torre del Mago...
+6049|...oltre il deserto a sud di Balorda Town. Prima passi il deserto!
+6050|L'Uccello Sacro che viene in suo aiuto! Che sorpresa!
+6051|Appena è pronto, vada a nord dell'Oasi nel Deserto...
+6052|...a trovare l'Uccello Sacro.
+6053|Su, sergente! La Torre del Mago è a due passi!
+6054|Ed eccoci alla Torre del Mago!
+6055|Quali trappole attenderanno mai i nostri eroi?
+6056|Questo non lo so nemmeno io.
+6057|Ma adesso avanti tutta: bisogna sconfiggere il mago!
+6058|Avanti tutta: bisogna sconfiggere il mago!
+6059|Rain si preoccupa e lei va avanti da sola... La principessa Summer...
+6060|...è proprio identica a Natsumi! Povero Rain, che fatica!
+6061|Dunque, sergente, la principessa è già andata: la segua!
+6062|Sergente, la principessa è già andata: la segua!
+6063|Le hanno affidato il mago, eh?
+6064|Arrivati a questo punto, bisogna farlo!
+6065|La pace di Royal City è nelle vostre mani!
+6066|Su, sergente! Il mago è ormai a due passi!
+6067|Ha finito il giro di Vacance City?
+6068|Allora da Vacance City vada a nord, a Royal City!
+6069|Finalmente ci siamo! Avanti così!
+6070|Aaah... Il Monte del Tuono è proprio degno del suo nome!
+6071|Quante volte ha rischiato di prendersi un fulmine...
+6072|Lasciamo stare. A est del Monte del Tuono c'è Balorda Town...
+6073|...per prima cosa vada là.
+6074|A est del Monte del Tuono c'è Balorda Town.
+6075|Oh, oh? Sergente, che le succede?
+6076|Ha valicato il Monte del Tuono e torna indietro? Ha scordato qualcosa?
+6077|Faccia come ha detto Rain: vada prima a Balorda Town.
+6078|È questa Balorda Town?
+6079|Pare che qui si ritrovino gli avventurieri.
+6080|Allora chieda subito in giro della principessa Summer!
+6081|Dunque, per entrare nei volontari, su questo monte...
+6082|...deve trovare l'uovo dell'Uccello Sacro.
+6083|Ptù... Ho la sabbia in bocca... Certo che tempesta!
+6084|Ah, sergente, tenga d'occhio la barra dell'idratazione!
+6085|È quella in alto a sinistra.
+6086|Se si svuota succede qualcosa di spaventoso...
+6087|...quindi controlli quanto ne resta.
+6088|E quando cala, la può riempire alle oasi...
+6089|...sparse qua e là per il deserto.
+6090|È proprio l'acqua della vita!
+6091|E poi dicono che dei mostri tendano trappole ai viaggiatori...
+6092|...perciò stia attento! E ora la saluto!
+6093|Sergente, tenga d'occhio la barra dell'idratazione!
+6094|Finalmente è uscito dal deserto! Aaah, che caldo!
+6095|Per poco non finivo rinsecchito!
+6096|Dunque, passato il deserto, vada a nord-est...
+6097|...all'Oasi nel Deserto: si riposi e faccia scorta di oggetti.
+6098|Aaah, non c'è niente di meglio di un'oasi!
+6099|A proposito, sergente, di oggetti ne ha abbastanza?
+6100|Tra poco si va alla Torre del Mago...
+6101|...quindi si prepari per bene!
+6102|La Torre del Mago si trova a nord dell'oasi.
+6103|Si dice che l'amore non è bello...
+6104|...se non è litigarello, ma adesso non è il momento!
+6105|Gli equipaggiamenti ci sono tutti! Resta una sola cosa da fare!
+6106|Su, sergente, al castello del Re Demone!
+6107|Viene pure ad accoglierla: che Re Demone gentile!
+6108|Dunque, per tornare nel suo mondo, vada dal Re Demone!
+6109|Per tornare nel suo mondo, vada dal Re Demone!
+6110|L'atmosfera comincia a scaldarsi!
+6111|Vi ho seguiti fin dall'inizio, e un po' mi commuovo... Sniff...
+6112|Su! Ricomponiamoci e andiamo dal Re Demone!
+6113|Per tornare nel mondo giusto!
+6114|Su! Andiamo dal Re Demone! Per tornare nel mondo giusto!
+6115|Pensava di tornare a casa e invece è successo il finimondo...
+6116|I problemi sono una montagna, ma uno alla volta...
+6117|...si risolvono! Per cominciare vada a casa Hinata.
+6118|Faccia come dice il maresciallo Kururu: vada a casa Hinata.
+6119|Pare che il maresciallo Kururu abbia in mente qualcosa.
+6120|Che uomo!
+6121|Dunque, le serrande per il laboratorio...
+6122|...rosse e blu, si aprono e si chiudono a turno con gli interruttori.
+6123|Le usi a dovere e raggiunga il laboratorio del maresciallo Kururu!
+6124|Oh, oh? Che cosa c'è che non va?
+6125|Per la base del plotone si passa dalla sua stanza, sergente...
+6126|...da quella specie di frigorifero con la stella, no?
+6127|Capisco che con tutti questi colpi di scena sia confuso...
+6128|...ma non è il momento di fermarsi!
+6129|Su, avanti!
+6130|Su, suuu, avanti!
+6131|Il radar e perfino la nave! Il maresciallo Kururu è proprio bravo!
+6132|Vorrei imparare anch'io a essere così efficiente...
+6133|Prima di andare dritti all'arma leggendaria...
+6134|...da casa Hinata prenda la nave verso sud-ovest: cerchi informazioni.
+6135|Finalmente siamo al castello del Re Demone! Alla porta in fondo!
+6136|Ritrovare il Dio della Montagna in città! Com'è piccolo il mondo!
+6137|Di questo passo magari ci capita di incontrare...
+6138|...un altro sosia di qualcuno!
+6139|Ehm. Scherzi a parte, ora chieda in giro di quelle tre.
+6140|In città c'è anche il circolo: magari trova buone informazioni.
+6141|Convincere Sannojo... Sarà dura, mi sa.
+6142|Dunque, intanto vada a cercare Sannojo.
+6143|Sarà di sicuro da qualche parte nel castello.
+6144|Per prima cosa cerchi Sannojo.
+6145|Chi l'avrebbe detto: l'arma leggendaria e la cerimonia di Sannojo...
+6146|...nello stesso posto! Il caso è una cosa tremenda!
+6147|Dunque, sergente, prima della Grotta della Vena del Drago...
+6148|...deve passare dal tempio sul monte.
+6149|Il tempio è a sud della Città del Castello...
+6150|...oltre la Palude del Rancore. Per prima cosa vada alla palude!
+6151|Prima della Grotta della Vena del Drago deve passare dal tempio!
+6152|La Palude del Rancore è un posto da far accapponare la pelle...
+6153|Per attraversarla, a quanto pare...
+6154|...serve la stele con l'incantesimo. La trovi alla svelta e via!
+6155|Finalmente fuori dalla Palude del Rancore!
+6156|Su, adesso dalla palude vada a sud-est, al tempio sul monte.
+6157|Dalla palude vada a sud-est, al tempio sul monte.
+6158|Bene o male ha trovato l'uscita!
+6159|Su, esca di qui e vada a sud-est, al tempio sul monte.
+6160|Quella nanerot... cioè, Mimicry, è andata alla Grotta.
+6161|Su, sergente, andiamo anche noi alla Grotta della Vena del Drago!
+6162|La Grotta della Vena del Drago è a sud-ovest del tempio.
+6163|Non se lo dimentichi!
+6164|Su, andiamo anche noi alla Grotta della Vena del Drago!
+6165|La Grotta della Vena del Drago è a sud-ovest del tempio.
+6166|Qui si sente una strana forza...
+6167|Basta prendere il Segno del Signore in fondo alla grotta...
+6168|...e il gioco è fatto.
+6169|Però, sergente...
+6170|...non dimentichi che qui c'è pure quella nanerot... Mimicry.
+6171|Allora avanti con grinta!
+6172|Congratulazioni per l'arma leggendaria!
+6173|Avanti così, raccogliamole tutte!
+6174|Dunque, la prossima meta... Ma è proprio in mezzo al mare!
+6175|Vagare senza meta è pericoloso, quindi...
+6176|...vada a chiedere aiuto a Capitan Frog!
+6177|La prossima meta è nientemeno che in mezzo al mare!
+6178|Sarà di sicuro da qualche parte nel castello del signore.
+6179|Esca di qui e vada al tempio sul monte, a sud-est.
+6180|Per avere il Segno del Signore, vada in fondo alla Grotta.
+6181|Dunque, per avere il Segno del Signore, avanti fino in fondo!
+6182|Una prova in cui bisogna stare in silenzio davanti alla statua...
+6183|Sembra difficile...
+6184|Allora, sergente...
+6185|...ce la metta tutta per fare silenzio davanti alla statua!
+6186|Se si fa rumore si torna indietro! Anche questa è una sorpresa.
+6187|Come diceva Sannojo, davanti alla statua del dio...
+6188|...non corra!
+6189|Se tiene premuto B e usa la croce direzionale, cammina piano.
+6190|Come diceva Sannojo, davanti alla statua del dio...
+6191|La seconda prova è la Via delle Parole, eh?
+6192|Bisogna seguire l'ordine/I-RO-HA-NI-HO-HE-TO.
+6193|Sembra un po' difficile, ma voi ce la farete, no?
+6194|Dunque, la seconda prova, se non erro...
+6195|Finalmente siamo all'ultima prova!
+6196|Una via che non si vede! Ecco perché si chiama Via del Coraggio.
+6197|Allora, come diceva Sannojo...
+6198|...non ceda all'avidità e in bocca al lupo!
+6199|Se la via non si vede, non si sa da che parte andare, vero?
+6200|Però, come diceva Sannojo...
+6201|...forse basta avanzare con il forziere proprio alle spalle.
+6202|Una maledizione... Ma che rogna è andato a trovare, sergente!
+6203|Lamentarsi non serve: vada a cercarne la causa.
+6204|A sud-ovest del porto c'è un posto detto villa dei fantasmi.
+6205|Perché non ci dà un'occhiata?
+6206|Però, sergente, stia attento!
+6207|Se va male, rischia di restare maledetto pure lei!
+6208|AH...! A-Anch'io, di colpo... La schiena... Le spalle...!!
+6209|Sergente, il resto... lo affido a lei...!
+6210|Se c'è una maledizione, vada a cercarne la causa.
+6211|La causa era proprio qui... Così scontato che sono quasi stupito.
+6212|Non possiamo mica stare qui impalati...
+6213|...andiamo a cercare i sei fantasmi di prima!
+6214|Sergente, non possiamo mica stare qui impalati...
+6215|Oh, ne ha trovato uno! E con questo è il primo!
+6216|Ne mancano altri cinque.
+6217|Siamo appena all'inizio e la strada è lunga, ma forza!
+6218|Sergente, ne mancano altri cinque.
+6219|Aaah, il secondo stava in un posto simile!
+6220|Sergente, ne mancano altri quattro.
+6221|La strada è ancora lunga, ma forza, cerchi!
+6222|E tre! Finalmente siamo a metà!
+6223|Ne mancano altri tre.
+6224|Avanti così, li trovi uno dopo l'altro!
+6225|Sergente, ne mancano altri tre.
+6226|E con questo sono quattro, sergente! Ce n'è voluto!
+6227|Però ne restano ancora due!
+6228|Un ultimo sforzo: forza!
+6229|Sergente, ne mancano altri due.
+6230|Fiuuu... Adesso ci sono tutti... Anzi no, ne manca uno!
+6231|Sergente, ne manca uno solo.
+6232|Manca pochissimo: avanti fino in fondo!
+6233|Li ha trovati tutti e sei! Congratulazioni!
+6234|Però non è il momento di festeggiare.
+6235|All'ultimo piano qualcosa la aspetta...
+6236|...e bisognerà pure andarci.
+6237|Allora, all'ultimo piano! Avantiii!
+6238|All'ultimo piano qualcosa la aspetta, e le tocca pure...
+6239|...andare.
+6240|Pare che la causa della maledizione sia nella villa...
+6241|...la perlustri! Anche quel fantasma mi incuriosisce.
+6242|La faccenda si fa strana...
+6243|Vediamo... Per avere/<1>...
+6244|...vada alla Baia delle Sirene a parlare con Momoel!
+6245|Lei vi aiuterà di sicuro.
+6246|Per prima cosa, per avere/<1>...
+6247|Aaah! È filato tutto liscio come l'olio!
+6248|Sulle ali dell'entusiasmo, vada a cercare/<1>!
+6249|<1> si trova a sud-ovest/della Baia delle Sirene...
+6250|...sull'Isola Mistica. Allora si parte!
+6251|Pare che abbiate il permesso di entrare nell'isola: avanti!
+6252|L'Isola Mistica è proprio un posto bellissimo!
+6253|Non per niente la chiamano terra sacra.
+6254|Allora, sergente, per prima cosa chieda di/<1>.
+6255|Per prima cosa chieda in giro per l'isola di/<1>.
+6256|È sbucato all'improvviso! Mi sono spaventato pure io!
+6257|Dunque, ora che ha <1>...
+6258|...vada da Momoel a farsi fare/<1>.
+6259|Dunque, ora che ha <1>, per/<2>...
+6260|...vada da Momoel!
+6261|Ora può andare al mare maledetto.
+6262|Il mare maledetto è a nord della Baia delle Sirene.
+6263|Mare in tempesta, maledizioni, enigmi sul fondale... Che mistero!
+6264|Aaah, pure stavolta sarà una bella faticaccia...
+6265|Dunque, sergente, restare qui fermi...
+6266|...non serve a niente: avanti nel mare maledetto!
+6267|Restare qui fermi non serve a niente, perciò...
+6268|...avanti nel mare maledetto! La strada si aprirà di certo.
+6269|Fiuuu... Per poco la corrente non portava via anche me!
+6270|A quanto pare vi hanno separati.
+6271|Creda che stiano bene e vada a cercare quei due!
+6272|La maledizione si è spezzata! Meno male!
+6273|Guardi, anche a me sono passate schiena e spalle!
+6274|Dunque, ora sappiamo dov'è l'ultima arma leggendaria...
+6275|...e resta solo da tornare nel mondo di sopra.
+6276|Dispiace salutare Vinter, lo so...
+6277|...ma adesso si va avanti!
+6278|...E se ne ha nostalgia, basta tornare a trovarlo, no?
+6279|Allora, quando è pronto, parli col Capitano al porto.
+6280|Quando è pronto, parli col Capitano al porto.
+6281|Prima vi separano e poi Ilinx vi attacca...
+6282|Quelle sorelle la sanno lunga!
+6283|Lasciamo stare: adesso la insegua!
+6284|Si sbrighi, o potrebbe essere troppo tardi!
+6285|Anche il sergente mi preoccupa, ma adesso insegua Ilinx!
+6286|Adesso spunta pure Mimicry...
+6287|Accidenti, l'atmosfera si fa sempre più sospetta...
+6288|Chissà che cosa combinano quelle tre. La insegua!
+6289|Cascare in una trappola...
+6290|Sergente, d'ora in poi stia più attento, eh?
+6291|Dunque, basta così: andiamo a cercare gli altri.
+6292|Può succedere di tutto: si guardi intorno...
+6293|...e vada a cercare gli altri. Vedrà che stanno bene!
+6294|Pare che <1>/sia a nord dell'isola...
+6295|...nella giungla.
+6296|Ora che ha le informazioni, ci vada subito!
+6297|<1>/si trova nella giungla.
+6298|Qui si vede che c'è sotto qualcosa...
+6299|Pare che <1>/si trovi proprio qui.
+6300|Forza, provi a cercare!
+6301|Per salvare gli abitanti del porto, vada al mare maledetto!
+6302|H-Ho creduto di morire anch'io...
+6303|Dunque, pare che ci sia un segnale a Royal City...
+6304|...per prima cosa vada là.
+6305|Pare che ci sia un segnale a Royal City...
+6306|...quindi vada là.
+6307|Mah... La principessa Summer è sempre la solita...
+6308|Dunque, sergente...
+6309|...l'arma leggendaria c'entra con la Città degli Studi...
+6310|...per prima cosa vada là.
+6311|La Città degli Studi si trova a nord-ovest di Royal City.
+6312|L'arma leggendaria c'entra con la Città degli Studi...
+6313|Se non fosse passata Moanne...
+6314|...chissà come finiva...
+6315|Dunque, da Royal City vada a nord, alla Foresta degli Elfi.
+6316|Alla Città degli Studi si va dopo!
+6317|Allora, sergente, in bocca al lupo!
+6318|Da Royal City vada a nord, alla Foresta degli Elfi.
+6319|È riuscito a entrare nella foresta!
+6320|Dunque, ora che la via è aperta, avanti!
+6321|Spremersi le meningi... Prevedo indovinelli difficili...
+6322|Sergente, è l'occasione per mostrare il suo ingegno!!
+6323|Su, vada a interrogare gli elfi!
+6324|Vada a interrogare gli elfi!
+6325|Mmh... Distinguere il vero dal falso è una bella fatica...
+6326|Dunque, sergente, ci pensi per bene e poi vada avanti.
+6327|Lei troverà di sicuro la strada giusta!
+6328|Sergente, ci pensi per bene e poi vada avanti.
+6329|Su, sergente, avanti così, senza fermarsi!
+6330|Oh? Stavolta tre uscite... Con la sola fortuna è difficile...
+6331|Ma lei ce la farà, vero, sergente?
+6332|Allora vada subito a sentire gli elfi!
+6333|Vada subito a sentire gli elfi!
+6334|Ormai non si capisce più che cosa sia vero...
+6335|Ma il tempo non manca: ci pensi per bene e poi risponda!
+6336|Questa pare l'ultima. Stia in guardia e avanti!
+6337|Ormai ci ha fatto la mano, no?
+6338|Su, trovi l'uscita giusta!
+6339|Ha capito chi è che mente?
+6340|Io non ci capisco niente, non la posso aiutare!
+6341|Eh? Non c'era bisogno di dirlo?
+6342|Non sia così freddo con me!
+6343|Però, arrivati fin qui, per voi sarà una passeggiata, no?
+6344|Oh, chiedo scusa!
+6345|Arrivati fin qui, per voi sarà una passeggiata, no?
+6346|Allora in bocca al lupo!
+6347|Finalmente ci siamo! Complimenti per il lungo viaggio!
+6348|Per prima cosa chieda agli elfi dell'Uccello Sacro.
+6349|Le hanno dato il permesso, meno male!
+6350|Allora, adesso vada a nord, alla Valle del Vento.
+6351|Pare che ci sia una prova: controlli quanti oggetti le restano.
+6352|Allora si parte!
+6353|Adesso vada a nord di qui, alla Valle del Vento.
+6354|"Se morite, raccolgo io le ossa!" Ma che razza di prova sarà?
+6355|Però, qualunque prova sia, lei e gli altri...
+6356|...la supererete di sicuro! Ci vuole fiducia!
+6357|Allora, per prima cosa, avanti fino in fondo alla valle.
+6358|Avanti fino in fondo alla valle.
+6359|Con <1>/si chiama l'Uccello Sacro! Che comodità!
+6360|Ne vorrei uno anch'io...
+6361|Dunque, ora può andare alla Città degli Studi.
+6362|La Città degli Studi si trova a ovest della Valle del Vento.
+6363|Dunque, per prima cosa vada alla Città degli Studi.
+6364|Dividersi così, sul più bello...
+6365|Che cosa vi è preso? È un colpo di scena un po' troppo di scena!
+6366|Credevo che il vostro legame...
+6367|...fosse più forte di così... Peccato.
+6368|Però l'arma leggendaria la cercate ancora...
+6369|...quindi per prima cosa chieda in giro per la città.
+6370|Comunque sia andata, un compagno è tornato! Meno male!
+6371|Allora cerchi gli altri: saranno di certo in città.
+6372|Cerchi gli altri compagni: saranno di certo in città.
+6373|E dire che non sarebbe proprio il momento di litigare...
+6374|Come dice la principessa Summer, vada alle Rovine degli Dèi!
+6375|Le Rovine degli Dèi sono a nord-est della città.
+6376|E poi ci sono quelle tre: si sbrighi!
+6377|Sentimenti che si scontrano! Un duello uno contro uno: che passione!
+6378|Dunque, un compagno è tornato: ora cerchi gli altri!
+6379|Saranno di certo da qualche parte in città.
+6380|Un compagno è tornato: ora cerchi gli altri!
+6381|È tornato un compagno! Meno male, sergente!
+6382|Allora vada a cercare gli altri: saranno di certo in città.
+6383|Vada a cercare gli altri: saranno di certo in città.
+6384|Però, l'ha trovato! Io non avevo idea di dove fosse...
+6385|Dunque, vada a cercare gli altri: saranno di certo in città.
+6386|Da quando siete in questa città non fate che litigare...
+6387|...e io mi preoccupo.
+6388|Litigate pure, ma ci sono anche quelle tre...
+6389|...quindi avanti, in fondo alle Rovine degli Dèi!
+6390|La principessa Summer vi ha sgridati, eh?
+6391|L'allegria va bene, ma ora avanti nelle Rovine degli Dèi!
+6392|Il plotone Keroro ha ritrovato la fiducia reciproca!!
+6393|Davanti alla loro ritrovata unità, nessun nemico può resistere!
+6394|Avanti così, in fondo alle Rovine degli Dèi!
+6395|Avete fatto pace anche con quelle tre!
+6396|Forse il vento è girato dalla nostra parte!
+6397|Ne approfitti e vada dritto al castello del Re Demone!
+6398|Il castello del Re Demone è a ovest delle Rovine degli Dèi.
+6399|Allora attento a non cadere per strada!
+6400|Vada dritto al castello del Re Demone!
+6401|Aaah, questa città è sempre enorme!
+6402|Dunque, ora che siamo a Royal City...
+6403|...vada a trovare la principessa Summer: sarà al corpo di guardia.
+6404|Finalmente fuori dalla Foresta degli Elfi!
+6405|Il nido dell'Uccello Sacro è a est della Foresta degli Elfi.
+6406|Allora forza, verso il nido dell'Uccello Sacro!
+6407|Il nido dell'Uccello Sacro è a est della Foresta degli Elfi.
+6408|Attraversi la Foresta degli Elfi, a nord di Royal City.
+6409|Chieda dell'Uccello Sacro agli elfi che vivono nel nido.
+6410|Adesso vada a nord del nido, alla Valle del Vento.
+6411|Eccoci alla Valle del Vento! Allora avanti!
+6412|La sfida con l'appuntato Dororo... Anche questa sarà dura...
+6413|Perdere tempo qui non risolve niente...
+6414|...per prima cosa cerchi se c'è qualcosa di sospetto.
+6415|Cose che di solito si muovono e invece stanno ferme...
+6416|...o gente che con questa città non c'entra niente: occhi aperti!
+6417|Ne sono successe tante, ma bene o male ci siamo!
+6418|Allora vada ad aprire la porta!
+6419|Su, vada ad aprire la porta!
+6420|La porta si è aperta! Su, avanti fino in fondo!
+6421|La porta delle Rovine è aperta: avanti fino in fondo!
+6422|A questo punto c'è una sola cosa da fare...
+6423|Su, sergente! Vada a rompere il sigillo della porta!
+6424|Ecco, li ha trovati tutti!
+6425|Allora vada dall'appuntato Dororo!
+6426|Vada dall'appuntato Dororo!
+6427|Oh, oh... Sergente, solo perché ha perso la sfida...
+6428|...non si abbatta così!
+6429|I suoi compagni di plotone la capiranno di sicuro!
+6430|In fondo siete compagni che ne hanno passate tante insieme, no?
+6431|Su, sergente, non si arrenda e ce la metta tutta!
+6432|Sergente, non si abbatta così solo perché ha perso la sfida!
+6433|Il sigillo del castello è rotto. Per impedire la fusione...
+6434|...deve andare dal Re Demone il più presto possibile!
+6435|Per impedire la fusione vada dal Re Demone il più presto possibile!
+6436|Portando nel cuore tutti quelli incontrati in questo mondo...
+6437|...adesso, qui, comincia l'ultima battaglia!
+6438|Forza, plotone Keroro! Non perdere, plotone Keroro!
+6439|Il futuro sta nelle vostre mani!
+6440|Su! Andate dal Re Demone!
+6441|Muah ah ah ah!/Muah ah ah ah!

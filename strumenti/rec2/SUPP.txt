@@ -1,0 +1,36 @@
+0|Talismano Bomba|Oyuki fa esplodere un talismano e attacca rapidissima.
+1|B-Shoot|Frog spara dal cannone una rete che blocca i nemici.
+2|Heal Lyric|Momoel canta e ridà un po' di PV a tutti.
+3|Blaze Edge|Summer sferra un potente fendente di fuoco.
+4|Storm Dance|Rain plana e falcia un'ampia zona davanti a sé.
+5|Armageddon|Moa spazza via un'infinità di nemici.
+6|Grazia Divina|Il Dio della Montagna ridà PV a tutti col suo potere.
+7|Dado del Destino|Sannojo lancia il dado: l'effetto dipende dal numero.
+8|Forza!|Il tifo di Vinter riempie la barra BR di tutti.
+9|Shiny Rain|Alea fa piovere laser sulla testa dei nemici.
+10|Hard Trance|Ilinx sferra frustate velocissime e un potente fulmine.
+11|Magical Flight|Mimicry spara sfere di luce che lanciano in aria i nemici.
+12|Pompa|Dig Dug fa scoppiare un Pooka e lancia in aria i nemici.
+13|Taglio dal Cielo|Clovis cala dal cielo con la spada.
+14|Attacco a Vite|Krino Sandra salta girando con la lancia puntata in alto.
+15|Bomba|Il Barone Rosso sgancia bombe. Arriva sempre da destra.
+16|Pistola|Richard Miller spara sei colpi al tuo bersaglio.
+17|Spada di Cromo|Gilgamesh sferra una serie di fendenti davanti a sé.
+18|Ice Breath|Ki scatena davanti a sé un tornado di ghiaccio.
+19|Wonder Kick|Wonder Momo fa una spaccata e calcia a destra e a sinistra.
+20|Calcio Bravo|Bravoman allunga la gamba e calcia in alto in diagonale.
+21|Spada Ciclone|Taira no Kagekiyo avanza roteando la katana.
+22|Super Sfera|Tarosuke si carica al massimo e lancia la forza dei demoni.
+23|Palla di Vento|Klonoa cattura un Moo e lo scaglia in avanti.
+24|Power Door|Mappy spara un'onda d'urto dalla porta speciale.
+25|Mr. Driller|Susumu Hori fa cadere un mucchio di blocchi dall'alto.
+26|Onda Sonora|Wagan blocca i nemici con un'onda sonora in quattro fasi.
+27|Skate Attack|Un corridore ammaccato si lancia in avanti sullo skateboard.
+28|Pac Attack|Pac-Man! Un cartone con uno di tre effetti a caso.
+29|W-Saber|La Valchiria salta e colpisce due volte.
+30|Gale Blades|Haseo sferra tre colpi in avanti a tutta velocità.
+31|Spirito Rotolo|Il Principe avanza facendo rotolare una palla. Non sempre quella giusta.
+32|Raggio Punitivo|Il Re del Cosmo spara un raggio che esplode al suolo.
+33|Attacco Mortale|Guntz bombarda e travolge tutto con la Red Clan.
+34|Dododooon!|Don-chan batte le note a ritmo e colpisce con l'onda d'urto.
+35|Algo|Andor Genesis sale sparando proiettili tutt'intorno.

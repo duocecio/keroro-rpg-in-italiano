@@ -1,0 +1,25 @@
+0|Sonic Edge|Lancia un'onda d'urto.
+1|Mach Spike|Cinque affondi di fila.
+2|Crazy Roll|Taglio in salto, poi schianto a terra.
+3|Slash Rise|Raffica di colpi che alla fine solleva il nemico.
+4|Ice Dust|Solleva un blocco di ghiaccio e lo frantuma.
+5|Spin Rush|Taglia i nemici roteando in aria.
+6|Try Dipper|Affondo in salto in diagonale, poi fendente verso il basso.
+7|Pile Smash|Affondo in corsa, poi un ampio colpo verso l'alto.
+8|Blaze End|Carica il pugno e scaraventa via il nemico.
+9|Hail Zapper|Grande salto, poi frantuma un blocco di ghiaccio e lo lancia.
+10|Morso di Luna|Serie di fendenti ad arco verso l'alto. [Samurai]
+11|Rondine|Due fendenti fulminei senza muoversi. [Samurai]
+12|Lame Sovrane|Avanza falciando il nemico più volte. [Samurai]
+13|J-Anchor|Fa cadere un'ancora sulla testa del nemico. [Pirata]
+14|F-Hornet|Fendente circolare che a volte paralizza. [Pirata]
+15|S-Punisher|Fendente che scatena un getto d'acqua. [Pirata]
+16|Cross Edge|Lancia un'onda d'urto a croce. [Cavaliere]
+17|Garuda Wing|Salta verso l'alto avvolto da un'aura. [Cavaliere]
+18|Freeze Rondo|Pianta la spada a terra e sprigiona gelo. [Cavaliere]
+19|Millebattute|Batte una palla. A volte la manca.
+20|Bolla Bomba|Magia: lancia una bolla d'acqua che scoppia al contatto.
+21|Heal|Magia: ridà il 30% dei PV.
+22|Light Heal|Magia: ridà il 50% dei PV.
+23|Crystal Bit|Magia: lancia una raffica di ghiaccioli affilati.
+24|F.K.S.|Super mossa: una raffica di fendenti a velocità folle.

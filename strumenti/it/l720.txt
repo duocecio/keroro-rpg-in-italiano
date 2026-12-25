@@ -1,0 +1,390 @@
+720|Voi andate avanti da Momoel!
+721|Scusa se ti ho coinvolto, sergente...
+722|Ah, ragazzi! Che si fa oggi? Si parte per una nuova avventura?
+723|Oooh! Un cannone!
+724|Questo...! È tenuto davvero bene.
+725|Lei se ne intende, caporale?
+726|Ovvio! Guarda che lucentezza! È usatissimo, eppure sembra nuovo.
+727|È bello, sì, ma io non ci capisco niente.
+728|Il solito maniaco delle armi, eh? Kuuu ku ku ku
+729|C-Capitano! È pericoloso!
+730|Cannone mega-particellare... puntare! FUOCOOO!
+731|Ehi, ehi, non sto alla grande?
+732|Quando sali su una nave, almeno una volta lo devi fare!
+733|Ah! E volevo fare anche quell'altra cosa!
+734|A babordo! Il fuoco è troppo debole! Che combinate?!
+735|G-Gero...?
+736|Ehi, voi! Che vi salta in testa di sparare senza permesso?!
+737|Gero... Chiedo scusa...
+738|È finita in mare, meno male. Ma la prossima volta state attenti.
+739|Se colpivate la città era un disastro!
+740|L-Lo terrò bene a mente!
+741|Mh? Che faccio? La manutenzione ai cannoni.
+742|Così siamo pronti se arrivano i pirati.
+743|Occhio a non cadere di nuovo in mare! Ah ah!
+744|Resterò nascosto finché non trovo una terra degna di un'avventura!
+745|Silenzio. Avverto una strana presenza.
+746|Un nemico?!
+747|...LÌ!!
+748|Che stavate facendo lì dentro?
+749|A-Aspettate...! Non sono un tipo sospetto!
+750|Gero... Guardi che lei è sospetto da qualunque parte lo si guardi.
+751|La gente normale non sta nelle botti!
+752|Allora, che ci faceva lì dentro?
+753|Secondo la risposta, lo riferiremo al Capitano.
+754|No! Questo no, vi prego!
+755|Ho fatto tanta fatica per salire a bordo! Se glielo dite, io...!
+756|Vedo che avete i vostri motivi. Vi va di raccontarceli?
+757|S-Sì... Fin da bambino sognavo di girare il mondo.
+758|Ma non me ne andava bene una, e così mi ero rassegnato.
+759|Poi un giorno ho pensato: ma va bene così?
+760|Non riuscivo più a stare fermo e sono scappato di casa.
+761|Però per l'avventura servono una nave e dei soldi...
+762|Non sapevo che fare, e allora ho visto questa nave.
+763|E così siete salito a bordo.
+764|Già. Volevo scendere al primo posto buono...
+765|...ma l'abbiamo scoperto prima noi!
+766|Vi prego, potete non dire a nessuno che sono qui?
+767|Prometto che scendo alla prossima città! Vi supplico!
+768|...Capisco... È giusto così. Il mio viaggio finisce qui...
+769|Allora vado a spiegare tutto al Capitano.
+770|Ah, è lui?
+771|S-Senta... Mi scusi! Sono salito senza permesso...
+772|Ma figurati! Volevi l'avventura, no?
+773|Eh...? S-Sì...!
+774|Allora hai il permesso. Resta pure quanto ti pare.
+775|Però lo sai: qui siamo in mare. È dura, eh?
+776|Non importa! La prego, mi faccia restare!
+777|Benissimo! Ciurma! Da oggi lui è dei nostri!
+778|Trattatelo bene!
+779|Sì!
+780|Per un attimo ho temuto il peggio, ma è andata bene!
+781|Ora quel giovane potrà inseguire il suo sogno.
+782|Così, grazie al sergente, il giovane mosse il primo passo verso il suo sogno.
+783|G-Grazie! Vi devo tutto!
+784|Ah, ecco! Se vi va, tenete questo!
+785|Ciao!
+786|Che si fa per cena stasera...? Aaah, che cosa preparo...?!
+787|È questo il problema...!
+788|Ci sono! Il curry! ...Ma c'era ieri!!
+789|E se... non preparassi niente...? Sì! Ecco!
+790|...No! Poi se la prendono con me!
+791|Aaah... Che faccio...
+792|Che si fa per cena stasera...?
+793|Ehi, ha salvato anche voi, il Capitano?
+794|Pure a me, sapete.
+795|Tempo fa venni a rubare il tesoro di questa nave... e mi presero.
+796|Pensavo di essere spacciato, ma il Capitano...
+797|..."Rubare sulla mia nave... Che fegato! Mi piaci!!"
+798|Disse così e mi salvò.
+799|E allora ho deciso di seguirlo per sempre.
+800|Ma che vi sto a raccontare... Scusate, eh.
+801|Ehi, avete il mal di mare? Scherzo! Ah ah ah!
+802|Se voi non aveste parlato di me al Capitano...
+803|...forse sarei ancora in quella botte.
+804|Grazie davvero. Se vi va, prendete questo.
+805|Ciao! Se avete tempo, venite a trovarmi, eh?
+806|Ehi! Anche oggi me la spasso all'avventura! E voi?
+807|Avete una faccia che dice "e questo che ci fa qui?"
+808|La guardia!
+809|Che c'è là in fondo? È un segreto!
+810|C-Che c'è? Non sto battendo la fiacca! S-Sono solo in pausa!
+811|Ma quello sta pulendo davvero? Mi puzza...
+812|Fiacca o pausa, fa lo stesso: qui bisogna sbrigarsi a pulire...
+813|...o il Capitano ci fa la pelle! Ma quei due l'hanno capito?
+814|Su questa nave non si manca mai di salutare il Capitano, chiaro?
+815|Ahia... È l'ennesima volta che cado dall'amaca...
+816|......Uno contro uno....../......KeroCa......?
+817|......Ah.
+818|......Niente KeroCa....../......Lascia stare......
+819|......Hai vinto tu.
+820|Ho vinto io......
+821|Ehi, sai cos'è la fortuna? Con quella buona capitano cose belle.
+822|È più facile fare danni enormi...
+823|...e in battaglia sei in vantaggio.
+824|E quando compri le KeroCa trovi più carte rare!
+825|E tante altre belle cose!!
+826|La fortuna va da Pessima fino a Straordinaria...
+827|...in tutto otto livelli.
+828|In ordine: Straordinaria, Ottima, Buona,/Discreta, Così così, Scarsa, Cattiva...
+829|E sai quando cambia?
+830|Dopo una battaglia, dormendo in locanda o con l'offerta a Biancaneve.
+831|Tienilo a mente!
+832|Sotto la città passano i canali sotterranei, come vedete.
+833|I canali arrivano fino al porto. Se usciamo da lì...
+834|...prendiamo i pirati alle spalle! Ottimo piano!
+835|Che forte, Moana! Su di te si può contare!
+836|È tutto il tempo che quella si dà arie davanti al sergente! Uffa!
+837|Le chiuse sono quattro: chiudete tutte le valvole e andate al porto.
+838|Però vanno chiuse nell'ordine giusto, quindi attenti!
+839|Il piano è deciso. Al resto pensaci tu, zietto.
+840|...cioè, tipo, ora X?
+841|Sopra ci sono i pirati. Meglio non uscire allo scoperto.
+842|Girare la valvola?
+843|La chiusa è già aperta.
+844|La chiusa è già chiusa.
+845|Gero? Ho chiuso la chiusa, ma l'acqua non scende...
+846|Kuuu ku ku ku
+847|Mi sa che non basta chiudere solo questa valvola.
+848|Se non le chiudiamo tutte, l'acqua non se ne va del tutto.
+849|Allora andiamo a cercare le altre!
+850|Zietto, siamo quasi al porto. Guarda!
+851|Mh...? Cos'è questa presenza...? ...!! ATTENTI!
+852|GWAAAAAAH!!
+853|Il plotone Keroro proteggerà Moana! Plotone, caricaaa!
+854|Dannazione, è scappato...!
+855|Quel canale porta al porto. Inseguiamolo!
+856|Cioè, tipo, caccia all'uomo?
+857|Salire sulla nave?
+858|Ehi, sergente, riposati un po' e fatti un giro in città.
+859|È fatta apposta per far divertire noi gente di mare!
+860|Capitano, lei ci ha salvato la vita. Saprò sdebitarmi!
+861|Ma figurati! In mare ci si dà una mano a vicenda.
+862|Noi andiamo a farci un bicchiere alla taverna.
+863|Se vi va, venite anche voi, sergente. Ci divertiamo! A dopo!
+864|Capitan Frog, eh? Proprio un uomo in gamba.
+865|Gli uomini di mare... Che fascino.
+866|Bene, capitano, facciamo un giro in città.
+867|Moana! Aspetta un momento!
+868|A noi serve assolutamente la nave del Capitano!
+869|Ti prego, non pignorargliela! Chiudi un occhio!
+870|Allora lo paghi tu il debito del Capitano?
+871|Ehm, ecco, avremmo anche noi le nostre spese...
+872|Tanto per sapere, a quanto ammonta il debito?
+873|Un milione di Gold.
+874|Alt! Ma il nostro portafoglio non ha tutte quelle cifre!
+875|Oh? Questa scena mi sembra di averla già vista...
+876|D-Di questo passo, altro che invadere la Terra! Non torneremo più...
+877|Resterò chiuso in questo mondo fino alla fine dei miei giorni?!
+878|Non è giusto! Volevo solo giocare a un videogioco!!
+879|Zietto......... Allora...
+880|Se mi aiuti con il lavoro alla Capitale dell'Acqua...
+881|...lascerò perdere il pignoramento della nave.
+882|...cioè, tipo, do ut des?
+883|Gero! Davvero?! Grazie infinite, Moana!
+884|M-Ma non farti strane idee, chiaro?!
+885|Mi serviva manodopera e ho pensato di farmi aiutare, tutto qui.
+886|N-Non è che ci rinuncio per te, zietto! Sia chiaro!
+887|Pur di avere la nave, farò qualunque cosa!
+888|Allora, quando sei pronto, vieni al porto, zietto.
+889|Zietto, ti ho preparato un vestito da vero marinaio. Tieni!
+890|Su, il tempo è denaro! Si va alla Capitale dell'Acqua!
+891|...cioè, tipo, si salpa?
+892|Portava lo stesso bracciale di quella Alea.
+893|Alea cercava gli equipaggiamenti leggendari. Forse anche la piratessa...
+894|Beh, per ora riportiamo la nave al Capitano!
+895|Aperto con/<1>!
+896|È chiuso a chiave. Pare non ci sia nessuno.
+897|Il Capitano ci aspetta! Tutti alla taverna!
+898|Il Capitano ci aspetta alla taverna! Andiamo!
+899|Capitan Frog ci aspetta alla taverna. Andiamo.
+900|A proposito, il Capitano non ci aspettava alla taverna?
+901|Non possiamo disdegnare l'invito del Capitano.
+902|Ehi, salite sulla nave di Moana?
+903|Benvenuto nella Città della Gioia! Eh eh... Che bel tipo...
+904|Benvenuto nella Città della Gioia! Eh eh... Divertiti...
+905|Devo proprio ringraziare Moana...
+906|Mh? Che c'è? Non conosci Moana?
+907|E va bene, visto che siete in città, ve lo racconto io.
+908|Moana è una persona eccezionale!
+909|È una mercante, quindi è ricca, si sa. Ma non se ne vanta mai...
+910|...anzi, a volte presta soldi senza interessi ai poveracci come me.
+911|Una volta gli strozzini stavano per farmi fuori...
+912|...ed è stata lei a salvarmi. Non lo dimenticherò mai.
+913|E poi è bella, allegra, gentile...
+914|Aaah! Se avessi dieci anni di meno...!
+915|......Uff.
+916|Allora, avete capito chi è Moana?
+917|Se avete qualche problema, parlatene con lei.
+918|Vi aiuterà di sicuro.
+919|Se avete qualche problema, parlatene con Moana.
+920|Ma quanti debiti aveva Capitan Frog...?
+921|Se persino Moana è arrivata a tanto, dev'essere una bella cifra...
+922|Capitan Frog si è ripreso la nave?
+923|Però! Brava Moana! Allora è proprio gentile...
+924|Mh? È arrivato Frog? Non andrà a finire male...?
+925|Pare che Moana si sia presa la nave di Frog.
+926|Lo sentivo io. Ma con tutti quei debiti era scontato.
+927|Frog si è ripreso la nave!
+928|Ah, meno male, meno male!
+929|Che ne dici di una sfida uno contro due a eliminazione?
+930|Tu sei l'uno e io il due! Ah, e non vale arrendersi!
+931|Allora? Giochiamo?
+932|Che fifone... Ho sprecato fiato.
+933|Uffa... Non hai le KeroCa? Allora aria!
+934|Eh? IO ho perso? Che trucco hai usato?
+935|...E va bene. La prossima volta ti batto di sicuro!
+936|Ah! Ho vinto io! Va' a lavarti la faccia e ripresentati!
+937|Miao!
+938|Miao?
+939|Co... Coccodè... Coccodèèè!
+940|Cococò... Coccodè!
+941|Bau bau!!
+942|Oh, che c'è? ...Ah ah ah ah ah ah!
+943|Che faccia buffa che hai! Ah ah ah ah ah!
+944|Stasera si beve fino in fondo! Guai a chi crolla!
+945|I-Io... mi sa che non ce la faccio più... Urp...
+946|Gah ah ah ah! Su, su, bevi, bevi!
+947|Ciaooo! Hai già dove dormire? Se no, vieni qui da noi~
+948|Uuuh... Che mal di testa... Accidenti, ho bevuto troppo...
+949|Aaah... Capitan Frog... Che uomo affascinante...
+950|Oh? Che c'è? Vuoi divertirti con me?
+951|Mi fa piacere, ma per me esiste solo Capitan Frog.
+952|Hic... Uiii~ Mh? Strano... La locanda era di qua... Hic...
+953|Locandaaa~ Dove sei finitaaa~ Vieni fuoriii~ Uiii~
+954|...E tu chi sei? Hic... Non starmi tra i piedi...
+955|Tieni, prendi e sparisci... Hic... Uiii~
+956|È un cibo portafortunaaa... hic... di noi marinai...
+957|Eeeh? ...Hic... Dalla faccia non ti basta...
+958|Tieni, pure questo... hic... e vattene viaaa... uiii~
+959|Bleah... H-Ho bevuto troppo... Aaah... Basta...
+960|Ehi, se avete tempo, perché non entrate a mangiare?
+961|Oh, avete fretta? Che peccato...
+962|Ehiii~ Ti va di giocare con me?
+963|Scherzo! Figurati se perdo tempo con un poveraccio come te!
+964|Su, sparisci!
+965|Ehilààà! Ve la godete, la vita? Ah ah ah!
+966|Quasi quasi smetto col pirata e faccio il bandito... Che ne dite?
+967|Divento bandito? O resto pirata?
+968|O torno a casa a fare il bravo figlio con la mamma?
+969|Ehi, ditemi la vostra.
+970|Avete ragione!
+971|Se mi togliete la pirateria, che mi resta?!
+972|Con o senza nave, io resto un pirata!
+973|Grazie!
+974|Capisco... Allora non mi resta che fare il bandito...
+975|Bene! Ho deciso! Farò il bandito!
+976|...Ma come si diventa banditi...?
+977|Mmh... In fondo mi sa che sto meglio da pirata...
+978|Ah...!?
+979|Non è che me l'avete consigliato apposta...
+980|...per farmelo capire?
+981|Voi...! Siete proprio brava gente!
+982|Resterò un pirata! Grazie!
+983|Fare il bravo figlio...
+984|Ora che ci penso, la mamma voleva che fossi un gran pirata...
+985|Ma certo! Lo devo anche a lei...
+986|...devo restare un pirata!
+987|Mi avete ricordato cosa provavo allora! Grazie!
+988|Con 6 di <1>/vi do 440 Gold.
+989|Con 6 di <1>/vi do 800 Gold.
+990|Ottenuti 440 Gold!
+991|Ottenuti 800 Gold!
+992|I deboli non mi interessano. ...Sparite.
+993|Voi... Vedo che ve la cavate.
+994|Se siete tutti allo stesso livello, vi darò un oggetto di famiglia.
+995|La forza dei tuoi compagni è troppo diversa.
+996|...Ripresentatevi.
+997|Mh. Vedo che vi siete allenati tutti allo stesso modo.
+998|Questo è un cimelio della mia famiglia... Trattatelo con cura.
+999|Continuate così e forse ci rivedremo.
+1000|Magari in un'altra città di mare...
+1001|Addio, dunque.
+1002|GERO!?
+1003|Ops, scusa! Mi ero distratto un attimo.
+1004|Non guardavo neanch'io. Siamo pari!
+1005|Oh, sei proprio un bravo ragazzo!
+1006|Se ci siamo incontrati è destino! Andiamo a mangiare?
+1007|Noi andiamo di fretta. Sarà per un'altra volta!
+1008|Ah, che peccato... Allora ciao ciao~
+1009|Fermo. Restituite ciò che avete rubato.
+1010|Ehi, ehi, ma di che parli?
+1011|AH!? N-Non c'è! Il mio portafoglio non c'è piuuu!
+1012|...Però. Siete meno fessi di quel che sembra.
+1013|Facce mai viste, e ho abbassato la guardia.
+1014|Non prendeteci sottogamba. Su, restituitelo.
+1015|Sì, certo! Come se lo restituissi!
+1016|LÌ!
+1017|Ugh...!
+1018|È fuggito. Che gambe svelte...
+1019|Però il portafoglio l'abbiamo ripreso.
+1020|Dororo, Giroro, grazie!
+1021|Senza di voi, stanotte si dormiva per strada!
+1022|Già. A proposito, Kururu...
+1023|Perché sei rimasto zitto mentre lo derubavano?
+1024|E non dirmi che non te n'eri accorto.
+1025|C'era da divertirsi...
+1026|È stato più forte di me.
+1027|Razza di...
+1028|Lasciamo stare, abbiamo perso tempo. Andiamo.
+1029|Mhhh? Io non sono mica ubriacooo... Hic
+1030|Benvenutiii! Guardate un po' quello che vi pare.
+1031|Benvenuti! Che cosa vi serve?
+1032|Benvenuti! Sono 50 Gold a notte.
+1033|Bene, avete la faccia riposata! Su, buon viaggio!
+1034|Tsk... Degli squattrinati... Fuori di qui!
+1035|Come, non siete clienti? Allora fuori!
+1036|Sotto il letto c'è il diario di qualcuno!
+1037|Leggere i diari altrui è da maleducati!
+1038|Gero...? Questo diario... Guardando bene, c'è un nome...
+1039|Ca...pit... F...og...?
+1040|È tutto sbiadito, non si legge...
+1041|Keroro rimette a posto il diario!
+1042|Sotto il letto c'è il diario di qualcuno.
+1043|La macchia sul muro in fondo sembra una faccia... È solo un'impressione, no?
+1044|FFFH!!
+1045|Il gatto non si fida di Keroro.
+1046|Ma se non ho fatto niente... Perché...?
+1047|Miao...?
+1048|Il gatto guarda Tamama con aria curiosa.
+1049|Ti incuriosisco?
+1050|Al gatto piace Giroro.
+1051|Oh, bravo, bravo.
+1052|Il gatto detesta Kururu.
+1053|Kuuu ku ku ku~ Come se m'importasse...
+1054|Al gatto piace Dororo.
+1055|Gli animali vanno trattati con riguardo.
+1056|Aaah, questa città è il massimo! Ogni giorno è una festa!
+1057|Benvenuti! Su, comprate, comprate!
+1058|Benvenuti! Scegliete pure con calma.
+1059|Ehi! Non mi lasciare indietro, sergente!
+1060|Dimenticavo: la nave è ormeggiata fuori città.
+1061|Io vi aspetto a bordo! Quando siete pronti, raggiungetemi!
+1062|Premi A per salire e scendere dalla nave.
+1063|In mare, con Y passi alla mappa della nave.
+1064|Dalla mappa della nave, parla col Capitano per tornare a quella del mondo.
+1065|Allora, plotone Keroro! A caccia di piratiii!!
+1066|Ehi, sergente, ti aspettavo! Il bello comincia adesso!
+1067|Bene, ciurma! Stasera offro io!
+1068|Uuuh! Uuuh! Che generoso, Capitano!
+1069|Su, bevete tutti! All'incontro col plotone Keroro! Cin cin!
+1070|Cin ciiin!
+1071|...E così ci siamo messi a cercare i tre equipaggiamenti leggendari!
+1072|Ah, ecco perché volevate attraversare il mare.
+1073|I tre equipaggiamenti leggendari... Mi piace! Ormai siamo in ballo!
+1074|Guarda qui: la rana che abbiamo in fronte è il nostro simbolo.
+1075|Tu mi sembri uno di famiglia, sergente! Voglio aiutarvi anch'io!
+1076|Gero! Ci darebbe una mano?!
+1077|Eccome! Siete in una botte di ferro! Ah ah ah!
+1078|Eh no, troppo comodo!
+1079|La nave del Capitano è stata pignorata dalla qui presente Moana.
+1080|Cosa, Moana?! Pignorare una nave così, di punto in bianco...
+1081|Gli affari sono affari, ma così esageri! Non hai un cuore?!
+1082|Riparazioni, ormeggio al porto, locanda, conto della taverna, eccetera...
+1083|...allora mi saldi tutti i conti arretrati fino all'ultimo spicciolo!
+1084|...cioè, tipo, recupero crediti?
+1085|E dove li prendo tutti quei soldi?!
+1086|Allora non c'è altro da fare. Vogliate scusarmi. Buona serata a tutti!
+1087|Ecco un'altra sosia di Moa! Signorsì!
+1088|Grrr... È spuntata di nuovo quellaaa!
+1089|E adesso che le hanno preso la nave, che farà, Capitano?
+1090|Sono nato e cresciuto in mare. Senza nave, che mi resta...?
+1091|La nave è la mia anima.........
+1092|Al Capitano è volata via l'anima!
+1093|Per proseguire il viaggio ci serve la sua nave.
+1094|Dororo ha ragione. Inseguiamo quella donna!
+1095|Eeeh? Capitano senza nave è come... NAVE senza capitano! ...TIÈ!
+1096|Oh... Capitano, che battutaccia...
+1097|Capitano, non capisco una parola di quello che dice.
+1098|Oooh, sergente! Non chiamarmi più Capitano!
+1099|Il Capitano è quello che comanda su una nave!
+1100|Un Capitano senza nave non esiste! Io non esisto più!
+1101|La nave ce la siamo fatta ridare da Moana!
+1102|COSA...?! Davvero, sergente? L'hai fatto per me...?
+1103|In mare ci si dà una mano a vicenda! No, Capitano?
+1104|Sapevo di averci visto giusto con te! Ma come hai fatto?
+1105|È il premio per aver difeso Moana dalla piratessa.
+1106|......La piratessa?
+1107|Un momento. Non portava un bracciale così?
+1108|Precisamente!
+1109|Capisco. Allora so chi è.

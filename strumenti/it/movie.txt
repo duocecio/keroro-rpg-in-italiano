@@ -1,0 +1,131 @@
+#ScriptMovie/Script/000.dat
+145|È una bella giornata di sole e l'invasione della Terra da parte del plotone...
+267|...non avanza di un passo.
+332|Oggi il sergente è incollato a un videogioco. Pare si stia divertendo un mondo.
+502|Che colpo di fortuna, soldato Tamama!
+574|Ho scovato una console che non si vede neanche sulle riviste!
+691|Questa, se non erro... non sarà mica una rarità leggendaria?
+787|Nei mercatini dell'usato alieni ogni tanto spuntano fuori certi tesori!
+963|Lei gioca e io guardo, sergente! Non vale! Voglio toccarla anch'io!
+1097|Ma se a casa della signorina Momoka hai tutte le ultime console che vuoi!
+1206|Voi ricconi dovreste avere il buon cuore di cedere il passo...
+1315|DISGRAZIATI!! Vengo a vedere che combinate e state giocando?! E l'invasione di Pekopon?!
+1629|Gero... Ecco, questo... sarebbe...
+1693|Dunque...
+1760|...un nuovo piano d'invasione, signore!
+1904|Eh? Un piano d'invasione?
+1990|Affermativo!
+2039|Nome in codice: "Invasione di seconda mano"!
+2113|In questo gioco si cela la chiave...
+2186|...per conquistare Pekopon!
+2283|Oooh!
+2345|Anziché sperperare i fondi...
+2411|...per costruire altri robot...
+2486|...riciclare un vecchio gioco!
+2561|Un piano ecologico e conveniente!
+2635|Sì! Oggi l'ecologia è tutto!
+2796|Un'invasione grandiosa, sostenibile e rispettosa di Pekopon!
+2961|Allora ti sei deciso!
+3020|Keroro, mi rendi felice!
+3142|Bene! Caporale Giroro, resti in attesa fino all'inizio dell'operazione!
+3312|Mh! Ricevuto!
+3415|Che forte, sergente! A inventare scuse è il migliore dell'universo!
+3543|E ora che il guastafeste è sparito, si torna a giocare, signorsì!
+3643|Registro il nome dell'eroe e... si parte per l'avventuraaa!
+3787|A quanto pare è un classico gioco di ruolo.
+3877|Per prima cosa cerchiamo lo scopo della missione!
+4018|Che emozione! ...Uh? Sergente, cos'è questo teschio?
+4197|Gero? Che roba è? Vediamo... Lo faccio esaminare all'eroe...
+4369|Uh? Il teschio si è trasformato in un castello inquietante!
+4714|GEEEROOO!! Ma che diavolo?! Dal castello esce un'orda di mostri!!
+4974|Che colpo di scena, e siamo all'inizio! Questo gioco spacca!
+5073|Tiè! Tiè! Mostracci! Vi rispedisco al mittente!
+5202|Forza, sergente!
+5349|Gero...? Strano. Non risponde più a nessun comando.
+5560|Capitano! È successo un disastro! Accendete la televisione!
+5715|Gerooo? Cos'è tutta questa fretta, appuntato Dororo?
+5824|Zitto e accendi la TV! Muoviti!
+5933|La TV?
+6160|GERO! Ma quelli non sono i mostri del gioco di prima?
+6255|Allora è la pubblicità? Quindi era un gioco appena uscito?
+6396|Ma cosa vai blaterando?! Guarda bene lo schermo!
+6530|Le immagini che vedete sono in diretta!
+6614|Ripetiamo: a Oku-Tokyo sono apparsi all'improvviso dei mostri!
+6725|I residenti della zona sono pregati di allontanarsi subito!
+6905|Gero? Una chiamata da Natsumi!
+7042|EHI, STUPIDO RANOCCHIO! Che sono tutti questi mostri?!
+7130|Oh, Natsumi con la Power Suit, in piena lotta coi mostri.
+7293|E io che ne posso sapere...
+7354|Piuttosto, cos'è quella tenuta...?
+7449|Sono spuntati i mostri e si è attivata da sola!
+7591|Quella Power Suit ha la modalità d'emergenza incorporata.
+7686|Natsumi! Vengo a salvarti!
+7770|Io me la cavo! Voi trovate la causa e rimediate, piuttosto!
+7883|Tanto lo so benissimo che è colpa vostra!
+8057|Gero! È un malinteso! Io stavo solo giocando a un vecchio gioco...
+8170|...e per puro caso dei mostri identici hanno attaccato la città...
+8344|COSA?! Keroro! Allora stavi giocando davvero!
+8496|Ecco... questo... sarebbe...
+8578|Razza di...!
+8695|Messer Giroro! Prima occupiamoci dell'emergenza!
+8864|Insomma, sbrigatevi a fare qualcosa! Capito?!
+8986|Si fa presto a dirlo...
+9083|Fa' qualcosa, subito! Se succede qualcosa a Natsumi, ti ammazzo!
+9262|G-Gerooo...
+9361|Ku ku ku~ Ho sentito tutto. Lasciate fare a me.
+9655|Capisco. Questa non è una semplice console...
+9800|Maresciallo Kururu, sfoderi le sue doti da hacker!
+9906|Kuuu ku ku ku~
+10019|Gero? Di nuovo Natsumi...
+10152|Allora?! Ancora niente?!
+10266|Ma... Non sono passati neanche cinque minuti!
+10365|E poi non è ancora dimostrato che la colpa sia mia...
+10497|Zitto e trova una soluzione! O pulirai il bagno! Per sempre!
+10744|GERO! Il bagno per l'eternità è troppo! Pietà!
+10901|Ecco, Natsumi mi ricatta di nuovo con le pulizie del bagno.
+10997|Stavo solo giocando... Perché tocca sempre a me?
+11122|E va bene! Plotone Keroro, in azioneee!!
+11215|Uniti come un sol uomo, supereremo questa crisi!
+11455|Vediamo... Questo così... Questo di qua... Fatto!
+11587|Ecco, capo. Basta premere questo pulsante.
+11721|Geroo! Siamo salvi! Allora premo subito il pulsante!
+11867|Gero? Se lo premo io... non divento mica un eroe?
+11997|Altro che pulire bagni in eterno! Sarei il salvatore di Oku-Tokyo! Un idolo!
+12128|Un anime tutto mio! Un film a Hollywood!
+12219|E con tutta quella fama, conquistare Pekopon sarà uno scherzo! Allora...
+12360|Fermi tuttiii! La parte dell'eroe è mia!!
+12479|Keroro, in azione!!
+12667|Gero?
+12763|La console... è sparita.
+12882|E i mostri? Natsumi sta bene?! Devo vederlo con i miei occhi!
+13196|C... Co... Cos'è quel castello sinistro?!
+13368|Sergente, è terribile! È il castello che c'era nel gioco!
+13547|COME DICE?!
+13672|Non solo il castello... Tutta la città ha un'aria assai insolita...
+13844|Keroro! Che cosa hai combinato?!
+13990|Ho premuto il pulsante e la console è sparita! Non ci capisco nulla nemmeno io!
+14216|Ku ku ku~ A sparire non è stata la console. Siamo stati noi.
+14396|C-Cosa significa, maresciallo Kururu?!
+14512|Quell'aggeggio era un teletrasporto che collega due mondi, a quanto pare.
+14680|Gerooo??? Un teletrasporto tra i mondi?!
+14813|Già. Hai premuto il pulsante e ci hai spediti in un altro mondo, capo.
+15010|Allora è colpa TUA!
+15144|Se premendolo si finisce in un altro mondo, certe cose vanno dette prima!
+15260|In un posto così assurdo non ci volevo venire nemmeno io!
+15436|Ma allora... non possiamo più tornare nel nostro mondo?!
+15593|Beh, un modo ci sarebbe. Per telefonarsi servono due telefoni, no?
+15711|Per collegare due mondi vale lo stesso discorso...
+15877|Quindi anche qui c'è un apparecchio uguale! Se lo troviamo...
+16040|...si torna a casa! Su Pekopon!
+16154|Eh, più o meno.
+16266|Un secondo apparecchio... Ma dove andiamo a cercarlo?
+16433|Sergente! Il castello da cui uscivano i mostri non è sospetto?
+16601|Geroo! Bravissimo, soldato Tamama! Proposta accolta!
+16720|In effetti, il posto più sospetto è proprio quel castello!
+16912|Plotone Keroro! Verso il castello, avantiii!!
+17086|Ho perlustrato un poco i dintorni. Come temevo, non siamo su Pekopon, bensì...
+17274|Toh! Dororo, dove ti eri cacciato?
+17377|Ora che ci penso, a un certo punto eri sparito.
+17653|Che crudele, Keroro...
+17825|Però adesso ci siamo tutti! Sergente, lo ridica da capo, la prego!
+18004|E va beneee! Di nuovo, verso il castello: plotone Keroro, avanti!! ...Signorsì!

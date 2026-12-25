@@ -1,0 +1,430 @@
+3130|Gero!? Un'altra copia di Summer?!
+3131|RAIN!? Che ti è successo?
+3132|Sei tutto ferito!
+3133|Gero... Stavolta è quella vera?
+3134|Principessa, ti affido Rain. Noi andiamo avanti.
+3135|M-Ma...
+3136|Rain, ha ragione lui. Con quelle ferite non puoi combattere.
+3137|Rain, è un ordine: sta' zitto e fatti medicare.
+3138|......Come desidera.
+3139|Allora voi prendete questo. A qualcosa vi servirà.
+3140|Rain vi dà/<1>!
+3141|Summer vi dà/<1>!
+3142|Aggiunti i supporti di Rain e Summer!
+3143|A Rain ci penso io. In cambio, voi occupatevi del mago!
+3144|A Rain ci penso io. Voi occupatevi del mago!
+3145|...Non badate a me.
+3146|Piuttosto, voi puntate dritti al mago.
+3147|Script dopo lo scontro con Mimicry.
+3148|Vengo a vedere come sta la mia sorellina, e tu mi rispondi così?!
+3149|Infatti, Mimicry! Chiedi subito scusa a Ilinx!
+3150|Eh eh, è che io non sono tonta come voi due, sorelline.
+3151|Mi date sempre della bambina, e mi avete stufata!
+3152|Lo sapete, no, chi di noi tre ha la magia più potente?
+3153|Che cosa? Vuoi che ti chiuda quella boccaccia?!
+3154|Eh eh~ Mah, chissà se ne sei capace... EH!?
+3155|OH OH OH OH!! Tonta! Ma dove miri...
+3156|Aaah~...
+3157|Con la mia magia rischiavate di morire, sorelline...
+3158|...quindi vi basti una botola! Ciaociao! Dunque...
+3159|Tolte di mezzo le scocciatrici, adesso tocca a voi!
+3160|Quel che ha detto, e quel bracciale...
+3161|Allora il mago che vuole la spada è una di loro.
+3162|Non mettermi insieme a quelle tontolone delle mie sorelle!
+3163|Eh eh, se siamo uguali o no lo scoprirete presto a vostre spese!
+3164|Quelle due le abbiamo già battute!
+3165|È la più piccola, ma quanta sicurezza!
+3166|No, i suoi poteri sono molto superiori a quelli delle altre due.
+3167|Capo, qui è meglio non abbassare la guardia.
+3168|Eh eh, vi farò vedere io di che cosa sono capace!
+3169|Non ci credo! Perché? Perché ho perso IO?!
+3170|Perché voi siete sola. Ecco perché.
+3171|Per quanto si sia forti, da soli non si può combattere.
+3172|Infatti! Il nostro legame è eterno e indistruttibile!
+3173|HAI CAPITO, BRUTTA SCEMA?!
+3174|Per battere il plotone Keroro ti ci vuole un milione d'anni, nanerottola!
+3175|Ugh...!! Non dirmi che sono BASSAAA!!
+3176|FERMA!
+3177|Che cosa volete fare con i tre equipaggiamenti leggendari?!
+3178|Perdere e pure spifferare tutto? Non sono così tonta!
+3179|Non ve lo dico nemmeno per sogno! PRRR!! Ciaociao!
+3180|Non vanno d'accordo, ma a scappare sono brave uguali!
+3181|Uff, vi ho raggiunti! ...Uh?
+3182|Non mi dite che avete già sconfitto il mago!
+3183|Una maghetta così bassa, per il plotone Keroro, è uno scherzo!
+3184|Ah... Beh, allora intanto scendiamo giù?
+3185|SÌ! Noi volontari siamo l'ultima speranza di questo regno!
+3186|M-Ma quella...!
+3187|Mi sentite?!
+3188|Noi sconfiggeremo a ogni costo il mago della Torre!
+3189|Principessa Summer!
+3190|Oh, Rain, che c'è? Sto facendo un discorso importante.
+3191|Ma non l'avevano rapita i maghi?!
+3192|Eh, RAPITA?! Rain, ma che vai dicendo?
+3193|Ho fondato i volontari per andare noi a dargli una lezione!
+3194|Perché, di questo passo, quelli a Royal City...
+3195|...continueranno a dare fastidio! Vogliono questa...
+3196|...la spada leggendaria!
+3197|Gero! La spada leggendaria!
+3198|Oh? Conoscete la spada leggendaria?
+3199|Altroché! Noi siamo in viaggio proprio per trovarla.
+3200|Ah... Questa spada...
+3201|Aaah... Sì, sì! Non è affatto una cattiva idea!
+3202|Se la spada non c'è più, nessuno darà più fastidio al mio regno!
+3203|Allora, se diamo una lezione al mago, la spada la regalo a voi!
+3204|EH!? No, è un tesoro della famiglia reale! Senza il permesso del re...
+3205|Spada più, spada meno! Basta che ci lascino in pace.
+3206|La cosa più importante è che il popolo viva sereno.
+3207|Questo amore per il suo popolo... È proprio identica a Natsumi...
+3208|Allora voi dovete fare l'esame per entrare nei volontari!
+3209|Un esame?
+3210|Sì! Insieme a Rain!
+3211|Eh? A-Anch'io?
+3212|Ovvio! Da quando saresti uno dei volontari?
+3213|Non ancora, no? E allora devi fare l'esame!
+3214|Ma no... Perché proprio io, cavaliere della guardia reale, dovrei...
+3215|Hai qualcosa da ridire?
+3216|È inutile, Rain. Sai bene com'è fatta la principessa.
+3217|È un esame facile. Sul Monte del Sole...
+3218|...prendete l'uovo dell'Uccello Sacro.
+3219|Se avete capito, su, andate!
+3220|COOOME...? Io vi avevo detto di prendere l'uovo...
+3221|Non c'è bisogno di arrabbiarsi... È che...
+3222|Rubare un uovo così sarebbe stato crudele... Vero, Rain?
+3223|Eri d'accordo anche tu! Adesso vuoi fare il finto tonto?!
+3224|Va bene, dai.
+3225|Se Rain dice che siete arrivati al nido, sarà vero. E c'è il guscio!
+3226|Da adesso siete ufficialmente dei volontari!
+3227|E ora verso sud: il deserto e la Torre del Mago!
+3228|Noi saremo l'avanguardia: attaccheremo prima degli altri.
+3229|Gero? Ci andiamo da soli?
+3230|Per le azioni segrete la regola è: pochi ma buoni.
+3231|Allora, per essere più forti, vi potenzio i supporti.
+3232|Finalmente è pronto per il combattimento. Ku ku ku~
+3233|Ho aumentato la batteria e quanti ne potete chiamare...
+3234|...poi dagli un'occhiata, capo.
+3235|Allora, avanguardia dei volontari!
+3236|Attraverso il deserto, verso la Torre del Mago... avantiii!
+3237|...Prima, però, preparatevi per bene in città, chiaro?
+3238|Questa è Balorda Town, dove si ritrovano gli avventurieri.
+3239|Benvenuti! Per l'avventura serve roba, no? Su, guardate!
+3240|Benvenuti! Se partite, vi consiglio di fare scorta.
+3241|GAH AH AH AH! Benvenuti!
+3242|...Facciamo scambio?
+3243|Chicchirichì!
+3244|Se vuoi essere dei nostri, devi superare l'esame di Summer!
+3245|Summer! Fate attenzione! Noi arriviamo dopo di voi!
+3246|Ho sentito che il mago è stato sconfitto...
+3247|Lo sapevo, Summer è fortissima!
+3248|Dobbiamo prepararci bene: il mago va battuto a tutti i costi!
+3249|Grazie per aver sconfitto il mago! Ora torno a casa tranquilla.
+3250|Che c'è? Se vuoi rimorchiare, vai altrove. Sei d'impiccio.
+3251|...Che c'è? Se non ti serve nulla, non parlarmi.
+3252|Ehi, stammi un po' a sentire, dai! Tanto non hai da fare, no?
+3253|Certe tecniche e magie modificano le statistiche per un po'.
+3254|Forte, eh?
+3255|Quando fanno effetto, vicino all'icona del volto...
+3256|...ne compare un'altra che indica quale.
+3257|Le variazioni sono queste:
+3258|Attacco su,/Attacco giù...
+3259|Difesa su,/Difesa giù...
+3260|...Velocità su e/Velocità giù!
+3261|Se vuoi battaglie più comode, prova a usarle!
+3262|Se mentre ti pari premi due volte in fretta di lato...
+3263|...fai uno scatto!
+3264|Così schivi in un attimo gli attacchi del nemico.
+3265|Me l'ha insegnato un avventuriero. Ti è servito?
+3266|Con 6 di <1>/vi do 500 Gold.
+3267|Con 6 di <1>/vi do 900 Gold.
+3268|Ottenuti 500 Gold!
+3269|Ottenuti 900 Gold!
+3270|Oh? Che c'è? Se volete superare l'esame...
+3271|...prendete sul Monte del Sole l'uovo...
+3272|...dell'Uccello!
+3273|Il Monte del Sole è a sud-est di qui.
+3274|Che confusione... Volontari o chi per loro, io non so...
+3275|...ma del mago si occupino da soli.
+3276|Oh, il mago è stato sconfitto? Beh, a me non cambia nulla.
+3277|Lo sapete? Hanno formato dei volontari contro il mago!
+3278|E a capo c'è una donna! Però è un maschiaccio...
+3279|...e chissà se ce la fa davvero a battere il mago.
+3280|Però, quel maschiaccio! L'ha sconfitto davvero!
+3281|Senti, pare che qui in giro ci sia una donna bravissima con la spada...
+3282|Ne hai sentito parlare? Vorrei sfidarla almeno una volta.
+3283|Ah, a sconfiggere il mago è stata proprio quella spadaccina?
+3284|Ah ah! Sfidare quel mago... I volontari sono impazziti!
+3285|Sarà pure forte e intelligente, ma è una donna!
+3286|Vanno a morire.
+3287|Hanno sconfitto il mago...
+3288|...Le donne non vanno prese sottogamba, eh...
+3289|Mh? Che c'è? Io nei volontari non ci entro.
+3290|Accidenti... Se sapevo che lo battevano, partecipavo anch'io...
+3291|Ehi, mai visto da queste parti. Sei nuovo?
+3292|Principessa, niente pazzie, eh? Se c'è pericolo, scappi subito!
+3293|Pensate prima di tutto a restare vivi. Non dimenticatelo!
+3294|Ehi! Siete tornati vivi! È questo che conta.
+3295|Che c'è? Capire la forza dell'avversario fa parte del mestiere.
+3296|Non aggiungo altro... ...Badate alla principessa.
+3297|Battere il mago prima che arrivassero gli altri...
+3298|Ehi, ti va una sfida KeroCa uno contro uno con me?
+3299|Ah, e niente resa! Allora?
+3300|...Capisco. Se ti va, fammi un fischio.
+3301|Bene! Si comincia!
+3302|...La grinta mi piace, ma non hai le KeroCa.
+3303|Quando le compri, sfidiamoci!
+3304|Però, mica male, voi! Se avete tempo, giochiamo ancora!
+3305|Heh... Hai ancora da imparare... Riproviamoci! Grazie!
+3306|Miau?
+3307|Kyah!
+3308|Aaah! Sc-Scusateee!
+3309|Uuuh... Sono inciampata ancora e ho bagnato il cliente...
+3310|Benvenuti! Sono 50 Gold a notte.
+3311|Ehi, dormito bene? Diamoci dentro anche oggi!
+3312|Ahi, mi sa che non bastano. Beh, capita!
+3313|Non strapazzatevi, eh? Se crollate per strada, è peggio!
+3314|Benvenuti! Per dormire, chiedete a quello qui accanto a me.
+3315|Ah, già. Ve lo dico, tanto per essere chiari:
+3316|eroi, guerrieri, chierici e maghi qui non ne abbiamo!
+3317|Ultimamente me lo chiedono di continuo. Che razza di scherzo è...?
+3318|È proprio una seccatura.
+3319|Ehi, come va?
+3320|Mh? Siete qui per cercare lavoro anche voi?
+3321|Allora ho quello che fa per voi.
+3322|3 <1>/8 <2>
+3323|C'è da raccogliere questo. Come paga:/<1>.
+3324|Che ne dite? Accettate?
+3325|Vedo che siete carichi! Allora conto su di voi.
+3326|Mh? Sicuri? Per me va bene, eh...
+3327|Beh, se vi va, tornate pure.
+3328|Adesso l'incarico è questo:
+3329|c'è da raccogliere quella roba. Siete dei professionisti, no?
+3330|Oh, tutto come richiesto! Ecco la paga: <1>.
+3331|Mica male! Conto su di voi anche dopo.
+3332|Ehi, c'è un incarico! Stavolta è un po' più laborioso...
+3333|5 <1>/7 <2>
+3334|5 <1>
+3335|Vogliono questa roba. Paga:/<1>.
+3336|Oh, lo fate? Bene, bene!
+3337|Allora conto su di voi!
+3338|Capisco... E io che ero convinto che avreste accettato...
+3339|Beh, lo farete quando ne avrete voglia.
+3340|C'è da raccogliere quella roba. È una seccatura, ma ci contate, no?
+3341|Ehi, come va l'incarico? Procede tutto bene?
+3342|Conto su di voi!
+3343|Ehi, anche oggi c'è un incarico!
+3344|Pure stavolta mi sa che sarà un po' laborioso.
+3345|7 <1>/10 <2>
+3346|3 <1>/2 <2>
+3347|Vogliono questa roba. La paga è/<1>.
+3348|Che ne dite? Accettate?
+3349|Oh, così mi piacete! Bene! Mettetecela tutta!
+3350|Tutto come richiesto. Bene, bella roba!
+3351|Ecco la paga: <1>.
+3352|Se arriva altro, conto ancora su di voi! Con voi vado sul sicuro.
+3353|Oh, siete voi! Mi aspettavo che arrivaste a momenti.
+3354|L'incarico di stavolta mi sa che è una bella sfacchinata.
+3355|9 <1>/10 <2>
+3356|6 <1>/3 <2>
+3357|Sapevo che l'avreste detto! Allora conto su di voi.
+3358|C'è da raccogliere quella roba. Per voi è una passeggiata, no?
+3359|Conto su di voi!
+3360|9 <1>/10 <2>
+3361|6 <1>/3 <2>
+3362|Non vi smentite mai! Siete proprio in gamba!
+3363|E con questo gli incarichi che avevo sono finiti.
+3364|Per un po' potrò aiutare mio fratello alla locanda!
+3365|Se arriva altro, conto ancora su di voi!
+3366|Grazie a voi ho sbrigato tutto il lavoro!
+3367|Senti, hai per caso/<1>?
+3368|Se ce l'hai, me lo regaleresti?
+3369|Senti, me lo regali, poi,/<1>?
+3370|Regalare <1>?
+3371|Ah, no... Beh, così su due piedi, lo capisco.
+3372|...Oh? Ma non ce l'hai!
+3373|Non offrire quello che non hai! La prossima volta sta' attento, eh?
+3374|Grazie! In cambio ti do questa!
+3375|E pure questi!
+3376|Sai, questa ricetta me l'ha insegnata il padrone della locanda.
+3377|Tra gli avventurieri è famosa: non ci si stanca mai di mangiarla!
+3378|Provate a farla anche voi! Ciao!
+3379|Allora, le fate le crocchette?
+3380|Una volta assaggiate non se ne può più fare a meno!
+3381|I volontari? Non mi interessano. Voglio vivere senza legami.
+3382|Voi non siete di queste parti, vero? Siete alle prime armi?
+3383|Che c'è? Entrare in camera di una signora senza bussare! Maleducati!
+3384|Ah! Signore! Buongiorno!
+3385|Caì, caì...
+3386|Ehilà! Qui non c'è nulla, ma fate come a casa vostra!
+3387|I volontari... Ne fa parte pure mio marito...
+3388|È pericoloso, vorrei che smettesse.
+3389|Aaah, mio marito è tornato sano e salvo! Che sollievo!
+3390|Signore, ce le hai le KeroCa? Giochiamo tre contro tre!
+3391|Uffaaa... E io che credevo di poter giocare, finalmente...
+3392|Uh? Signore, ma tu non hai le KeroCa...
+3393|Scusa se ti ho chiesto di giocare...
+3394|Aaah... Ho perso... Signore, giochiamo ancora, eh?
+3395|Eh eh! Ho vinto io! Grazie, signore!
+3396|Aaah, ho rischiato la pelle più volte, ma sono tornato da mia moglie!
+3397|Ku ku ku... Me n'ero scordato...
+3398|Voleva tornare a casa e ce l'ho spedito. Ku ku ku~
+3399|Zietto, qui ci pensa Moa!
+3400|Zietto, qui ci pensa Moa! ...cioè, tipo, retroguardia?
+3401|Adesso qui non ho niente da fare. Ku ku ku~
+3402|Ehi, ehi, non si entra in camera d'altri senza permesso.
+3403|Scontro evento 2
+3404|Scontro evento 3
+3405|Dopo scontro evento
+3406|A proposito, zietto, mentre eravate in viaggio...
+3407|...ho trovato questo. Ti può essere utile?
+3408|Oooh!! Ma questo è il Gundam 5!?
+3409|Moa, vedo che te ne intendi!
+3410|Sono commosso e riconoscente!!
+3411|Moa è felice di esserti utile, zietto!
+3412|...cioè, tipo, onoratissima?
+3413|Zietto, io resto qui a continuare l'analisi di questo mondo!
+3414|Zietto, alla base ci pensa Moa! ...cioè, tipo, retroguardia?
+3415|Bentornato, zietto! Come va il viaggio?
+3416|Cioè, tipo, vento in poppa?
+3417|Ah... Bentornato, zietto! Sei tutto intero!
+3418|Stavo cercando di rimettere in funzione la base anche qui...
+3419|...ma i nemici sono entrati. Però la base l'ho difesa!
+3420|Gero... Mentre noi eravamo in viaggio...
+3421|...tu hai affrontato tutto questo per noi, Moa...
+3422|Ti sono sempre commosso e riconoscente!
+3423|Ma il nemico attacca ancora. Non possiamo stare tranquilli.
+3424|...cioè, tipo, occhi aperti?
+3425|Allora io mi chiudo in laboratorio per un po'. Voi arrangiatevi, capo.
+3426|Mentre Kururu lavora, noi prepariamoci agli attacchi!
+3427|Siete pronti?
+3428|Zietto! Nuovi intrusi nella base sotterranea!
+3429|Intrusi nella base sotterranea?! Ma chi...
+3430|Eh eh~ Vi siete fatti un covo in un posto simile, eh?
+3431|Volevate farla alla grande Mimicry? Che state tramando, si può sapere?
+3432|M-Ma questa è...
+3433|Volevate fregarci, eh? La grande Mimicry non ve lo permetterà!
+3434|Forza, venite tutti fuori!
+3435|Truppe, all'attaccooo!
+3436|È triste, ma questa è la guerra!
+3437|Il fuoco è debole! Che combinate?!
+3438|Zietto, ne resta uno solo!
+3439|In battaglia bisogna pensare sempre due o tre mosse avanti!
+3440|Non cadrò! NON CADRÒ, SIGNORSÌ!
+3441|Gero... È finita?
+3442|GRAAAH!! Dove si è cacciata quella mocciosa?!
+3443|Non si vede da nessuna parte. A fuggire è svelta come sempre.
+3444|Ehi, scusate l'attesa.
+3445|Kururu! Ma che stavi facendo?! Qui è stato un inferno!
+3446|Ku ku ku~ Ma che dici? Ho finito di gran corsa...
+3447|Non cascate per terra. Per cominciare... tadà!
+3448|È un radar che capta le deboli onde degli equipaggiamenti leggendari.
+3449|Dove indica la freccia, c'è un nuovo equipaggiamento.
+3450|Dite davvero?! È straordinario!
+3451|Però da quelle parti, senza una nave, non ci si arriva...
+3452|Ku ku ku~ Sapevo che l'avresti detto. Dai resti dell'altra nave... tadà!
+3453|GERO!? Q-Questa è...!
+3454|L'ho chiamata King Kero Ship. Farla coi rottami è stata dura, sai?
+3455|Si guida più o meno come la nave del Capitano.
+3456|È solo un po' più piccola della sua.
+3457|Che forte, Kururu!
+3458|E non è finita! Per ultimo, un extra: tadà!
+3459|Il Sistema di Supporto è stato potenziato!
+3460|Ho aumentato ancora la batteria e quanti ne potete chiamare.
+3461|Un radar per i nuovi equipaggiamenti, una nave, i supporti potenziati...
+3462|Con tutto questo lavoro non avrai da ridire, eh, capo?
+3463|Allora, zietto, un regalo anche da Moa!
+3464|Moa vi dà/<1>!
+3465|Aggiunto il supporto di Moa!
+3466|E poi, zietto, analizzando questo mondo ho scoperto una cosa:
+3467|le supertecniche mortali! Ora ti spiego.
+3468|Se in battaglia, durante Blazing Rise, premi L, usi la supertecnica!
+3469|È potentissima, quindi usala nei momenti decisivi!
+3470|...cioè, tipo, danni assurdi?
+3471|Le supertecniche mortali! Ricevuto, Moa!
+3472|Allora cominciamo col collaudo della King Kero Ship!
+3473|La nave è ormeggiata sulla costa a sud di casa Hinata.
+3474|A sud, dunque!
+3475|A caccia dei nuovi equipaggiamenti! Verso il mare aperto, let's go!
+3476|Con le supertecniche ora puoi impostare due gruppi di tecniche.
+3477|Nel menu Tecnica, passi dall'uno all'altro con sinistra e destra.
+3478|All'inizio le tecniche si assegnano al tasto A, quello dell'attacco.
+3479|Premendo START nella prima pagina del menu...
+3480|...puoi invece assegnarle a L + B.
+3481|Vedi <1>:
+3482|voci "Secondo gruppo di tecniche" e/"Modo dei comandi".
+3483|Uscire dalla base del plotone?
+3484|Benvenuti all'Oasi nel Deserto. Riposatevi pure con calma.
+3485|GERO!? Ma che ci fa davanti alla trappola di sabbia?
+3486|Tama? Che ci fa davanti alla trappola di sabbia?
+3487|Mh? Tu. Che ci fai davanti alla trappola di sabbia?
+3488|Ku ku ku~ Vuoi cadere nella trappola di sabbia?
+3489|State lontano, è pericoloso! Su, venite di qua!
+3490|Mmh~ Voglio <1>~
+3491|Grazieee~ Questo~ te lo dooo~ Sei~ un bravo tipo~
+3492|Tu~ non hai~/<1>~ Vai viaaa~
+3493|Tirchiooo~ Non ti parlo piuuu~
+3494|Sei~ tornatooo~
+3495|<1>~ <2>~/<3>~ Li voglio tantooo~
+3496|Mmh~ Grazieee~ Questo~ te lo dooo~ Sei~ mio amicooo~
+3497|<1>~ <2>~/<3>~ Non li haiii~
+3498|Vai viaaa~
+3499|Sei~ arrivatooo~ Ti aspettavooo~
+3500|<1>~ <2>~/<3>~ Li vogliooo~
+3501|Li voglio~ per forzaaa~
+3502|Mmh~ Grazieee~ Questo~ te lo dooo~ Sei~ il mio migliore amicooo~
+3503|<1>~ <2>~/<3>~
+3504|Non li haiii~ Vai viaaa~
+3505|Tirchiooo~ Non ti parlo piuuu~ Ti odiooo~
+3506|Non ti parlo piuuu~ Ti odiooo~
+3507|Sei~ un bravo tipo~ Il mio migliore amicooo~
+3508|Benvenuti! Dura là fuori, eh? Sono 50 Gold a notte.
+3509|Avete riposato bene? Allora ce la farete col deserto!
+3510|Pare che i soldi non bastino. Mi spiace, ma non posso ospitarvi.
+3511|Oh? Siete sicuri? Allora tornate!
+3512|Anche tu bloccato qui per la tempesta di sabbia?
+3513|Quella tempesta dovrebbe proprio darci un taglio!
+3514|La tempesta di sabbia è finita! Finalmente posso ripartire.
+3515|Grrr... Bau bau!!
+3516|Certo che voi, magri come siete, avete passato il deserto!
+3517|Beeene, se ci siamo incontrati è destino!
+3518|Vi do questa!
+3519|Tenete, vi do pure gli ingredienti.
+3520|Con questo piatto anche il più debole...
+3521|...torna subito in forma! .........Forse.
+3522|GAH AH AH AH! Non state a guardare il capello!
+3523|Tanto basta assaggiarlo per saperlo! Ciao!
+3524|Siete sempre magrolini! Lo mangiate lo Stufato Oscuro?
+3525|Con 6 di <1>/vi do 800 Gold.
+3526|Per passare di qui serve una stele con inciso un incantesimo.
+3527|Si tratta solo di trovare la stele con le scritte. Non è difficile!
+3528|Allora ci conto!
+3529|Aaah, sì, sì, è questa! La stele dell'incantesimo. Qui davanti...
+3530|"O spiriti che dormite su questo campo di battaglia..."
+3531|"...concedeteci ora di passare!"/...Ecco!
+3532|Gero!
+3533|Su, andiamo!
+3534|A sud di questa città c'è il punto segnato dal radar.
+3535|Gero! Che città imponente!
+3536|E c'è pure un castello enorme!
+3537|Qui forse sentiremo voci su quelle tre.
+3538|Prima di andare a prendere l'arma, raccogliamo informazioni.
+3539|Oh... Ma siete voi! Che ci fate in un posto simile?
+3540|Oh! Il Dio della Montagna!
+3541|Siamo ancora in viaggio a caccia dei nuovi equipaggiamenti!
+3542|Oh... Ne avete di grattacapi anche voi, eh?
+3543|Allora vi do questo. In qualche modo vi aiuterà.
+3544|Il Dio della Montagna vi dà/<1>!
+3545|Aggiunto il supporto del Dio della Montagna!
+3546|E lei, signor Dio, che ci fa da queste parti?
+3547|Sono rimasto troppo tempo sul monte...
+3548|...e viaggio per conoscere un po' il mondo.
+3549|Ogni tanto è bello uscire. Viaggerò ancora per un po'.
+3550|Statemi bene!
+3551|Ehi, Sannojo! E questi tipi bislacchi che ti porti dietro?
+3552|Ah ah! "Bislacchi", che cattivo! Sono i miei nuovi amici!
+3553|Però! Gli amici di Sannojo sono pure amici miei!
+3554|Ehilà, tipi bislacchi! Piacere!
+3555|Ecco, questa è casa mia. Entrate pure, senza complimenti!
+3556|Sannojo, allora ci salutiamo qui.
+3557|Vivrete ancora per un po' da cittadino comune?
+3558|No, mi sono deciso. Domani stesso prenderò il posto di mio padre.
+3559|Oggi diciamo addio a Sannojo, il pittore spensierato.

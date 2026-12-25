@@ -1,0 +1,390 @@
+1110|Senti, sergente, ti va una bella caccia ai pirati?
+1111|Mh... Se la piratessa e Alea sono in combutta...
+1112|...potremmo trovare indizi sui tre equipaggiamenti leggendari.
+1113|Allora non perdiamo tempo! ...Anzi, alt, sergente.
+1114|Non è granché come grazie per la nave, ma prendi questo.
+1115|Aggiunto il supporto di/Capitan Frog!
+1116|È il segno della nostra amicizia! Vedrai che ti servirà.
+1117|Gero! Un segno di amicizia! Lo custodirò gelosamente!
+1118|Bene, sergente, con la nave ti porto dove vuoi!
+1119|I pirati stanno da queste parti: a sud-est della città.
+1120|Bene, sergente! Si va a caccia di pirati!!
+1121|......La nave... è la mia... la mia anima....../......La mia......
+1122|Il covo dei pirati è a sud-est della città.
+1123|Bene, sergente! Andiamo a caccia di pirati!
+1124|Anch'io, una volta, facevo il predone in questi mari!
+1125|Anche Capitan Frog è arrivato al capolinea...
+1126|Oh, si è ripreso la nave? Buon per lui!
+1127|Uiii~ Hic...!
+1128|Era un pezzo che Capitan Frog non si faceva vedere qui.
+1129|Povero Capitan Frog! L'altra volta il tesoro, adesso la nave...
+1130|Meno male per la nave!
+1131|Così rivedremo Capitan Frog in tutto il suo splendore!
+1132|Chi ha paura dei debiti, non beve!
+1133|Capitan Frog, che capitombolo! Chi l'avrebbe detto...
+1134|Capitan Frog si è ripreso la nave, dico bene?
+1135|Che bella notizia! UOOOH! Stasera si beve!!
+1136|UOOOH! Stasera si beve!!
+1137|Chi ha paura di Moana, non beve!
+1138|Per un marinaio la nave è l'anima...
+1139|Quella Moana... Ci è andata giù pesante.
+1140|Io a fare tutti quei debiti non ci arriverei mai...
+1141|Moana che restituisce una nave! Che cosa le è preso?
+1142|Mah, chi se ne importa!
+1143|Aaah! Il bicchiere bevuto qui è sempre il migliore!
+1144|Non penserai di battermi a chi beve di più!
+1145|Ah! E chi si fa battere da una signorina?
+1146|Hai fegato! Ma non vincerai!!
+1147|Mi chiamano "Pozzo senza fondo"! Guarda qua!!
+1148|Tsk! Non prendermi sottogamba!
+1149|...Ogni tanto vorrei bere da solo e in silenzio...
+1150|Se ne vanno, finalmente c'è silenzio...
+1151|...e ora il gatto...
+1152|Miaouuun~
+1153|Ehi, ospiti! Siete in ritardo! Su, mangiamo a più non posso!
+1154|Ci hanno pignorato la nave... Non... Non può essere...
+1155|Sergente, siete in ritardo! Su, su, ordinate anche voi!
+1156|Se ci portano via la nave, da stasera dove dormiamo...?
+1157|Il Capitano vi aspetta! Andate da lui!
+1158|Non sapevo che il Capitano avesse tutti quei debiti...
+1159|E la nave...? Adesso che si fa...?
+1160|Eh eh... Sergenteee~ Te la stai godendo?
+1161|Ehi, ehi... Senza la nave, noi che cosa diventiamo...?
+1162|Gah ah ah ah! Su, su, state mangiando?!
+1163|La nave del Capitano... in mano a quella ragazzina...
+1164|Io però, nave o non nave, seguirò il Capitano ovunque!
+1165|Avete scelto che cosa ordinare?
+1166|Mi fa piacere che il Capitano e i suoi vengano spesso, ma...
+1167|...dopo, pulire è una faticaccia...
+1168|Benvenuti! Divertitevi finché volete.
+1169|Mi dispiace per il Capitano, ma se l'è cercata...
+1170|Benvenuti!
+1171|Consegnare <1>?
+1172|Mh? Un pacco da parte di Moana?
+1173|Consegnato <1>!
+1174|Ah, quello che avevo ordinato! Grazie per la consegna!
+1175|Aspettate un momento, vi scrivo la ricevuta.
+1176|...Ecco fatto. Portatela a Moana, per favore.
+1177|Nfuuu...! Benvenutiii! Divertitevi tantooo!
+1178|Mah... Quell'uomo... Tutti i santi giorni in giro a bighellonare...
+1179|Io da grande voglio diventare come Moana!
+1180|E così mamma e papà si riposano!
+1181|Capitan Frog, oggi mi ridai i soldi che mi devi!
+1182|C-Cosa!? R-Ritirata generaleee!!
+1183|Fermati subitooo!!
+1184|Io, da grande, andrò per mare come Capitan Frog!
+1185|E diventerò un pirata fortissimo!
+1186|Come? Non sapete neanche correre in battaglia?
+1187|Basta premere in fretta due volte nella stessa direzione!
+1188|È comodo per avvicinarsi al nemico. Provateci!
+1189|Eh eh... Che ne dite? Una sfida KeroCa tre contro tre con me?
+1190|Ma guarda, peccato.
+1191|Ma guarda, non avete le KeroCa? E allora non dite di sì!
+1192|Oh, ho perso... Eh eh, ma mi sono divertita.
+1193|Grazie! Giochiamo ancora, eh?
+1194|Eh eh... Mi sono divertita. Grazie!
+1195|KeroCa... Le avete...? Sfida... tre contro uno... a eliminazione...
+1196|...Che volete? Siete qui per combattere ancora?
+1197|Allora sfida... tre contro uno... a eliminazione...
+1198|Allora, che ne dite?
+1199|Ah... Tornate quando ne avete voglia...
+1200|KeroCa... Non le avete... Niente... sfida...
+1201|Ecco... Se le trovate, tornate pure qui.
+1202|Ah... Ho perso... Se vi va di combattere... tornate...
+1203|Facile... Quando volete... Diventate più forti...
+1204|In questa grotta ci sarà il covo dei pirati, o un passaggio.
+1205|Allora, se vediamo un pirata, lo seguiamo di nascosto!
+1206|Gero! Un pirata! Seguiamolo subito!
+1207|Ah... Sergente! Guardi laggiù!
+1208|Un passaggio segreto, proprio lì...
+1209|Ecco come passavano i pirati nonostante il canto di Momoel.
+1210|Andiamo all'assalto del loro covo!
+1211|Ehi, sergente, sveglio? ...Accidenti, ce la siamo vista brutta.
+1212|Gero... Ma dove siamo?
+1213|A quanto pare siamo finiti in una grotta.
+1214|E la nave? E gli uomini del Capitano?
+1215|A quanto pare ci siamo salvati solo noi.
+1216|Né la nave né gli altri si vedono.
+1217|Tranquilli, la gente di mare è dura! Saranno vivi da qualche parte.
+1218|Noi intanto cerchiamo l'uscita della grotta!
+1219|......Compra?
+1220|Ehi, vi porto in qualche città? O volete scendere?
+1221|E dove si va?
+1222|Errore (punto d'imbarco)
+1223|Nulla da segnalare! Alla guardia ci penso io!
+1224|Moana è alla Capitale dell'Acqua per affari.
+1225|Moana dovrebbe essere nella cabina del capitano.
+1226|Scusateee~ Vi andrebbe una sfida KeroCa tre contro tre?
+1227|Eeeh? Ma daiii~ Uffaaa! Che cattivelli!
+1228|EH?! Come sarebbe che non avete le KeroCa?! Uffa!
+1229|Eeeh!? Ma comeee?! Che razza di trucco hai usato?!
+1230|Kyah ah! Ho vinto iooo! Giochiamo ancora, eeeh?
+1231|Uaaah...! Che bello! Il mare è grandissimo!
+1232|Che figata! Voglio tenere anch'io il timone!
+1233|Uaaah...! La mia città non si vede più!
+1234|Siete in viaggio anche voi? Eh eh, pure noi!
+1235|Siete in viaggio? Io sono in vacanza con la mia ragazza!
+1236|Che invidia quei due... Voglio una ragazza anch'io...
+1237|Zietto, sai come si fanno i sandwich?
+1238|L'altro giorno un cliente mi ha insegnato la ricetta...
+1239|...ed erano così buoni che la insegno anche a te!
+1240|La ricetta da sola non basta, no? Prendi anche questi!
+1241|Bastano pane e uova: semplice, vero?
+1242|...cioè, tipo, facile facile?
+1243|Alla Città della Gioia, di' al Capitano che aspetterò i soldi.
+1244|Arrivate a proposito! ...cioè, tipo, occasione d'oro?
+1245|Moana, hai bisogno di noi?
+1246|Sì! Zietto, avrei bisogno del tuo aiuto.
+1247|Dovresti portare questo pacco al barista della Città della Gioia.
+1248|Adesso, per lavoro, non posso lasciare la nave...
+1249|Ma certo, nessun problema!
+1250|Se me lo chiedi tu, Moana, ti aiuto con piacere!
+1251|Grazie, zietto! Allora conto su di te!
+1252|Zietto, il pacco va al barista della taverna nella Città della Gioia.
+1253|Zietto, come va con il pacco?
+1254|Vedo che l'hai consegnato. Grazie!
+1255|Zietto, non è molto, ma accettalo.
+1256|...cioè, tipo, giusta mercede?
+1257|Ottenuti 2000 Gold!
+1258|Zietto, se ho ancora bisogno conto su di te!
+1259|Buona giornata a tutti!
+1260|Sulla nave potete girare come volete.
+1261|Siamo mercanti, ma i cannoni vanno sempre tenuti in ordine.
+1262|Sai cos'è la formazione?
+1263|Se la imposti dal menu Strategia...
+1264|...scegli dove stanno i tuoi quando comincia la battaglia.
+1265|I personaggi che combattono da soli...
+1266|...cercheranno di mantenerla.
+1267|Benvenuti!
+1268|Il sogno di ogni uomo... Non lo comprate?
+1269|È merce scelta da Moana! Guardate con calma!
+1270|Evviva! Evviva! La naveee!
+1271|Scusate, mio figlio fa tanto chiasso...
+1272|Andate anche voi a fare compere?
+1273|Noi andiamo a fare acquisti in giro per le città.
+1274|E pensare che la nave la usa anche per i passeggeri...
+1275|Moana è una persona davvero generosa.
+1276|Ehi, vai anche tu a fare affari da qualche parte?
+1277|Ehi, che freddezza! Mica siamo concorrenti...
+1278|Urp... E dire che dopo ho un affare importante... Uuuh...
+1279|Signore, perché sei verde? Che strano!
+1280|Signore, perché hai la coda? Che strano!
+1281|Kyah...! Ch-Che c'è...? Signore, che faccia brutta...
+1282|Puzza di curry...
+1283|Mi è parso che qualcuno mi parlasse... Boh, sarà un'impressione.
+1284|Uffa... Ma non si arriva mai? Ecco perché odio le navi...
+1285|Uffa... Mio marito è proprio uno smidollato...
+1286|Ehi, voi cucinate?
+1287|Cucinare è bello! Riempie il cuore e la pancia!
+1288|È il culmine della cultura umana! Non trovate?
+1289|...E perciò vi insegnerò tutto sulla cucina!
+1290|Dunque, i piatti sono di tre tipi.
+1291|E ognuno ha un effetto diverso.
+1292|I piatti principali ridanno PV...
+1293|...o alzano le statistiche per un certo numero di battaglie.
+1294|I dolci, per esempio, riempiono la barra BR...
+1295|...e i curry fanno crescere le statistiche...
+1296|...per sempre!
+1297|Perciò d'ora in poi cucinate a più non posso...
+1298|...e riempiamo il mondo di felicità! In bocca al lupo, compagni!
+1299|Che c'è? Vi siete persi? Di qui non si passa.
+1300|Mh? Moana? È alla Capitale dell'Acqua.
+1301|Mh? Moana? È nella cabina.
+1302|Sono 50 Gold a notte. Vi fermate?
+1303|Stanotte la nave ha ballato parecchio. Tutto bene?
+1304|Eh? Non ve ne siete accorti? Dovevate essere proprio stanchi...
+1305|Però adesso avete una bella faccia. Su, buon viaggio!
+1306|Gratis proprio non si può. Mi dispiace.
+1307|Oh, beh, tornate pure quando volete!
+1308|Qui stanno modificando una nave! Sembra la base segreta dei pirati!
+1309|Da qualche parte si nasconde la piratessa col bracciale.
+1310|Cerchiamola subito!
+1311|OH OH OH OH!!/OH OH OH OH!!
+1312|Siete voi che avete strapazzato il mio cucciolo!
+1313|Voi siete la piratessa che ha assalito la Capitale dell'Acqua!
+1314|Lo sapevo, sei tu, Ilinx! Dicono che ultimamente fai affari d'oro.
+1315|Restituisci la pistola leggendaria di Momocchi!
+1316|La pistola leggendaria? Se la volete, venite a prendervela! OPLÀ!
+1317|Glub! Glu glu... Coff coff! A... Aiu... to... Glub!
+1318|Gero... Non sarà mica una piratessa che non sa nuotare?
+1319|Una piratessa che va a fondo! Che figuraccia!
+1320|Coff coff...! Uff, uff... S-Silenzio!
+1321|Ora che sapete il mio segreto, non uscirete vivi di qui!
+1322|Recuperato da Ilinx/<1>!
+1323|OH OH OH OH! E va bene, per oggi può bastare così.
+1324|Hai perso e ti dai pure delle arie?!
+1325|S-Silenzio! Ve la farò pagare!
+1326|Su, andiamo!
+1327|Glub! Glu glu... Coff coff! E-Ehi! Io non so nuot... Glub!
+1328|Uff, uff... Volete ammazzarmi?! ...Ma che combinate?!
+1329|Me lo chiedo anch'io, che combini. Che cosa vorresti fare, di preciso...?
+1330|S-Silenzio! Su, filiamo!
+1331|Gero... Siamo rimasti lì a bocca aperta e ci è scappata.
+1332|Lasciala perdere. Dopo questa non si farà vedere per un pezzo.
+1333|Abbiamo ripreso la pistola! Torniamo da Momocchi!
+1334|Uaaah! Che bella città!
+1335|È la Capitale dell'Acqua. Un posto splendido!
+1336|Con tutti questi canali è comodissima per i mercanti di mare.
+1337|Zietto, io ho un affare da concludere, vi precedo.
+1338|Sono nel negozio lassù in alto. Raggiungetemi dopo!
+1339|...cioè, tipo, ritrovo lì?
+1340|Mmh... Che si fa, Keroro? Li affrontiamo?
+1341|Ma il nostro lavoro è fare da guardie del corpo a Moana!
+1342|Allora la priorità è la sua sicurezza. Fuggiamo!
+1343|M-Ma dove?! Qui è pieno di pirati!
+1344|Zietto, da questa parte!
+1345|La mia nave è al molo. Vi porto tutti alla Città della Gioia!
+1346|Allora, zietto, io torno alla nave.
+1347|Ehi, se cercate la nave di Moana, adesso non salpa.
+1348|Moana sta concludendo un affare.
+1349|Quando ha finito si parte. Se volete salire, tornate dopo.
+1350|Moana non è ancora tornata.
+1351|Eccomi di ritorno!
+1352|Oh, Moana, ben tornata!
+1353|Bene! Allora si salpa! Su, a bordo!
+1354|Benvenuti! Questa è la Capitale dell'Acqua. Oh, facce nuove!
+1355|Su, già che siete qui, prendete questo!
+1356|Questa è la Capitale dell'Acqua!
+1357|Se arrivano i pirati, scappate nei canali sotterranei!
+1358|Questa è la Capitale dell'Acqua...! Che città di mercanti!
+1359|L'avevo sentito dire, ma un vero attacco di pirati...
+1360|Però... Che bella esperienza!
+1361|È costruita apposta per resistere ai pirati. Che ingegno!
+1362|Giovanotto, lo sai?
+1363|Contro i pirati, qui abbiamo i canali sotterranei.
+1364|In caso di bisogno, scappa là sotto.
+1365|Ancora quei pirati...! Ma coi canali sotterranei siamo al sicuro.
+1366|È tutto così buono... Che faccio stasera per cena?
+1367|Uffa... Ci mancavano i pirati...
+1368|Lasciamo perdere. Cosa compro?
+1369|Che faccio per cena stasera?
+1370|Mi compri le caramelle? Dai! Me le compri?
+1371|Mah, sono indecisa...
+1372|Eh? Mi consigliate quel negozio lì...?
+1373|Eh? Sono tutti buoni...?
+1374|Allora ci do un'occhiata. Grazie, bambini!
+1375|Allora prendo questo e questo.
+1376|Grazie mille, signora~
+1377|Bambini, quel negozio è proprio buono!
+1378|Grazie del consiglio! Statemi bene!
+1379|Ehi, voi! Venite un po' qua!
+1380|Ora so cosa fare per cena stasera. Grazie del consiglio!
+1381|Voglio andare in gondola, ma la mamma non vuole.
+1382|Nei canali non ci posso andare... Che barba...
+1383|I canali sotterranei erano una meraviglia! Ci voglio tornare!
+1384|Mmh... Quelle due sorelle... Vogliono decidersi o no...?
+1385|TORNO SUBITO/          Il proprietario
+1386|Benvenuti! Prego, guardate pure!
+1387|Senti, signore...
+1388|Il signore qui accanto ti ha chiesto...
+1389|...di consigliare la sua merce alla nonnina, vero?
+1390|Anch'io vorrei consigliarle una cosa...
+1391|...ma non posso lasciare il negozio... Ti prego, signore!
+1392|Vai tu dalla nonnina a consigliarle le mie cose?
+1393|Conto su di te, signore!
+1394|Ehi, voi! Avrei un favore da chiedervi.
+1395|Vedete quella vecchietta che guarda la merce da un'ora?
+1396|Potreste consigliarle la mia?
+1397|Però gli altri negozianti non devono saperlo! Acqua in bocca!
+1398|Chiaro?
+1399|Allora conto su di voi~
+1400|Mi raccomando, con la vecchietta!
+1401|E che gli altri negozianti non lo scoprano!
+1402|Grazie! Ho venduto un sacco di roba!
+1403|Non è granché, ma prendete questo per il disturbo.
+1404|Ciao! E tornate a trovarmi~
+1405|Ehi... Vi avevo detto di non dirlo agli altri...
+1406|Vabbè, tanto ho venduto~
+1407|Ehi, che ci fate qui? Siete turisti?
+1408|Mh? Che è quello sguardo? Un pirata non può vendere?
+1409|Scherzo~ Su, non state lì impalati, guardate!
+1410|Ehi, benvenuti! ...Oh, capitate a proposito.
+1411|Vedo che quello là vi ha arruolati per i suoi affari.
+1412|Eh sì, vi ho sentiti.
+1413|Allora, già che ci siete, parlate bene pure della mia...
+1414|...a quella vecchietta. E non accetto un no!
+1415|...Quindi conto su di voi.
+1416|Ehi, date un'occhiata! È il mio orgoglio!
+1417|Benvenutiii~ Se vi piace qualcosa, ditemelo!
+1418|Sentiteee~ Ho sentito per caso...
+1419|Andate a vendere a quella vecchietta, vero?
+1420|Allora le consigliate anche qualcosa del mio negoziooo?
+1421|Una cosa in più o in meno, che vi cambia~
+1422|Allora grazie, eeeh!
+1423|Ehi, benvenuti! Guardate pure con calma!
+1424|...vi direi, ma per oggi si chiude. Scusate.
+1425|Mangiare guardando il mare è il massimo, no~?
+1426|KeroCa... Ce le ho...
+1427|S-Sfida... KeroCa... tre contro tre... sì...?
+1428|Ah... No...?
+1429|KeroCa... Non le avete...?
+1430|Ho perso... Uffa...
+1431|Ho... vinto...! G-Giochiamo... ancora... eh...?
+1432|Ehi, lo sai che si può cambiare il modo di controllo?
+1433|Dal menu principale o in battaglia, col tasto SELECT...
+1434|...cambi il modo di controllo.
+1435|Ovviamente tutti quelli che non controlli tu...
+1436|...agiscono da soli.
+1437|Prova e trova il modo di controllo che ti piace di più!
+1438|Ehi, tu, la usi la telecamera di battaglia?
+1439|Dalla faccia non sai neanche cosa sia.
+1440|Allora te lo spiego io!
+1441|Con il menu di battaglia aperto, premi R...
+1442|...e cambi la telecamera!
+1443|Ce ne sono quattro: Bersaglio, Nemici, Squadra...
+1444|...e Tutti.
+1445|Bersaglio inquadra chi controlli e il nemico scelto.
+1446|Nemici inquadra chi controlli e tutti gli avversari.
+1447|Squadra inquadra tutti i compagni.
+1448|Tutti inquadra proprio tutti!
+1449|Sono un po' tante, ma provale...
+1450|...e trova quella che fa per te.
+1451|Con 6 di <1>/vi do 4200 Gold.
+1452|Con 4 di <1>/vi do 4600 Gold.
+1453|Ottenuti 4200 Gold!
+1454|Dare 4 di <1>?
+1455|Ottenuti 4600 Gold!
+1456|Zietto! Ce ne hai messo di tempo! Temevo che ti fossi perso!
+1457|Gero... Eri in pensiero per me?
+1458|È uguale a Moa anche nella gentilezza!
+1459|N-Non ero in pensiero per te! È che avevi promesso...
+1460|...e temevo che scappassi! Pensavo solo al lavoro!
+1461|Ah, ecco! Allora sta' tranquilla!
+1462|Infatti. Noi manteniamo sempre la parola data.
+1463|Ottimo! I mercanti rispettano sempre i patti.
+1464|...cioè, tipo, ovvio?
+1465|A proposito, Moana, il nostro lavoro sarebbe...?
+1466|Vorrei che faceste da guardie del corpo a me!
+1467|Ultimamente i pirati prendono di mira i miei carichi.
+1468|I... I... I PIRATIIII!!
+1469|Visto? Proprio così.
+1470|ARRIVANO I PIRATIII!!
+1471|Ma allora sono arrivati davvero?! Ehi, Keroro!
+1472|Gero! Andiamo a dare un'occhiata qui intorno!
+1473|Questo pozzo porta ai canali sotterranei.
+1474|Da qui possiamo scappare. Su, zietto, presto!
+1475|Zietto, se vai di là i pirati ti vedono!
+1476|Dal pozzo si va nei canali, e passando di lì...
+1477|...li prendiamo alle spalle! ...cioè, tipo, attacco a sorpresa?
+1478|Oh, voi siete quelli che erano con la piccola Moana!
+1479|La piccola Moana sta bene?
+1480|Mah... Quei pirati non imparano mai...
+1481|Allora... Anche per scappare servono oggetti, no?
+1482|Non comprate niente?
+1483|Il bicchiere bevuto qui è sempre il migliore!
+1484|C-Cosa!? Arrivano i piratiii?!!
+1485|...Beh, intanto mi calmo con un bicchierino.
+1486|Arf arf!
+1487|Benvenuti! Qui si scambiano i Punti Grado!
+1488|Benvenuti! Che cosa cercate?
+1489|Benvenuti! Su, date un'occhiata!
+1490|Benvenuti! Guardate con calma le mie armi migliori!
+1491|Benvenuti! Sono 100 Gold a notte.
+1492|Ah, buongiorno! Come vi sentite?
+1493|Mi sa che i soldi non bastano.
+1494|Ve lo dico: prima di crollare, è meglio riposarsi.
+1495|Ma quello dove si è cacciato? Lasciarmi qui da solo...
+1496|Tsk, ci mancavano i pirati.
+1497|Gentaglia del genere dovrebbe estinguersi alla svelta.
+1498|Ehi, voi, conoscete i Tratti?
+1499|Ognuno ha un tratto che vale quando cammini sulla mappa.

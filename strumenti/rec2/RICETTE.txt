@@ -1,0 +1,55 @@
+0|Onigiri|Semplici polpette di riso con sale e alga nori. PV di tutti +15%.
+1|Zuppa di Miso|Non può mancare a colazione. PV di tutti +25%.
+2|Omelette e Riso|Succoso riso coperto da una soffice omelette. PV di tutti +35%.
+3|Tanmen|Spaghetti in brodo con verdure saltate. PV di tutti +45%.
+4|Sushi|Riso all'aceto e pesce: un piatto amatissimo. PV di tutti +55%.
+5|Cotoletta Miso|Cotoletta croccante con miso dolce. PV di tutti +10%, BR +5%.
+6|Borsch|Stufato di carne e verdure che piace anche a Kururu. PV di tutti +20%, BR +5%.
+7|Stufato Manzo|Il piatto forte di Natsumi, adorato da Keroro. PV di tutti +25%, BR +10%.
+8|Sandwich|Pane e uova, facile facile. Attacco di tutti +5%.
+9|Hamburger Piatto|Il classico che fa piangere di gioia i bambini. Attacco di tutti +10%.
+10|Hamburger|Il classico di WcDonald's, in mille versioni. Attacco di tutti +15%.
+11|Okonomiyaki|Il profumo della salsa sulla piastra fa venire fame. Attacco di tutti +20%.
+12|Udon in Pentola|Scalda il corpo nei freddi inverni. Attacco di tutti +25%.
+13|Stufato Oscuro|Stufato inquietante, nero e puzzolente. Attacco di tutti +60.
+14|Succo Rosso|Bevanda speciale con tutto quel che serve in battaglia. Attacco di tutti +100.
+15|Pollo e Patatine|Pollo fritto bollente e patatine. Difesa di tutti +5%.
+16|Crocchette|Semplici e sempre buone. Difesa di tutti +10%.
+17|Zuppa di Maiale|Zuppa bollente di maiale e verdure. Difesa di tutti +15%.
+18|Soba Crocchette|Crocchetta croccante e soba calda: che coppia! Difesa di tutti +20%.
+19|Carne alla Brace|Il classico che dà energia. Difesa di tutti +25%.
+20|Stufato Gommoso|Le caramelle fuse creano dipendenza. Difesa di tutti +35.
+21|Carne Caramello|Carne di mostro caramellata, si conserva a lungo. Difesa di tutti +80.
+22|Sgombro al Miso|Sgombro fresco cotto a lungo nel miso. Velocità di tutti +5%.
+23|Insalata Fresca|Facile e nutriente: un classico. Velocità di tutti +10%.
+24|Verdure Saltate|Il classico delle lezioni di cucina. Velocità di tutti +15%.
+25|Sashimi|Per gustare il pesce al naturale. Velocità di tutti +20%.
+26|Sukiyaki|Dolce, salato e uovo: che armonia! Velocità di tutti +25%.
+27|Zuppa Appiccic.|Così appiccicosa che si mangia anche sott'acqua. Velocità di tutti +40.
+28|Zuppa Densa|Zuppa bianca, densa e dolce come un dessert. Velocità di tutti +80.
+29|Salmone Grigl.|Salmone con un'erba medicinale speciale. Fortuna di tutti +3 livelli.
+30|Salmone Ciocco|Cioccolato e salmone: piace a pochissimi. Fortuna di tutti +5 livelli.
+31|Razione Kero|Razione dell'esercito Keron. PV di tutti +40%, BR -5%.
+32|Razione Kero III|Compattissima, a scapito del gusto. PV di tutti +100%, BR -10%.
+33|Okonomiyaki FX|Mangi tu o mangia lui? PV +30% e BR +30% a tutti. A volte fa danni.
+34|Okonomiyaki GT|Mangi tu o mangia lui? PV +50% e BR +50% a tutti. A volte fa gran danni.
+35|Budino|Vellutato e cremoso. BR di tutti +10%.
+36|Cioccolato Latte|Dolcissimo e amato da tutti. BR di tutti +15%.
+37|Torta Fragole|Torta semplice, tra i dolci preferiti di Tamama. BR di tutti +20%.
+38|Ikinari Dango|Dango con azuki e patata dolce. BR di tutti +25%.
+39|Crepe|Pasta sottile con panna e frutta. BR di tutti +30%.
+40|Coppa di Frutta|Una coppa piena di frutta che sazia davvero. BR di tutti +35%.
+41|Cracker al Curry|Cracker di riso tostati e speziati. PV massimi di un alleato +10.
+42|Curry di Manzo|Curry elegante con cubetti di manzo. PV massimi di un alleato +20.
+43|Curry Mabo|Una ricetta celebre della serie "Tales of". PV massimi di un alleato +30.
+44|Pane di Kururu|Il pane al curry definitivo, firmato Kururu. PV massimi di tutti +10.
+45|Udon al Curry|Buonissimi, ma il brodo schizza. Attacco massimo di un alleato +1.
+46|Curry di Frutta|Curry ad alto contenuto di keronina. Attacco massimo di un alleato +2.
+47|Curry Furente|Curry semplice, per godersi il piccante. Attacco massimo di un alleato +3.
+48|Pane al Curry|Croccante fuori, curry dentro. Difesa massima di un alleato +1.
+49|Curry Asciutto|Riso saltato con le spezie. Difesa massima di un alleato +2.
+50|Pane Furente|Il terribile pane per chi ama il piccante. Difesa massima di un alleato +3.
+51|Crocch. al Curry|Patate al curry in crosta croccante. Velocità massima di un alleato +1.
+52|Curry Sgombro|Cotto finché le lische non si sciolgono. Velocità massima di un alleato +2.
+53|Ciocco W-Curry|Cioccolato al curry di Kururu per il White Day. Velocità massima di un alleato +3.
+54|Curry di Kururu|Il curry definitivo. Attacco, difesa e velocità massimi di tutti +1.

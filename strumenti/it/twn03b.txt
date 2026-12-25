@@ -1,0 +1,284 @@
+#Field/Script/Twn_03/Idx_04/Event.dat
+385|No, non posso far finta di nulla! Voglio almeno sapere i dettagli...
+763|Vai a salvare quella ragazza? Allora veniamo anche noi.
+916|G-Giroro...
+1186|Volevi andartene da solo, zitto zitto? Non si fa così!
+1354|Infatti! I compagni servono a questo, Dororo!
+1507|Kuuu ku ku~ Beh, più o meno così.
+1598|A... Amici miei! Grazie! Grazie!
+2001|Oyuki è la preziosa sposa del Dio. Gli abitanti la terranno d'occhio.
+2294|E ora che siamo più uniti che mai: plotone Keroro, avantiii!!
+2693|Ti ospiterei volentieri, ma se non hai i soldi niente da fare.
+2930|GERO!? In effetti non bastano...
+3042|S-Signora, non è che si potrebbe trovare un accordo?
+3340|Siamo arrivati fin qui a fatica, con questo gelo...
+3568|Che ti devo dire... Qui di gente ne passa già poca...
+3744|...se poi ospito pure gratis, tanto vale chiudere!
+3818|(Gero... Così si mette male!)
+4020|(Se dormiamo all'aperto, domattina saremo dei ghiaccioli!)
+4348|(E se ci assalgono i cani randagi e ci tocca scappare per i monti?!)
+4464|(Male, malissimo! Devo inventarmi qualcosa...!)
+4688|Signora... Glielo chiedo per l'ultima volta!
+4883|Ci faccia dormire qui... Anzi, faccia dormire ME!!
+5181|Puoi chiedere quanto vuoi... Mi spiace, prova da un'altra parte.
+5293|Capisco...
+5374|Aspettate!
+5499|Signora! Non potrebbe ospitare lo zietto e i suoi?
+5659|Se proprio non si può, pago io!
+5852|Oh, ma allora sono amici della piccola Moano!
+6068|Se è così, una notte ve la concedo senza problemi.
+6251|(GERO!? Ha cambiato tono di colpo!)
+6452|Me lo chiede Moano, che mi aiuta sempre!
+6534|Grazie mille!
+6665|Zietto, ora potete stare tranquilli! ...cioè, tipo, nanna garantita?
+6858|Per il mio zietto questo è niente!
+7144|Allora noi andiamo a dormire. Moano, non lavorare troppo!
+7592|Non è possibile... Proprio io, fuori/al freddo per pochi spiccioli...
+7746|(Ci vuole l'arma segreta!)
+7898|Scusi, signora... Così mi tocca dormire fuori al freddo...
+8214|Brrr... Se dormo fuori, forse muoio...
+8352|Perciò vorrei dormire qui... Non si può...?
+8416|Mmh... Vediamo...
+8633|Come faccio a lasciare fuori un bambino come te...
+8895|E va bene, solo per stanotte. Restate pure.
+8983|Evviva! Grazie mille!
+9107|Però, il soldato Tamama...!
+9292|Su, andiamo a dormire prima che cambi idea.
+9660|Pazienza. Stanotte si dorme all'aperto.
+9783|Ehi, caro Giroro! Ma che fai?!
+10026|Se ti arrendi così, ci tocca dormire al freddo!
+10216|Devi pregarla di farci restare!
+10334|P-Pregarla...?
+10556|Allora? Sarò anche avida, ma senza soldi non si dorme.
+10644|L-Lo so.
+10679|Però... Ecco...
+10807|S-Se non ci fai dormire qui... mi metto a piangere, eh!
+10970|...Anche se piangi, no.
+11276|Keroro! Ho fatto come hai detto e non ha funzionato!
+11468|Gero... Il piano "scontrosetta" non ha funzionato...
+11632|Allora passiamo al prossimo!
+11769|Oh, ancora tu?
+11940|Puoi insistere quanto vuoi: no vuol dire no.
+12115|A-Anche la tua freddezza è affascinante...
+12310|È quella freddezza a renderti così bella, vero... Madame?
+12520|L-Lasceresti dormire noi tre nella locanda di una tale Madame...?
+12788|Ma guarda, adesso punta tutto sui complimenti.
+12994|Pff... Ah ah ah! Ma lo sai che sei proprio buffo?!
+13196|Mai visto uno così deciso a dormire da me.
+13316|E va bene, restate.
+13533|Premio la tua buona volontà: per stanotte vi ospito.
+13659|...Grazie.
+13748|Ghe-gero! Missione compiuta!
+13882|Ku...?
+14130|Ehi, ehi, com'è che non bastano i soldi...?
+14252|Non mi direte che si dorme all'aperto, vero...?
+14352|I-Io non c'entro!
+14393|Qui non ci sono neanche torte e succhi di frutta!
+14507|Nemmeno io ne so nulla.
+14648|Neanch'io ne so niente.
+14840|G-Gero...!? V-Volete forse dire che è colpa mia?!
+15216|Non ti bastavano i fondi? Hai sperperato pure i soldi del viaggio!
+15446|Non è il momento di cercare un colpevole.
+15732|Prima troviamo un giaciglio.
+15975|...Già. Cominciamo a cercare un posto senza neve.
+16089|Tsk...
+16291|Senti un po', andiamo fuori a parlare.
+16482|Ma che ragazzo maleducato! E va bene, andiamo.
+16747|Dice che va bene.
+16960|Maresciallo Kururu... Ma che cosa le ha fatto?!
+17253|Niente, due chiacchiere... Vuoi sentirle anche tu, capo?
+17403|N-No, grazie!
+17452|Kuuu ku ku...
+17763|È più che giusto. Scusate il disturbo.
+17914|Ehi, Dororo! Almeno prova a pregarla!
+18166|Sennò ci tocca dormire fuori con questo freddo!
+18301|Ma, capitano...
+18510|Chiedere alloggio senza denaro va contro ogni principio.
+18818|C'è ancora luce. Cerchiamoci per tempo un giaciglio.
+18968|Un momento.
+19095|Mi sa che avete i vostri problemi. Vi va di raccontarmeli?
+19231|A guardarti le spalle si capisce che c'è sotto qualcosa.
+19358|Scherzo, eh! Su, racconta.
+19466|Noi, vedete...
+19610|Dover girare in lungo e in largo... Che vitaccia!
+19818|E va bene! Solo per stanotte, vi ospito io!
+19948|Ma così vi arrecheremmo disturbo...
+20138|Ma quale disturbo! Su, riposatevi senza fare complimenti!
+20224|Vi sono grato.
+20601|Aaah, dormire in un futon bello caldo è proprio un'altra cosa!
+20689|Però io preferisco i letti soffici soffici!
+20795|Allora io ne voglio uno soffice e pure matrimoniale king size!
+20965|Keroro, Tamama, ma vi sembra il momento?
+21209|Con questa situazione, è già tanto avere un posto per dormire.
+21485|Se siete soldati, sopportate qualunque condizione!
+21787|Basta chiacchiere! Dormite, che domani ci aspetta una giornataccia!
+21965|Guardate! Kururu sta già dormendo!
+22119|Ecco, il Daruma rosso ha attaccato con la predica...
+22251|Ehi, Keroro! Mi ascolti?!
+22306|Mgh!
+22331|Ops... Scusa, Kururu.
+22643|...Ehi, Giroro~ Visto che ci tieni tanto a fare il soldato...
+22815|...fatti una notte là fuori...
+22956|...e mostraci l'orgoglio del militare. Ku ku ku~
+23326|Passare la notte fuori in questa bufera è una follia!
+23512|Se vuoi, Dororo, puoi andarci anche tu.
+23584|E-Ecco...
+23687|Ehi, Kururu, piantala e dormiamo.
+23864|Per te non c'è posto, vecchio.
+23931|Ehi! Kururu!
+24101|Svegliarlo l'ha proprio mandato in bestia...
+24369|Bene, lasciamoli perdere e andiamo a dormire.
+24463|Sììì! Buonanotte!
+24649|Stanotte vi siete divertiti, eh? Su, buon viaggio!
+25100|Oh? E voi? Venite forse da fuori?
+25288|Capisco. Quindi non sapete nulla del villaggio.
+25454|Che bello, degli ospiti!
+25489|Dai, vi regalo una ricetta con i fiocchi!
+25777|È un piatto del villaggio che aiuta a sopportare il freddo.
+25997|E non finisce mica qui!
+26417|Con questi ingredienti potete cucinare la ricetta di prima.
+26541|Provatela, eh!
+26675|Ehilà, come va con la cucina?
+26821|Benvenuti! Sono 20 Gold a notte.
+27217|Ah, sì? Riguardatevi, non vi ammalate!
+27723|Avete avuto freddo stanotte? Allora buon viaggio!
+#Field/Script/Twn_03/Idx_05/Event.dat
+344|Ah, senza di lei mi annoio... Uh? E v-voi chi siete...?
+620|G-Guardate che non l'ho detto perché mi manca! Chiaro?!
+813|Uff... Speriamo che torni presto...
+1432|Miao!
+1690|Chi se l'aspettava! Per fortuna stiamo tutti bene.
+1920|Pure il Dio della Montagna ci aiuta! Roba da non credere!
+2139|E tu, invece di startene lì a chiacchierare, va' fuori ad aiutare!
+2326|M-Ma se stai chiacchierando pure tu! Vacci tu!
+2404|Sì, sì
+2599|Io devo mettere a posto casa. Fuori ci vai da solo.
+2825|Che c'è? Senza di me non ti va?
+2948|S-Scema! Ma cosa dici! V-Vado!!
+3097|Mah, mai che lo ammetta...
+3199|È piccolo e in disordine, ma accomodatevi.
+3365|Finalmente è pulito: restate quanto volete.
+#Field/Script/Twn_03/Idx_06/Event.dat
+437|Forestieri! Che volete in casa mia? Non si entra senza permesso!
+716|Assalire il villaggio...! Chi sono quei farabutti?!
+931|Ehi, giovanotto, che combini? Se non hai da fare, da' una mano!
+1111|C'è anche il Dio della Montagna! Su, su! Aiutate!
+1395|Che noia... Ehi, giovanotto, raccontami qualcosa di divertente!
+1865|Scusate se il nonno vi ha trattati male...
+1929|Tenete, per scusa.
+2161|Scusate. Il nonno è sempre arrabbiato...
+2286|Più dei cattivi... mi fa paura il nonno...
+2499|Scusate. Il nonno è felice perché ha visto il Dio della Montagna.
+2649|Scusate, il nonno si annoia...
+2791|...e vuole un po' di compagnia.
+#Field/Script/Twn_03/Idx_07/Event.dat
+133|Ehi, ce le avete, quelle?
+270|Allora, sfida a eliminazione 3 contro 3?
+390|Vi farò divertire un mondo. Che fate?
+458|Sfidarlo con le KeroCa?
+606|C-Che c'è? Siete tornati a battermi di nuovo?
+789|Ah! Volete farmi fare la figura del perdente un'altra volta!
+907|Ci sto! In guardia!
+1080|Che c'è...? Siete venuti a ridere? Spiritosi...
+1387|Ehi, perdenti, che volete? Un'altra batosta?
+1577|Tsk... Non giocate? Che barba...
+1740|Ah, scusate. Non le avete, quelle.
+1844|Quando ce le avrete, ci sfidiamo, eh?
+1987|Ho perso... Io...? Non... Non ci credo...
+2144|Ah ah! Che vi avevo detto? Sono forte!
+#Field/Script/Twn_03/Idx_08/Event.dat
+195|Stavolta ce la faccio, signorsì!
+382|Questa è la volta buona! Vi faccio vedere quanto valgo!
+508|Giroro, si va!
+591|Andiamo~
+710|Riproviamo ancora.
+1134|Capitano, fuori la sorveglianza è più stretta del previsto.
+1494|Andrò avanti io e vi aprirò la strada fino al santuario.
+1736|Farsi guidare da Dororo fino al santuario?
+#Field/Script/Twn_03/Idx_09/Event.dat
+1320|Ehi! Che fai lì? I bambini a quest'ora dormono!
+2212|E voi, che cosa ci fate qui?
+2612|E tu cosa fai lì?
+3008|Che fate a quest'ora? Non vi lascerò rovinare la festa.
+3760|Ehi, voi, che state combinando?
+6587|Ehi! Che combinate lì? Filate subito a casa!
+16656|GERO!? Ci hanno scoperti...
+16764|TAMA!? Ci hanno visti...
+16867|Tsk... Missione fallita...
+16912|Uh? Ho fatto cilecca...
+17051|Sventura... Ma io non mi arrendo!
+#Field/Script/Twn_03/Idx_10/Event.dat
+596|N-No! Non... Non erano questi i patti!
+924|Volevano solo la reliquia, avevano promesso di non fare danni...
+1038|Zietto!
+1316|State tranquilli! Ho saputo che la protezione era svanita...
+1580|...e ho fatto subito scappare tutti. Gli abitanti stanno bene!
+1738|...cioè, tipo, evacuazione?
+1807|Bene, bene. Questo è l'importante.
+1935|Gero! Moano, sei fantastica!
+2155|Però la reliquia custodita nel santuario è stata rubata.
+2372|Perdonatemi, è tutta colpa mia... Non doveva andare così...
+2606|Di sicuro useranno anche la reliquia per fare del male.
+3005|Volete riprendervela, vero? Vi aiuto!
+3211|Oh! Oyuki! Vi siete ravveduta!
+3553|Il villaggio ninja è oltre la Valle della Notte Eterna. Presto!
+3702|Forza, zietto!
+3884|Gero? Ho come l'impressione che ci abbiano incastrati...
+4153|Suvvia, capitano. Oyuki si è ravveduta.
+4337|Aiutiamola di buon grado.
+6700|Però, proprio adesso, sono rimasta senza materiali...
+27607|Muuu!
+#Field/Script/Twn_03/Idx_14/Event.dat
+5446|È un piatto del villaggio che aiuta a sopportare il freddo.
+#Field/Script/System/Hint/00/000.dat
+566|Nel mio piccolo, le darò indicazioni io.
+#Field/Script/System/Hint/00/001.dat
+210|Oh, si è già perso? Vediamo... Io darei retta al Re Demone...
+448|...e andrei a ovest, dove si arriva a piedi.
+1298|Io darei retta al Re Demone: vada a ovest, ci si arriva a piedi.
+#Field/Script/System/Hint/00/002.dat
+168|Per proseguire, al valico cerchi/<1>.
+280|Che ne dice?
+455|Su, su, non faccia quella faccia. Si va avanti, sergente!
+1230|Per andare a ovest, al valico cerchi/<1>.
+#Field/Script/System/Hint/00/003.dat
+122|Arricchirsi in un colpo solo... Che sogno romantico!
+280|Parteciperei volentieri, ma ho un piccolo impegno!
+548|Dunque, cominciamo a cercare nei punti sospetti del valico.
+686|Lì vicino ci sarà di sicuro/<1>!!
+882|Aaah, non vedo l'ora! Ce la metta tutta, sergente!
+#Field/Script/System/Hint/00/004.dat
+158|Oh, sergente! Adesso è ricco sfondato!
+370|Che invidia! Quasi quasi cerco fortuna anch'io...
+554|...No, un momento! Così può passare il posto di blocco!
+884|Ora che ha <1>/può passare il posto di blocco!
+1118|Chi ha tempo non aspetti tempo, sergente!
+#Field/Script/System/Hint/00/010.dat
+202|Intanto andiamo a indagare su quel castello inquietante.
+#Field/Script/System/Hint/00/011.dat
+246|La porta in fondo è sospetta... Vada a controllare, sergente!
+#Field/Script/System/Hint/00/012.dat
+78|Oh? Ma questo... è un posto di blocco?
+271|Intanto superiamolo e andiamo a ovest.
+800|Per prima cosa superiamolo e andiamo a ovest.
+#Field/Script/System/Hint/00/013.dat
+70|Su, su, sergente!
+283|Ora che il posto di blocco è aperto, andiamo avanti.
+#Field/Script/System/TreasureBox/000.dat
+139|Il forziere nascondeva una trappola!
+#Field/Script/System/TreasureBox/006.dat
+108|<1>: ottenuto!
+#Field/Script/System/TreasureBox/009.dat
+17|FERMI TUTTIII!!
+189|Scusate, mi cedereste il contenuto?
+335|Vi prego, mi serve a tutti i costi! Non dico gratis...
+425|E dai, non fate i cattivi!
+621|Grazie! Però... non ho granché con me.
+883|Allora vi insegnerò il mio colpo segreto!
+1063|Grazie davvero!
+#Field/Script/System/Carddas/000.dat
+190|Non hai abbastanza Gold.
+366|Ne hai già il massimo: rivenduta a metà prezzo.
+#Field/Script/System/Timer/009.dat
+261|Gero... A... Acqua... Io non... ce la faccio più...
+365|Ehi, su, resisti! Dico a te...!

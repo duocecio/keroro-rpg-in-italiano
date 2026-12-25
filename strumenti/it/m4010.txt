@@ -1,0 +1,460 @@
+4010|Qui c'è l'ultima prova: la "Via del Coraggio".
+4011|Mette alla prova il coraggio contro ciò che non si vede e l'avidità.
+4012|Che cosa non si vede? E che cos'è un cuore senza avidità?
+4013|Pensateci bene!
+4014|L'invisibile passi, ma resistere all'avidità, per il sergente...
+4015|Ma quando mai! Su, andiamo!
+4016|Forse...
+4017|...bisogna avanzare in modo da avere il forziere proprio alle spalle.
+4018|Flag inizializzati.
+4019|Ah...! Ma quelle...! Che cosa state combinando lì?!
+4020|Uffaaa! Proprio sul più bello! Sorelline, ci penso io!
+4021|Raccogliamo l'energia della terra per il sigillo! Non disturbate!
+4022|Non possiamo. Abbiamo anche noi le nostre ragioni.
+4023|Allora vi convincerò con le cattive!
+4024|Vieni fuori, Golemuccio!
+4025|GOGOGOGOGOGOGOGAAAH!!
+4026|Gero! Attenti tutti!
+4027|Pazienza! Allora prendiamo almeno la forza della terra... Hop!
+4028|OH OH OH OH! Questa non ve la lasciamo!
+4029|Ciao ciao, bye bye!
+4030|Gero! GEROOO!!
+4031|Ma che è successo?
+4032|Qui intorno non ci sono più. Raccolta la forza, se ne sono andate.
+4033|Però l'equipaggiamento leggendario possiamo prenderlo.
+4034|<1>: ottenuto! È uno/dei sei equipaggiamenti leggendari!
+4035|E allora, Sannojo, il Segno del Signore...?
+4036|Ah, tranquilli. È proprio lì, sull'altare...
+4037|Sannojo ottiene il Segno del Signore!
+4038|Basta mostrarlo a papà e ai consiglieri e la cerimonia è finita.
+4039|Su, torniamo!
+4040|Messaggio caricato.
+4041|Oh? Gente da fuori, che rarità! Questo è un paesino desolato.
+4042|Eh...? Ma che cosa dici? Non sento niente...
+4043|Piuttosto, se hai le KeroCa, sfidiamoci tre contro tre!
+4044|Niente oggetti, è chiaro. E non accetto un no!
+4045|Uffa, i giovani d'oggi non hanno grinta...
+4046|Come... Non avete le KeroCa...
+4047|Quando le avrete, ci sfidiamo.
+4048|Mmh... Con KeroCa di questo livello non si vince, eh...?
+4049|E così la mia collezione cresce ancora!
+4050|Signore, se hai le KeroCa giochi con me?
+4051|Tre contro tre, dai! Dai!
+4052|Uffaaa... Speravo di vedere delle KeroCa nuove...
+4053|Vieni da fuori e non hai neanche una KeroCa...
+4054|La prossima volta non perdo!
+4055|Evviva! Grazie della KeroCa, signore!
+4056|Ehi, tu! Se ci siamo incontrati, è destino!
+4057|Sfida KeroCa tre contro tre, senza resa!
+4058|Ah ah, ci si rivede! Tre contro tre, forza!
+4059|Capisco... Un gran peccato, ma sento che ci rivedremo. Aspetterò!
+4060|...Uh? Ma voi non avete le KeroCa.
+4061|Mi è passata la voglia... Quando le comprate, giochiamo!
+4062|Sarà stata la sfortuna... La prossima volta non perdo!
+4063|Oooh! Non pensavo di vincere! Che fortuna! Grazie!
+4064|Ma guarda chi si vede!
+4065|Ho idea che vi cacciate sempre nei guai, ma statemi bene.
+4066|Ultimamente non si sente parlare che di KeroCa...
+4067|È davvero così divertente?
+4068|Senti, hai mai sentito parlare della Guardia Perfetta?
+4069|Se ti pari nell'istante in cui l'attacco ti colpisce...
+4070|...subisci meno danni e poi ti muovi subito!
+4071|Se te la senti, prova almeno una volta.
+4072|Con 6 di <1>/vi do 1200 Gold.
+4073|Con 6 di <1>/vi do 1800 Gold.
+4074|Ottenuti 1200 Gold!
+4075|Ottenuti 1800 Gold!
+4076|Benvenuti! Sono 80 Gold a notte.
+4077|Avete riposato bene? Allora buon viaggio!
+4078|Mmh, vi ospiterei volentieri, ma così non si può proprio.
+4079|Mh? Siete sicuri? Allora attenti a non crollare!
+4080|Oh, facce nuove. Venite da fuori?
+4081|Allora le KeroCa le avete, no?
+4082|E quindi facciamoci una sfida uno contro due a eliminazione!
+4083|Tu sei l'uno e io il due, chiaro! Ah, e niente oggetti.
+4084|Allora, ci stai?
+4085|Uffa, che ti costa? Una partitina...
+4086|Oh... Ma non ce le avete, le KeroCa!
+4087|Allora non se ne fa niente... Quando le avrete, giochiamo!
+4088|Oh, oh, ho perso! Siete proprio forti!
+4089|Giochiamo ancora! Ciao!
+4090|Ho vinto io! Rifacciamolo, eh!
+4091|Senti, hai le KeroCa?
+4092|Se sì, tre contro tre a eliminazione, senza resa?
+4093|Ma guarda, peccato. Giochiamo la prossima volta!
+4094|Oh? Ma voi non avete le KeroCa.
+4095|Ho corso troppo, scusate!
+4096|Oh... Ho perso. Va bene lo stesso! Giochiamo ancora, eh?
+4097|Eh eh! La KeroCa me la prendo io! Giochiamo ancora!
+4098|Voi, se avete le KeroCa, ci sfidiamo uno contro uno?
+4099|Mmh... Pazienza. Giocheremo un'altra volta.
+4100|Ma come, non avete le KeroCa?
+4101|Che rarità, oggigiorno...
+4102|Mmh... Chi l'avrebbe detto, ho perso... La prossima volta vinco io!
+4103|Ho vinto io! Avete ancora da imparare.
+4104|La mia vecchia ultimamente va pazza per queste KeroCa...
+4105|Sono così divertenti? Me le fate provare una volta?
+4106|Uno contro uno, va bene?
+4107|Oh, siete voi! Un'altra sfida KeroCa?
+4108|Allora giochiamo la prossima volta che venite!
+4109|Mh...? Ma voi non avete le KeroCa...
+4110|Mi avevano detto che sono di moda. Forse non è così vero...?
+4111|Oh, oh, ho perso, ma ora capisco perché le piacciono tanto.
+4112|Grazie della partita, giovanotto!
+4113|Ma guarda! È proprio divertente!
+4114|Ora capisco perché la mia vecchia ne va pazza. Grazie, giovanotto!
+4115|Ho finito proprio/<1>... Che guaio...
+4116|Se non preparo subito da mangiare, mia moglie mi sgrida...
+4117|Mh...? Mai viste le vostre facce da queste parti.
+4118|Siete in viaggio, per caso?
+4119|Allora avete/<1>? <2>!
+4120|Senza, non posso preparare la cena...
+4121|...e mia moglie mi fa una lavata di capo!
+4122|Perciò, vi prego! Se avete/<1>, datemelo!
+4123|Oh, vi siete decisi a darmi/<1>?
+4124|Beh, è una richiesta improvvisa... Scusate, fate finta di nulla...
+4125|Mi sa che non avete/<1>.
+4126|Scusate, ma quando ce l'avrete, tornate a parlarmi!
+4127|Oooh! Grazie! Ora sono più tranquillo.
+4128|Per ringraziarvi, ecco!
+4129|Mi avanzano pure degli ingredienti, prendeteli.
+4130|Bene, prepariamo subito da mangiare!
+4131|Grazie a voi mia moglie non mi sgriderà!
+4132|A proposito, la fate la zuppa di maiale? È buonissima!
+4133|Se non l'avete fatta, provateci!
+4134|Mi sa che ci siamo. Sento le onde della maledizione forti e chiare.
+4135|È questa villa la causa della maledizione?
+4136|Già... Che qui dentro ci sia qualcosa è sicuro.
+4137|Anche per Vinter, scopriremo a ogni costo la causa!
+4138|C-Cos'è... stato... quello...?
+4139|N-Non sarà mica... Quel genere di storia...!?
+4140|IIIH IH IH IH IH...
+4141|U-U-UN FANTASMA?!
+4142|Eh? Un fantasma?! Voglio vederlo! Dov'è? Dai, dov'è?!
+4143|Vinter, ma quello di prima... lei non l'ha visto?!
+4144|A-Aspetta! Aspetta! A-A-Aspetta! N-N-Non me l'aspettavo!
+4145|...EHI, GIRORO! Dietro! Dietro di te!
+4146|HIIII!!
+4147|Scherzeeetto! Te la fai sotto, eh, caro Giroro?
+4148|N-Non me la faccio sotto! E poi stai tremando pure tu!
+4149|Se volete vedere il nostro signore, trovateci tutti e sei!
+4150|Quando ci avrete trovati, egli apparirà! IIIH IH IH IH...
+4151|Dobbiamo cercare i fantasmi nascosti nella villa...?
+4152|N-No, però... Esplorare una villa del genere...
+4153|Se non lo facciamo, la maledizione non si spezza.
+4154|HO CAPITO! E va bene, lo faccio! LO FACCIO!
+4155|B-Bene... A dire il vero vorrei tornare a casa, ma... Plotone, caricaaa!
+4156|Errore flag
+4157|Eccoti, finalmente! Quanto ci hai messo!
+4158|Ehi, ehi... Chi sono quei tipi strani? E il Capitano?
+4159|Il Capitano non viene! E il pacco me lo riprendo!
+4160|Eeeh? Che hai detto? Vuoi che al pacco succeda qualcosa?
+4161|Ah...!!
+4162|Non ve lo permetteremo.
+4163|Forza, tutti! Vinter, tu nasconditi!
+4164|Non erano un granché. Vinter, stai bene?
+4165|Vinter...?
+4166|S-Sergente...
+4167|GERO!? VINTER!!
+4168|Sergente... Scusa... Mi hanno preso...
+4169|Ugh... Così non possiamo fare nulla...!
+4170|Ora comando io!
+4171|Su, tu, quello verde! Valla a chiamare, il Capitano!
+4172|D-Dice a me...?
+4173|E a chi altri? Su, muoviti!
+4174|L'occasione arriverà. Ora dobbiamo avere pazienza.
+4175|Ho capito...
+4176|Vado a chiamare il Capitano...
+4177|...ma nel frattempo non fate del male a Vinter!
+4178|Sì, va bene. Su, spicciati!
+4179|No, sergente! Non devi chiamare il Capitano!
+4180|Eh? Ma che dici? Siamo già d'accordo, non t'impicciare!
+4181|Ma tu vuoi fare del male al Capitano!
+4182|Ah! È ovvio, no?
+4183|Quello me ne ha fatte passare di tutti i colori. È la mia vendetta!
+4184|Allora a maggior ragione! Non andare, sergente!
+4185|Zitto! Sta' un po' zitto!
+4186|Ugh...! Non... Non farlo... sergente...
+4187|Vinter...!
+4188|Che rottura... Basta. Se non lo chiamate voi...
+4189|...andrò a salutarlo io, con le vostre teste in mano!
+4190|Voialtri! FATELI FUORI!!
+4191|......Eh no, non ve lo permetto!
+4192|Eh...?
+4193|C-COSA...!? T-Tu sei...!!
+4194|Ehilà, quanto tempo.
+4195|Anche oggi ne stai combinando di belle, eh...?
+4196|E hai pure toccato un mio marinaio e un mio amico...
+4197|Sei pronto... a pagarla?
+4198|HIIII...!!
+4199|Non mi scappi.
+4200|Tutto sistemato. E adesso...
+4201|E-Ecco... Capitano...
+4202|Vinter. Meno male che stai bene.
+4203|Eh? Ah... S-Sì...
+4204|...E perché non mi hai detto niente quando ti hanno rubato il pacco?
+4205|Come lo sa...?!
+4206|Con chi credi di parlare?
+4207|È andata bene, ma hai coinvolto pure il sergente e gli altri...
+4208|Rischiavate di farvi ammazzare tutti.
+4209|Capitano, aspetti un momento!
+4210|Vinter non voleva darle problemi...
+4211|...ed è per questo che si è rivolto a noi.
+4212|Cerchi di capirlo, la prego!
+4213|Questo lo so, sergente.
+4214|Vinter, noi siamo compagni, no?
+4215|Tra compagni ci si dà fastidio a vicenda, è normale!
+4216|Anche stavolta avresti dovuto parlarmene.
+4217|E poi io non crepo mica per così poco!
+4218|Perciò, se ricapita una cosa simile, chiamami senza problemi.
+4219|Farò un'entrata trionfale come prima, eh?
+4220|SÌ!
+4221|Capitan Frog... È proprio l'uomo che pensavo.
+4222|Sergente, scusa per oggi. Ti chiedo perdono per il mio compagno.
+4223|No, anche noi abbiamo sbagliato a non avvisarla subito.
+4224|Però, Capitano, oggi era figo come non mai!
+4225|Stavolta ho imparato parecchie cose anch'io!
+4226|Vinter, Capitano, grazie!
+4227|Ma che dici, siamo noi a ringraziare te! Vero, Vinter?
+4228|Sì! Grazie davvero, sergente. E scusami.
+4229|Figurati! Stiamo tutti bene, è questo che conta!
+4230|Allora, Capitano, noi andiamo!
+4231|Bene! In bocca al lupo!
+4232|Ciao ciao, sergente!
+4233|Ci vuol altro per spaventare me!
+4234|O salvatore tanto atteso, sono all'ultimo piano. Liberami... presto...
+4235|Mi avete trovato...
+4236|Ku ku ku~ Già che ci sono, prendo un campione di aura spettrale.
+4237|Come... l'hai capito...?
+4238|Ma perché devono capitare a me certe cose?!
+4239|E-EHI! KERORO! Non spingermi da dietro!
+4240|Che noia
+4241|Che-che-che... Che cos'era quello?!
+4242|La mia scena... è già finita...?
+4243|HIIII! Quello si è mosso!
+4244|Farmi trovare così... Sono proprio... una nullità...
+4245|Geroo! La po-po-porta... si è aperta da so-so-so... da sola!
+4246|UOOOOOOOH...!
+4247|HIIII!
+4248|O salvatore tanto atteso... liberami da questo lungo tormento...
+4249|È-È il capo dei fantasmi! Non è meglio scappare?!
+4250|Più che fuggire, affrontiamolo! Su, all'attacco!
+4251|C-Ce l'abbiamo fatta?!
+4252|Finalmente il mio tormento è finito... UOOOOOOH...!
+4253|Gero! Vinter! Così anche la maledizione della città si spezza!
+4254|...No, qui abbiamo fatto cilecca. La maledizione c'è ancora.
+4255|Eh...? N-No...
+4256|Questo è solo un ripetitore. Il colpevole è altrove.
+4257|Uh? Fammi vedere un attimo!
+4258|...Infatti.
+4259|Che cosa c'è?
+4260|Sulla mappa di Kururu c'è un segno nel mare a nord, vero?
+4261|Già. Indica dov'è il prossimo equipaggiamento leggendario.
+4262|In quel mare, da sempre, le navi spariscono misteriosamente...
+4263|È un posto spaventoso: lo chiamano il mare maledetto...!
+4264|Una maledizione, un'arma leggendaria e un mare misterioso... Puzza...
+4265|Ehi, capo, forse forse ci siamo. La causa della maledizione è...
+4266|...l'equipaggiamento leggendario e quelle tre!
+4267|Volevano usare la forza di questo mondo per il sigillo...
+4268|Andiamo subito a parlarne con il Capitano!
+4269|Chi va alla Grotta della Vena del Drago per la cerimonia...
+4270|...si riposa sempre qui. È l'usanza. Lo facciamo anche noi?
+4271|D'accordissimo! Mai strafare! Riposiamoci qui un po'!
+4272|Che c'è, non dormi?
+4273|Mah... Pensavo a come fare il prossimo quadro.
+4274|Sarà forse l'ultimo di Sannojo, il pittore spensierato...
+4275|Credevo che papà campasse cent'anni... Era bella, la vita in città...
+4276|Heh. Non fare il perdigiorno. In realtà, vivendo tra la gente...
+4277|...pensavi di usare quel che imparavi, una volta diventato signore, no?
+4278|Ah ah! Mah, chissà... Però facciamo che sia così.
+4279|I sensori segnalano qualcuno! Non è dei nostri... Sannojo, nasconditi.
+4280|Quella va verso la Grotta della Vena del Drago.
+4281|Che starà tramando... Mi tocca svegliare il capo e gli altri.
+4282|GERO! Quella nanerottola è andata alla Grotta?!
+4283|Chissà che cosa trama. Comunque non c'è tempo da perdere.
+4284|Partiamo subito!
+4285|Anch'io mi stavo riposando un po'. Vi va di farlo anche voi?
+4286|Allora? Avete riposato bene? E adesso, state attenti!
+4287|Voi giovani avete energia da vendere, che invidia!
+4288|Questi me li ha dati il nonno, però...
+4289|...a me le verdure non piacciono, signore, le do a te!
+4290|E anche queste! Mangiale tu al posto mio, eh?
+4291|Signore, le mangi le verdure saltate?
+4292|Io? Non mi piacciono, quindi non le mangio!
+4293|Con 6 di <1>/vi do 1000 Gold.
+4294|Ottenuti 1000 Gold!
+4295|Evento dopo il boss.
+4296|<1>: non si trova/da nessuna parte...
+4297|Dovevamo farci spiegare meglio com'è fatto...
+4298|No, che è un fiore bianco che sboccia sull'acqua lo so...
+4299|...ma se non si trova da nessuna parte, potrebbe essere estinto...
+4300|Ehi, ma non è quello?!
+4301|Già, è lui, non c'è dubbio.
+4302|Evviva! Cogliamolo subito e portiamolo a Momocchi...
+4303|Attenti tutti!
+4304|GRRRRUAAAH!!
+4305|Allora era questo qui che si mangiava/<1>...
+4306|Bene, allora già che ci siamo eliminiamo pure il mostro!
+4307|È sbucato all'improvviso, che spavento!
+4308|Così però potrà ricrescere/<1>!
+4309|Cogliamolo e torniamo subito!
+4310|Ci è voluto un po', ma ce l'abbiamo!
+4311|Allora chiediamo a Momoel di farci/<1>!
+4312|È questa la città natale di Vinter?
+4313|Gero? ...C'è qualcosa di strano, qui.
+4314|È un porto pieno di commerci. Non è mai stato così silenzioso...
+4315|È buio... Un'aura sinistra copre tutta la città...
+4316|Quel vecchio... non starà mica male...?
+4317|Nonno...! Resisti! Ma che ti è successo?!
+4318|C-Che male... Sarà una maledizione... La schiena... E le spalle...
+4319|Ma non sarà mica... solo mal di schiena...?
+4320|EEEH? MAL DI SCHIENAAA?!
+4321|MA CI STAI PRENDENDO IN GIRO?! E mettiti un cerotto!
+4322|Anch'io pensavo che fosse stanchezza... ma il mal di schiena è tremendo.
+4323|Ormai sto a letto tutto il giorno... Non ho più voglia di lavorare...
+4324|Sono tanto stanco... E ho tanto... sonno... Ugh...
+4325|Questa città è maledetta, si vede proprio a occhio nudo.
+4326|N-NONNOOO!!
+4327|G-Gero...!? Ma era mal di schiena... vero?
+4328|Ronf ronf... RONFFF! RONFFFFF!
+4329|Ma dai... Sta solo dormendo! Ah, che sollievo!
+4330|M-Ma se la città è ridotta così, prima o poi finirà male...
+4331|Già... Non è questa la città che volevo mostrare al sergente...
+4332|Vinter...
+4333|Se è maledetta, basta spezzare la maledizione!
+4334|Infatti! Per il plotone Keroro è uno scherzo!
+4335|Per farlo dobbiamo trovare la causa.
+4336|Beneee! Per salvare la città di Vinter, plotone Keroro in azione!
+4337|Su, Vinter, vieni anche tu con noi!
+4338|Sì! Grazie, sergente!
+4339|Allora cominciamo a fare domande in giro per la città.
+4340|Ah! Vinter! Bentornato!
+4341|Dai, dai, andiamo alla villa dei fantasmi! Esploriamola ancora!
+4342|Stanno tutti chiusi in casa e mi annoio tantissimo!
+4343|Mmh... Scusami...
+4344|...ma ho da fare. Non posso giocare con te.
+4345|Ah... Allora, quando hai tempo, gioca con me, eh!
+4346|Senti, sergente, dopo andiamo alla villa dei fantasmi.
+4347|Gero? Vinter, e dov'è questa villa dei fantasmi?
+4348|A sud-ovest di questa città!
+4349|Kuuu ku ku ku~ Bene, capo, andiamoci.
+4350|COSA!? Avete eliminato il fantasma e la maledizione non si spezza?!
+4351|Sì, però... Andare fino al mare maledetto...
+4352|Gli indizi per spezzare la maledizione sono solo là!
+4353|Per salvare la città di Vinter, eh...? Bene! Mi piace!
+4354|Sergente, sei proprio come pensavo! Sono con te fino in fondo!
+4355|Gero! Grazie, Capitano!
+4356|Figurati! In tal caso, ho sentito parlare di/<1>.
+4357|<1>?!
+4358|Con quello addosso, i guai del mare ti stanno alla larga. È un tesoro!
+4359|Pare che lo sappiano fare solo le sirene. È rarissimo...
+4360|Allora basta chiederlo a Momocchi, che è una sirena!
+4361|Giusto! Allora, subito alla Baia delle Sirene! Avantiii!
+4362|La maledizione è finita! La città è di nuovo in pace!
+4363|Sì, grazie! È merito tuo e degli altri, sergente!
+4364|Capo, ho scoperto dov'è l'ultimo equipaggiamento.
+4365|A nord di dove abbiamo incontrato la principessa Summer.
+4366|Ah... Ve ne andate già... Vorrei stare sempre con te, sergente...
+4367|Ma con la nave del Capitano voglio vedere tutte le meraviglie del mare!
+4368|La cosa migliore è che tu faccia quello che vuoi, Vinter!
+4369|Un giorno o l'altro torneremo a trovarti!
+4370|Promesso, eh! È una promessa! Ah, ecco, prendi questo!
+4371|Vinter vi dà/<1>!
+4372|Aggiunto il supporto di Vinter!
+4373|Gero! Grazie mille! Lo custodirò gelosamente, Vinter!
+4374|Allora, sergente, vuoi tornare di sopra? Ho una bella idea!
+4375|Gero... Ho di nuovo un bruuutto presentimento...
+4376|Non sarà come l'altra volta, stai tranquillo!
+4377|Io preparo tutto sulla nave. Quando siete pronti, fammi un fischio.
+4378|Oh! Eccoti, sergente! Sei pronto... con il cuore?
+4379|C-Col cuore...? E perché bisogna essere pronti col cuore?
+4380|Non sarà perché dobbiamo salutare Vinter?
+4381|Gero, ecco perché! Allora siamo prontissimi!
+4382|Bene! Allora si salpa!
+4383|Gero... Allora vorrei salutare ancora un po'...
+4384|Va bene. Quando siete pronti, fammi un fischio.
+4385|Uff... Senti, quei soldi... puoi far finta di non averli visti?
+4386|Sono i miei risparmi segreti: mia moglie non lo sa...
+4387|Perciò, manterresti il segreto? Eh? Ti ricompenso!
+4388|Grazie! Su, prendi questo.
+4389|Grazie davvero! Ciao!
+4390|N-No...! D-Dai, non vorresti stare zitto?
+4391|Ci ho messo cinque anni a metterli da parte dalla paghetta!
+4392|Ti prego! In ginocchio!!
+4393|Capisco... Aaah... I miei risparmi... I miei... I miei...
+4394|Yaaawn... Aaah... Benvenuti... al porto...
+4395|Mh? Vinter? Bentornato... Vedo che tu stai bene...
+4396|Buon per te... Yaaawn...
+4397|Benvenuti al porto! Mettetevi comodi!
+4398|Basta... Non me ne va bene nemmeno una...
+4399|Non ho neanche il coraggio di buttarmi a nuotare... Che nullità...
+4400|Anche una vita storta ha i suoi bei momenti!
+4401|Bene, avventura, avventura! Dove vado oggi?
+4402|Ch-Che c'è...? Ho mal di denti... e non ho voglia di parlare...
+4403|Perciò va' via... Ah... Ahiahi...!
+4404|................../(Ho detto che ho mal di denti...)
+4405|A tutti sono passati il mal di testa e il piede d'atleta...
+4406|...e solo il mio mal di denti non passa. Perché...? Ah... Ahi...!
+4407|Giocare fuori è proprio la cosa più bella!
+4408|Stanno tutti bene, evviva!
+4409|......Aaah... Il collo... Che male...
+4410|Mh? Tu. Per distrarmi un po', facciamoci una sfida KeroCa!
+4411|Due contro tre a eliminazione. Ci stai? Ah... Ahi...!
+4412|Ehi, tu! Così, di punto in bianco: sfida KeroCa!
+4413|Due contro tre a eliminazione. Ci stai?
+4414|Tsk... Che barba. Fifone! Ahiaaa...!!
+4415|Tsk... Che barba. Fifone!
+4416|Uffa... Ma tu non hai le KeroCa...
+4417|E io che volevo distrarmi un po'... Accidenti...
+4418|Ci ho sperato per niente.
+4419|Oh... Ho perso io... Però, mica male!
+4420|Rifacciamolo, eh! ...Ahi...! I-Il collo......
+4421|Rifacciamolo, eh!
+4422|Ah ah! Ho vinto io! Rifacciamolo, eh! Ah... Ahi...
+4423|Ah ah! Ho vinto io! Rifacciamolo, eh!
+4424|Grazie di aver spezzato la maledizione! Ci rivediamo, eh!
+4425|Mmh, che fiacca... Ah... Scusate.
+4426|La villa dei fantasmi? È a sud-ovest di questa città!
+4427|Certo che... chissà perché sono tutti giù di corda...
+4428|Non posso giocare, che noia...
+4429|Stanno tutti bene, così, di colpo... Che sarà successo?
+4430|Eh? Una maledizione...? E l'avete spezzata tu e Vinter...
+4431|Forte... Fortissimo!
+4432|Vinter è proprio fortissimo!
+4433|Ha spezzato una maledizione! Vinter è fortissimo...!
+4434|Nessuna risposta. È solo un vecchio.
+4435|Uuuh... Per me è finitaaa~...
+4436|Però... con <1>/forse guarirei...
+4437|Consegnato <1>!
+4438|Oooh... Grazie...
+4439|Oooh... Grazie... Addirittura cinque, scusate!
+4440|Allora, per ringraziarvi, ecco...
+4441|...EH, CI AVETE CREDUTO?! Mica si regala niente, marmocchi!
+4442|Il mondo non è tutto rose e fiori, marmocchi!
+4443|Scusate per l'altra volta.
+4444|Avete fatto tanto per un vecchio come me. Che bravi giovani!
+4445|Posso darvi solo questo, ma prendetelo. È di tutto cuore.
+4446|Ottenuti 60 Gold!
+4447|Li avevo messi da parte per la vecchiaia. Usateli bene! Ah ah ah!
+4448|I soldi che vi ho dato, li state usando bene?
+4449|Certo che questa città ha qualcosa di strano...
+4450|Eh? Una maledizione? E che sarà mai!
+4451|Davanti al mio spirito da collezionista, è un'illusione!
+4452|Piuttosto...
+4453|Con 6 di <1>/vi do 2000 Gold.
+4454|Con 6 di <1>/vi do 2000 Gold.
+4455|Voi... Ve la cavate discretamente, ma...
+4456|...la strada è lunga e ripida. Non crediate che finisca qui.
+4457|Magari ci rivedremo in una città circondata dai monti...
+4458|Che mal di testa... ...Benvenuti...
+4459|Benvenuti! Su, guardate quanto volete!
+4460|L-La schiena... La schienaaa... Benvenuti, date un'occhiata...
+4461|Oh! Benvenuti!
+4462|Aaah... Che sonno... Mh...? Benvenuti...
+4463|Benvenuti! Che cosa cercate oggi?
+4464|Hic...! Hic...! B-Ben... hic...! Benvenuti...!
+4465|Uff... Oh, tu hai la faccia di chi non ha niente da fare!
+4466|Allora fatti una sfida KeroCa uno contro uno con me!
+4467|Oh, tu hai la faccia di uno che si annoia!
+4468|Uffa, potevi dirmelo subito!
+4469|Aaah... Ora la schiena mi fa ancora più male... Ahiahi...

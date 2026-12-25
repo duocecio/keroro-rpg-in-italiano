@@ -1,0 +1,171 @@
+1|È la Valle della Notte Eterna, buia anche di giorno
+231|Stavo solo scherzando. Con te ci si diverte!
+498|Preparatevi a pagare!
+269|Una pistola speciale!
+56|E il mondo fu avvolto dal buio...
+65|Forte, sergente! A fortuna è il migliore dell'universo!
+78|Qui è il villaggio dei ninja. Accomodati.
+89|Non disturbarmi mentre studio!
+166|E già che ci sono, anche questo.
+169|A colazione la zuppa di miso è un obbligo!
+327|È il paese dei pescatori.
+330|Segui la strada accanto alla locanda, è lì.
+483|Aver pietà di un povero vecchio come me...
+487|...siete a casa!
+515|La nave è ora/<1>!
+583|Sergente, i pirati stanno a sud-est della Città della Gioia. Si salpa?
+750|Gero... Lei è sospetto da qualunque lato la si guardi.
+782|E così, grazie al sergente, il giovane mosse il primo passo.
+828|In ordine: Straordinaria, Ottima,/Buona, Discreta, Così così, Scarsa...
+865|Uomini di mare... Che fascino!
+893|Alea cercava le armi leggendarie. Forse anche la piratessa...
+983|Un bravo figlio
+1030|Benvenutiii! Guardate quello che volete.
+1043|La macchia sul muro sembra una faccia... Sarà un'impressione, no?
+1064|Dalla mappa della nave, parla col Capitano per tornare al mondo.
+1082|Riparazioni, porto, locanda, taverna e tutto il resto...
+1106|...Una piratessa?
+269|Pistola leggendaria!
+166|E già che ci sono, pure questo
+1121|......La nave... è la mia anima......./......La mia......
+1158|Non sapevo che il Capitano avesse tanti debiti...
+1274|E pensare che la nave porta anche i passeggeri...
+1296|...e tanto!
+1389|...di consigliare la sua merce alla nonnina?
+1777|La nostra...
+1792|Summer, dovevi aspettarci al corpo di guardia...
+1796|...non dovrebbe nemmeno metterci piede, qui.
+1800|Qualunque cosa accada, fidati di noi.
+1848|...il genitore dovrebbe essere grande circa così.
+1296|...sempre!
+1501|...tra voi.
+1508|...hai più esperienza, ma...
+1517|Errore
+1543|Magari il pollo con patatine che piace a mio figlio...
+1559|È quella!
+1614|Scordatelo
+1642|Risalire la cascata?
+1652|Signorina Momoel, a proposito di/<1>...
+1749|Chissà se Momoel sta bene...
+1800|Qualunque cosa accada, credici.
+2006|Mh... Maledizione, sono vestito così...
+2178|Con <1>/farei la cotoletta al miso...
+2189|Come promesso: la ricetta della cotoletta.
+2309|Infatti. Per noi keroniani seccarsi può essere fatale...
+2323|Natsumi è scomparsa?! Non posso stare con le mani in mano!
+2330|Sono calmissimo, Kel. Non devi dirmelo tu.
+2350|"La principessa Summer è stata ritrovata. Ricompensa già versata."
+2564|...resta senza
+2622|Perché proprio io, il comandante, così conciato?! Eh?!
+2643|Ma se non possiamo vincere, non possiamo muoverci.
+2677|È la principessa di un gran regno, no?
+3073|Il mio motto è: giro giro giro
+3100|Dopo lo scontro con la copia.
+3013|Il sole! La sabbia al vento! Un caldo spietato assale il plotone!!
+2724|Voi, pensate alla principessa e a Rain.
+2732|La principessa sarà contenta.
+2734|Arrivare a tanto... Vuole davvero QUELLA cosa?!
+2755|...li ha fatti mettere Rain per la principessa.
+2782|Sapendola rapita, non riuscivo proprio a stare fermo...
+2790|L'hanno trovata, ma non abbassiamo la guardia!
+2812|...Ora la punizione!
+2829|...quelli no, non ci sono riuscito
+2867|...ma l'impresa era superiore alle mie forze
+2898|Che tipo. Nessun umorismo...
+2932|Almeno un'altra potrebbero assumerla...
+3165|È la più piccola, ma è sicurissima!
+3422|Non so davvero come ringraziarti!
+3235|Forza, avanguardia volontaria!
+3250|Che c'è? Se vuoi rimorchiare, vai altrove. Sei di troppo.
+3329|c'è da raccogliere quella roba. Siete professionisti, no?
+3340|C'è da raccogliere quella roba. È noioso, ma conto su voi!
+3358|C'è da raccogliere quella roba. Per voi è uno scherzo, no?
+3165|È piccola ma tanto sicura di sé!
+3358|C'è da raccogliere quella roba. Una passeggiata, no?
+3581|Già... Lo penso pure.
+3586|Benvenuti alla Città del Castello!
+3600|Che fatica per tutte e due, eh?
+3659|Va bene...
+3680|Questo è il castello del signore. Comportatevi bene.
+3751|...per il compleanno. È la tradizione, e io ero in crisi.
+3768|Quadro
+3789|...Ti preoccupi per gli altri? Che ti prende?
+3963|...gliela cucinavo per farlo tornare
+3974|...non mi viene in mente nulla... Andate pure.
+4139|N-Non sarà mica... QUEL genere di storia?!
+4155|B-Bene... A dire il vero tornerei a casa, ma... Plotone, caricaaa!
+4162|Non lo permetteremo.
+4191|...Eh no, questo no!
+4205|Come lo sa?!
+4206|Chi credi che io sia?
+4234|O salvatore atteso, sono all'ultimo piano. Liberami... presto...
+4258|Infatti...
+4306|Bene, già che ci siamo eliminiamo pure il mostro!
+3581|Già... Vero.
+3963|...per farlo tornare vivo.
+4114|Ora capisco perché la mia vecchia ne va pazza. Grazie, giovane!
+4124|Beh, così su due piedi... Scusate, fate finta di nulla...
+4128|E per ringraziarvi...
+4287|Voi giovani avete energia da vendere! Beati voi
+4289|...a me le verdure non piacciono, le do a te!
+4322|Credevo fosse stanchezza... ma il mal di schiena è tremendo.
+4356|Figurati! Se è così, conosco/<1>.
+4405|A tutti sono passati mal di testa e piede d'atleta...
+4443|Scusate per prima!
+4465|Uff... Oh, tu hai la faccia di chi si annoia, eh?
+4595|Script dopo lotta con Mimicry.
+4631|E in questo mare ho raccolto abbastanza forza del mondo.
+4756|N-N-Non mi dire... dobbiamo combattere con QUELLO?!
+4876|Oh, si ricomincia finché non s'indovina, pare.
+4894|Fatevi sotto!
+4900|Vicino a me c'è un bugiardo.
+4487|Uff... Ho le spalle a pezzi, che strazio...
+4500|Una maledizione, eh...? Al giorno d'oggi, poi...
+4511|Dicevano: "L'hanno rapito gli spiriti!"
+4514|Figurati! Se ti serve altro, torna qui.
+4526|Dei risparmi segreti... Per cinque anni, zitto zitto!
+4683|Sembra di essere in vacanza!
+4684|Uaaah! Che bello! Non sapevo che ci fosse un posto così!
+4703|...Il mostro... l'avete battuto...?/......Grazie...
+4725|È un nostro piatto tipico: ci si sente più leggeri!
+4778|Vincete la prova degli elfi e prendete/<1>.
+4791|Vedo che il capo vi ha dato il permesso. Buona fortuna!
+4798|Nella Valle del Vento vincete la prova/e prendete <1>.
+4817|Anch'io da piccolo volevo/<1>...
+4948|Tutto fumo e niente arrosto. Torna un'altra volta.
+4983|Pazienza. È una scocciatura, ma vi accompagno.
+5032|Per entrare nelle Rovine degli Dèi ci/vogliono 4 di <1>.
+5035|Per entrare nelle Rovine degli Dèi ci/vogliono 4 di <1>.
+5038|Rovine degli Dèi? Cerchi/<1>?
+5042|Per entrare nelle Rovine degli Dèi ci/vogliono 4 di <1>.
+5065|Per entrare nelle Rovine degli Dèi ci/vogliono 4 di <1>.
+5073|Questa città è il massimo. Uno scrigno di sapere!
+5159|Niente è più fastidioso di un enigma irrisolto.
+5173|Ma che combini? Roba da matti...
+5291|Effetti dei farmaci
+5294|Se vedi un libro che si intitola "Effetti dei farmaci", me lo dici?
+5331|Ho vinto io! E non l'ho nemmeno fatto apposta...
+5347|Ah ah ah ah! 556, il Detective Spaziale, ha stravinto!
+5369|Ma guarda. Siete arrivati proprio fin qui.
+5389|Qui non c'è niente, ma d'ora in poi, se vuoi...
+5415|Sembra il gatto capo.
+5439|Alla spazzatura ci pensa la cameriera...
+5440|...quindi la rimetto lì!
+5470|Altro che colpa! È un dato di fatto!
+5486|Non merito d'esser capitano
+5515|Sì... Fidarsi l'una dell'altra e sostenersi: questo è essere sorelle.
+5568|"All'incontro dei tre sguardi si aprirà la via nascosta."
+5577|Allora proviamo subito ad accendere con/<1>!
+5594|...dobbiamo battere a ogni costo Gemumu, il Re Demone!
+5605|È fatta, vero?!
+5625|Forse un modo ci sarebbe.
+5645|Mi godrò il gioco chiamato "questo mondo"! Muah ah ah ah!
+5655|Vietato l'accesso senza permesso della Gilda Mercanti.
+5668|Nel corridoio a destra c'è la scala per il sotterraneo 3.
+5736|Dai miei calcoli, chi batte questo batte l'originale a occhi chiusi.
+5756|Procurati le due campane e poi torna...
+5759|Scopri quanto ti serve!
+5792|Eccoci alla Foresta degli Elfi!
+5810|La tempesta di sabbia è troppo forte!
+5457|...me l'ha spiegato e non ho capito nulla!
+5467|Eh eh eh... Che effetto fa il Succo Rosso...?

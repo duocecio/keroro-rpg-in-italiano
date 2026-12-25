@@ -1,0 +1,25 @@
+0|Tamama Impact|Sputa dalla bocca tutta l'energia accumulata.
+1|Storm Claw|Salta in diagonale e colpisce col ginocchio.
+2|Dead Upper|Due pugni rapidi, poi un montante.
+3|Earth Shake|Pugno a terra che fa spuntare le rocce.
+4|Chakra|Recupera il 15% dei propri PV.
+5|Hell's Beat|Cinque pugni di fila.
+6|Heartbreaker|Un colpo che stordisce facilmente.
+7|Earthquake|Pugno a terra che fa spuntare una roccia gigante.
+8|Demon's Beat|Si avvicina in un lampo e riempie il nemico di pugni.
+9|Soul Chakra|Ridà il 15% dei PV a tutta la squadra.
+10|Full Metal Body|Meno Difesa, ma per un po' non barcolla.
+11|Artiglio Gemello|Colpo in tuffo, poi lancia in aria. [Samurai]
+12|Leone Furioso|Aumenta per un po' il proprio Attacco. [Samurai]
+13|Lampo di Guerra|Salta e colpisce con tutte le forze. [Samurai]
+14|M-Divide|Cala l'ascia dall'alto in caduta. [Pirata]
+15|T-Axe|Un colpo d'ascia tremendo che lancia in aria. [Pirata]
+16|C-Inferno|Colpisce roteando a tutta velocità. [Pirata]
+17|Shadow Edge|Calcio volante, poi un calcio verso il basso. [Cavaliere]
+18|Dragon Rush|Raffica furiosa che alla fine scaglia via. [Cavaliere]
+19|Hades Rave|Fa esplodere l'energia in mano e solleva. [Cavaliere]
+20|Sederata Super|Salta in alto e piomba giù col sedere.
+21|Clearance|Magia: cura gli stati anomali dei compagni.
+22|Curse Force|Magia: abbassa l'Attacco dei nemici.
+23|Curse Wall|Magia: abbassa la Difesa dei nemici.
+24|Super Gelosia|Super mossa: lancia tutta la sua gelosia.

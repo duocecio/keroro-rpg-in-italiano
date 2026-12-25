@@ -1,0 +1,224 @@
+#Field/Script/Dn_00/Idx_01/Event.dat
+596|Nulla sembra mutato da allora.
+668|No...
+1268|Il Re Demone, ora, dimora all'interno del grande specchio.
+1604|E per arrivare a lui, sigillati dentro tre quadri...
+1820|...ci sono tre mostri da far fuori!
+2020|Per aprire la via al Re Demone...
+2343|...entrate nel grande specchio e, sigillati nei tre quadri...
+2567|...troverete i tre mostri! Suonategliele!
+2761|Ricevuto! Grazie dell'aiuto!
+3227|Il Re Demone vorrà fondere di nuovo i mondi. Fate presto!
+3487|Vi auguro buona fortuna, signori eroi.
+3737|Presto, andiamo da Gemumu!
+#Field/Script/Dn_00/Idx_05/Event.dat
+108|Se siete stanchi, riposate sulla sdraio nella stanza.
+#Field/Script/Dn_00/Idx_06/Event.dat
+290|C'è uno specchio che emana una luce sinistra.
+#Field/Script/Dn_00/Idx_14/Event.dat
+463|Il cammino fin qui è parso lungo, eppure così breve.
+847|Quando ho incontrato Oyuki per la prima volta sono rimasto di sasso.
+1014|Anch'io, quando ho visto Momocchi!
+1138|E per giunta sirena! Era bellissima!
+1345|A-Anche la principessa Summer mi ha sorpreso.
+1733|Ripensando ai giorni di battaglia, il plotone ne è certo...
+2101|Il plotone Keroro deve vincere! Per tornare da chi li aspetta!
+2291|Koyuki...
+2358|Momocchi...
+2469|Natsumi...
+2578|Fuyuki...
+2765|Eh, chi, io? Tanto il curry c'è anche in questo mondo.
+3139|A sbarrare loro la strada c'è lui! Lo scontro finale con Agon!
+3442|Quando questa battaglia sarà finita... mi sposo...
+3560|Alt! Fermo un attimo, signor Narratore!
+3730|Gliel'ho detto, non serve caricare così la scena!
+3854|Q-Quella battuta porta una iella tremenda!
+4108|Mi scusi di nuovo. È che con l'ultima battaglia mi lascio andare...
+4200|Che ci vuol fare, è fatto così...
+4567|Su, coraggio. Plotone Keroro, contro il Re Demone, avanti! ...Signorsì!
+#Field/Script/Dn_00/Idx_24/Event.dat
+739|Io sono il creatore e il signore di questo mondo!
+913|Il Grande Re Demone Agon! Eroi! Siete giunti fin qui!
+1269|Riconosco la vostra forza. Unitevi a me e avrete metà del mondo.
+1473|Allora? Vi unite a me?
+1669|Gero! Ci regala metà del mondo?!
+1902|E tu saresti contento?! Noi siamo qui per invadere la Terra!
+2134|Allearci col Re Demone? Neanche per sogno.
+2598|Eroi e Re Demone insieme potrebbero dominare questo mondo in eterno!
+2806|Ma chi lo vuole, questo mondo...
+2935|Infatti! È molto meglio casa di Momocchi!
+3285|Che ne dite, eroi? Dominiamo insieme questi stolti...
+3517|...e godiamo di una gloria eterna!
+3696|...Ma non è un po' pesante?
+3831|Già... Allora, capo: pss pss... Tutti insieme, di colpo...
+4262|...EHI! State ascoltando?! Vi offro mezzo mon... AAARGH!!
+4703|D-Disgraziati! Mentre uno sta parlando...! M-Ma che modi...
+5100|La nostra missione è invadere la Terra! E non la cederemo a nessuno!
+5312|Non ci faremo ostacolare da un Re Demone qualsiasi!
+5768|M-Muah ah ah ah! I miei complimenti! Ben fatto, eroi!
+6169|Non avete ceduto alla tentazione e avete scelto di battervi!
+6367|Siete degni di essermi nemici!
+6545|Gero... Quella faccia... Ma lei è un keroniano?
+6764|COSA?! Il Re Demone è un keroniano?!
+6934|Che ci fa un keroniano a fare il Re Demone in un posto così?
+7340|Sì, Agon è solo un travestimento! Io sono Gemumu, un keroniano!
+7592|Eh... Anche voi siete stati mandati a invadere la Terra, vero?
+7826|Lo ero anch'io. Accadde qualche decina di anni fa...
+8038|Anch'io giunsi sulla Terra per invaderla.
+8354|Dunque il Re Demone... cioè, messer Gemumu è un nostro superiore?!
+8669|Già... Ma della Terra che dovevo invadere mi innamorai!
+9043|La splendida cultura terrestre mi aveva stregato! Vale a dire...
+9188|I Gunpla?
+9383|Scemo! Macché! La cultura terrestre sono i videogiochi!
+9573|E così un'idea si impadronì di me...
+9879|Diventare io stesso un Re Demone sigillato dalle armi leggendarie...
+10281|...e affrontare gli eroi capaci di arrivare a me! Il gioco perfetto!
+10699|Così misi tutta la mia scienza nella creazione di un mondo.
+10991|Sì! Questo mondo io l'ho creato...
+11253|...come GDR definitivo, in cui faccio il Re Demone!
+11494|Ma non sei arrivato sulla Terra decine di anni fa?
+11703|E perché solo ora, all'improvviso...
+11980|Perché non è MAI venuto NESSUNO! Neanche un eroe!
+12342|Avevo messo un teletrasporto per far venire gli eroi dalla Terra...
+12580|...ma in decine di anni non lo ha toccato anima viva!
+12982|Così rinunciai agli eroi. Per rompere il sigillo chiesi a quelle tre...
+13286|...di trovare le armi leggendarie. E allora siete arrivati voi!
+13515|E allora perché hai mandato i mostri sulla Terra, EH?!
+13726|Mostri... sulla Terra?
+14009|Quell'apparecchio serve a portare qui gli eroi. Non può fare altro...
+14273|Allora sarà un guasto dovuto all'età, o un bug.
+14437|Magari per colpa sua i due mondi hanno iniziato a interferire.
+14705|Questo mondo e la Terra... che interferiscono?
+14961|Eh... Muah ah ah ah!! Interessante! Molto interessante!!
+15181|Ma allora si potrebbe creare un mondo nuovo!
+15659|La fusione con la Terra! Ora che il sigillo è rotto, si può fare!
+15960|Ehi, ehi, fondere i mondi...? Sicuro che non sia pericoloso?
+16334|Eh... In effetti questo mondo rischia di scomparire.
+16550|Ma senza sacrifici non si ottiene nulla!
+16712|Fratello!!
+17218|Fratellone, dici sul serio...? Cancellare questo mondo...? Ma...
+17461|È una bugia, vero, fratellone? Io non ci credo!
+17680|Nessuna bugia... Anche voi, per me, siete solo delle creature.
+18000|Vi sacrificherete per il mondo nuovo su cui regnerò!
+18235|Tsk! Si mette male... Quello è...
+18320|Gero? Che roba è?
+18642|Attivando questo apparecchio comincerà la fusione dei mondi!
+18950|Trasferirò questo mondo intero sulla Terra e li fonderò!
+19109|Capisco... È così...
+19325|Voi tradite noi che vi abbiamo sempre voluto bene...
+19509|Ilinx! Mimicry! Proteggiamo questo mondo!
+19775|Voi non siete più nostro fratello! Re Demone! Per questo mondo...
+19925|Cosa!? Q-Quelli sono...!
+20360|Se noi tre uniamo le forze, persino un Re Demone...!
+20683|...si può sigillare di nuovo! Beccati questooo!!
+20946|Gnnn... Da quando avete tutta questa forza...? AAAAARGH!!
+#Field/Script/Dn_02/Idx_00/Event.dat
+191|Il Jizo guarda a nord.
+394|Uff... Siamo arrivati, finalmente...
+610|Ci abbiamo messo tanto perché ti fermavi a ogni passo!
+858|Calmatevi, Giroro...
+1087|Piuttosto, capitano! È davvero questa la scorciatoia?
+1298|Lì c'è anche la statua del Jizo, non può che essere questa!
+1718|Che foresta inquietante: chi ci si perde non ne esce più! (sto spiegando)
+1967|Niente paura! Ci hanno dato pure un indizio!
+2221|Mi pare che fosse "Vai dove guarda il Jizo"... o giù di lì.
+2452|Ma che razza di indizio è?! E tu saresti un militare?!
+2578|Ma sììì, in qualche modo si fa... Intanto andiamo!
+2872|Di Jizo ce ne sono tanti. Quello giusto ha il cappello... ku ku
+3374|Zietto, non di qua! Casa mia è a est.
+3600|Su, torniamo indietro! Cioè, tipo, inversione a U?
+3826|Zietto, eccoci!
+3957|Da qui si può proseguire.
+4140|Più avanti ci sono diverse statue del Jizo...
+4394|Andate dove guarda quella che porta il cappello di paglia.
+4540|Mi raccomando! Il Jizo col cappello di paglia!
+4662|Su, zietto, andiamo! ...cioè, tipo, guardare avanti?
+#Field/Script/Dn_02/Idx_01/Event.dat
+155|Il Jizo guarda a ovest.
+#Field/Script/Dn_02/Idx_04/Event.dat
+179|Il Jizo guarda a nord.
+362|Il Jizo guarda a sud.
+569|Alt, capo! Per stavolta ci si ferma qui~
+693|Eh?! Come sarebbe a dire?
+792|Le solite faccende da adulti... Kuuu ku ku ku
+927|Con questa versione della ROM si gioca solo fin qui.
+#Field/Script/Dn_02/Idx_06/Event.dat
+437|I rami sono tutti intrecciati: di qui non si passa.
+641|Grrrrr...
+675|KYAAAH!!
+863|Arrivano!!
+898|Aiuto!
+1092|Di qua è un vicolo cieco.
+1370|Che spavento...
+1497|Non è che abbiamo sbagliato strada?!
+1744|Pare un vicolo cieco.
+1933|Torniamo indietro a controllare!
+#Field/Script/Dn_03/Idx_00/Event.dat
+347|"Ascolta il canto dei fanciulli e la via si aprirà."
+534|Miao son Tama, uno dei messi del Dio della Montagna, miao.
+698|Vuoi ascoltarmi, miao?
+1214|Finora il vostro viaggio vi è sembrato difficile, miao?
+1386|Miao... Più di così non posso fare. Coraggio, miao!
+1654|Non perdete la speranza, miao! Chi si arrende ha già perso, miao!
+1784|Allora vi rendo le cose più facili, miao. Ringraziate!
+1956|Difficoltà impostata su Facile.
+2055|Così va bene, miao. Forza!
+2166|Siete proprio bravi, miao! Continuate così!
+2416|Se però diventasse difficile, vi spiego la difficoltà, miao.
+2618|Si cambia dal menu Sistema, nella schermata Opzioni, miao.
+2798|Ci sono tre livelli: Facile, Normale e Difficile...
+2996|...man mano, miao.
+3119|Andando avanti nella storia potrebbero comparirne altri ancora, miao.
+3269|Trovate lo stile che fa per voi, miao!
+3427|Forse lo sapete già, ma la difficoltà si può cambiare, miao.
+3697|Se poi volete togliere la mappa dallo schermo in basso...
+3879|...ve la cancello dalla memoria, miao. Che si fa?
+4133|Fatto, miao. Se vi serve ancora, tornate pure.
+4348|Zietto, il Villaggio Biancaneve non è da questa parte!
+4600|È a sud-est da qui. Andiamoci senza fare deviazioni!
+4728|...cioè, tipo, marcia forzata?
+4977|Gero!? Come ho fatto ad arrivare fin quaggiù...?
+5319|Ora si raccolgono notizie sulla reliquia al Villaggio Biancaneve!
+5810|Tamà... Dove siamo...? Qui non c'è niente!
+6142|Torniamo al Villaggio Biancaneve a chiedere della reliquia!
+6697|Non abbiamo tempo da perdere qui.
+7019|Ora dobbiamo informarci sulla reliquia al Villaggio Biancaneve.
+7542|Che posticino gelido e deprimente...
+7865|Adesso raccogliamo notizie sulla reliquia al Villaggio Biancaneve, eh?
+8352|Che luogo malinconico...
+8663|Ma ora dobbiamo chiedere della reliquia al Villaggio Biancaneve.
+9029|Ora dobbiamo chiedere della reliquia al Villaggio Biancaneve.
+#Field/Script/Dn_03/Idx_09/Event.dat
+219|Gero! Ma quella è...!
+413|Oyuki! Vengo in vostro soccorso! Ninja!
+841|Uffa! Vi avevo detto di non mettervi in mezzo!
+1074|Gero? Come sarebbe, in mezzo? Noi siamo venuti ad aiutarti!
+1416|Stavo per farmi dire dov'è il Dio della Montagna!
+1740|Farvi dire dov'è? Oyuki, di che state parlando?
+1854|Fermi tutti!
+2114|Eccoti, Dio della Montagna!
+2321|Quello è il Dio della Montagna? Sembra un bambino piccolo!
+2569|E un ragazzino così sacrificherebbe le spose...?
+2747|Sacrificare? Bada a come parli!
+3125|Restano con me a proteggere il/villaggio, perciò non scendono più!
+3535|I miei messi non tornavano e ho capito... Ragazza!
+3955|Volevi sapere dove sto... Miri alla reliquia, vero?
+4081|GLOM!!
+4246|M-Ma ormai è tardi! Io non diventerò mai la tua sposa!
+4482|E adesso mi dirai come si spezza la protezione!
+4824|Così, sparita la protezione, i tuoi compari ruberanno la reliquia...
+4952|GLOM! GLOM!!
+5117|Sembra un moccioso, ma non è un genio?
+5399|Senza protezione chiunque può entrare nel villaggio...
+5657|...e portare via la reliquia dal santuario!
+5827|Capisco. Ma non serve che ti dica nulla.
+6037|Rifiutando di farmi da sposa hai già...
+6152|A-Ah! Cos'è mai...?!
+6520|È terribile! Il villaggio va a fuoco!
+6792|Così gli abitanti rischiano di rimetterci la vita!
+6932|E a voi sta bene, Oyuki?!
+7152|Che ci posso fare? Sono una ninja! Questo è il mio lavoro!
+7304|E poi mi avevano detto che non sarebbe successo niente di grave...
+7608|Tutti al villaggio, presto! E voi, Oyuki, verrete con noi!
+7920|Hmm... Allora vi accompagno. È un pezzo che non scendo a valle.
+8210|Senza protezione non ha senso restare sul monte.
